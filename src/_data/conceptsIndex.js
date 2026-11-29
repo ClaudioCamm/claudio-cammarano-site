@@ -1662,7 +1662,8 @@ module.exports = [
       { title: "What Was the American Revolution For?", url: "/curated/2025-11-17-lepore-rivoluzione-americana-250-newyorker/", _source: "curated" },
       { title: "« J'éprouve une compassion profonde pour Thélyson Orélien »", url: "/curated/2026-09-24-mbougar-sarr-compassione-profonda-nouvelobs/", _source: "curated" },
       { title: "Plagiat, IA : le prix Goncourt exclut le roman de Thélyson Orélien", url: "/curated/2026-09-25-goncourt-esclusione-orelien-actualitte/", _source: "curated" },
-      { title: "Putin’s war on schools: ‘millions of books burnt before my eyes’", url: "/curated/2026-10-10-hauschild-johanson-libri-scuola-ucraina-sundaytimes/", _source: "curated" }
+      { title: "Putin’s war on schools: ‘millions of books burnt before my eyes’", url: "/curated/2026-10-10-hauschild-johanson-libri-scuola-ucraina-sundaytimes/", _source: "curated" },
+      { title: "The Monumental Achievement of the Stanford Encyclopedia of Philosophy", url: "/curated/2026-11-27-han-stanford-encyclopedia-newyorker/", _source: "curated" }
     ]
   },
   {
@@ -6099,7 +6100,8 @@ module.exports = [
     note: "L'enciclopedia collaborativa online fondata nel 2001 da Jimmy Wales e Larry Sanger, gestita senza scopo di lucro dalla Wikimedia Foundation e scritta da volontari in oltre 300 lingue. **Nel sito è il caso esemplare di un bene comune della conoscenza che l'intelligenza artificiale usa come materia prima e insieme svuota: più letta che mai attraverso i modelli, sempre meno visitata e sempre meno scritta.**",
     articles: [
       { title: "Humans will never again create a project quite like Wikipedia", url: "/curated/2026-10-29-economist-wikipedia-25-anni/", _source: "curated" },
-      { title: "Elon Musk’s Grokipedia is littered with mistakes. But Wikipedia could still learn some things from it.", url: "/curated/2026-11-02-adair-grokipedia-errori-niemanlab/", _source: "curated" }
+      { title: "Elon Musk’s Grokipedia is littered with mistakes. But Wikipedia could still learn some things from it.", url: "/curated/2026-11-02-adair-grokipedia-errori-niemanlab/", _source: "curated" },
+      { title: "The Monumental Achievement of the Stanford Encyclopedia of Philosophy", url: "/curated/2026-11-27-han-stanford-encyclopedia-newyorker/", _source: "curated" }
     ]
   },
   {
