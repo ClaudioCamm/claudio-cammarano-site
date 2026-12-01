@@ -280,6 +280,9 @@ rilievi.scaduto = Math.abs(rilievi.scarto) >= Math.max(10, rilievi.schedeAlRilie
 // da citare e da mettere nelle pagine. `versionDoi` identifica la 1.0.0 e sola.
 // Alla versione nuova: «New version» sullo stesso record, si aggiorna solo
 // versionDoi, e si rilancia `npm run deposito -- --doi=<versionDoi>`.
+// Poi si scrive a mareike.roehl@gbv.de: BARTOC non aggiorna la scheda da
+// se', e dal novembre 2026 tiene le versioni come edizioni legate al
+// record principale, che resta https://bartoc.org/en/node/21175.
 const deposito = {
   doi: "10.5281/zenodo.23303451",
   versionDoi: "10.5281/zenodo.23457580",
