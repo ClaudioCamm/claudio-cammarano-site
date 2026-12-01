@@ -2,7 +2,8 @@
 layout: layouts/catena.njk
 title: "Il gradino"
 date: 2026-11-27T14:10:00Z
-description: "Il paradosso di Jevons che si rompe, le domande aperte di Benedict Evans, la consulenza che non è un involucro, i junior che spariscono dentro Anthropic, l'agente del cliente sopra quello del venditore, i giochi abbondanti di Roblox, la cultura del cruscotto, il canone dei chatbot, i fondi indice consigliati dall'AI e il prototipo prima del comunicato: undici schede su perché il prezzo dell'AI scende e il suo uso non sale da solo."
+updated: 2026-12-01
+description: "Il paradosso di Jevons che si rompe, le domande aperte di Benedict Evans, la consulenza che non è un involucro, i junior che spariscono dentro Anthropic, l'agente del cliente sopra quello del venditore, i giochi abbondanti di Roblox, la cultura del cruscotto, il canone dei chatbot, i fondi indice consigliati dall'AI e il prototipo prima del comunicato e il carrello costruito con un agente: dodici schede su perché il prezzo dell'AI scende e il suo uso non sale da solo."
 tesi: "Il prezzo dei modelli scende, e dentro ogni livello d'uso l'AI si usa di più; ma passare al livello successivo è un problema di organizzazione, e nessun taglio di prezzo lo risolve. Mentre l'esecuzione diventa abbondante, il valore si sposta su ciò che un'organizzazione deve ancora fare da sé: decidere che cosa automatizzare, abbinare l'offerta alla domanda, rispondere di una scelta, rivedere ciò che la macchina produce."
 category: ["AI", "Economia", "Lavoro"]
 lang: "🇮🇹 Italiano"
@@ -21,10 +22,11 @@ fonti:
   - 2026-11-22-kushner-weiner-gusto-macchine-nyt
   - 2026-11-08-baldinger-ai-investitori-al-dettaglio-nyu
   - 2026-01-01-dube-xu-email-marketing-llm-qme
+  - 2026-11-30-thompson-carrello-commercio-agentico-stratechery
 controtesi: 2026-01-01-dube-xu-email-marketing-llm-qme
 ---
 
-[Il prezzo di chi compra anche altro](/writings/2026-11-12-il-prezzo-di-chi-compra-anche-altro/) guardava al prezzo di Borsa dell'intelligenza artificiale e a chi lo forma. Questa catena guarda al prezzo d'uso, quello che un'impresa paga per ogni token, e alla domanda che ne discende: se l'AI costa sempre meno, perché non la si usa sempre di più? Le undici schede rispondono, in modi diversi, che fra il prezzo e l'uso c'è un gradino, e che a salirlo è l'organizzazione. Due schede vengono da Anthropic o ne riportano i conti, e questa catena è scritta con un modello di Anthropic.
+[Il prezzo di chi compra anche altro](/writings/2026-11-12-il-prezzo-di-chi-compra-anche-altro/) guardava al prezzo di Borsa dell'intelligenza artificiale e a chi lo forma. Questa catena guarda al prezzo d'uso, quello che un'impresa paga per ogni token, e alla domanda che ne discende: se l'AI costa sempre meno, perché non la si usa sempre di più? Le dodici schede rispondono, in modi diversi, che fra il prezzo e l'uso c'è un gradino, e che a salirlo è l'organizzazione. Due schede vengono da Anthropic o ne riportano i conti, e questa catena è scritta con un modello di Anthropic.
 
 ## Il prezzo e il gradino
 
@@ -49,6 +51,8 @@ Se l'esecuzione diventa abbondante, il valore va a chi la smista. Eric Seufert, 
 {% scheda "2026-11-19-thompson-seufert-commercio-agentico-stratechery" %}
 
 David Baszucki, fondatore di Roblox, nella sua terza intervista con Thompson porta il ragionamento ai giochi.{% rif "2026-11-12-thompson-baszucki-roblox-stratechery" %} Con Roblox Build si descrive a parole un gioco e l'AI lo costruisce sul telefono, e nei test ne sono già stati pubblicati migliaia. Quando i giochi diventano abbondanti conta chi abbina il giocatore giusto al gioco giusto, e su quell'abbinamento si fonda l'aggregatore, con la pubblicità come esito naturale. È la stessa conclusione di Seufert arrivata da un mercato diverso: il gradino che la produzione sale da sola sposta il valore su chi decide che cosa arriva a chi.
+
+Dieci giorni dopo l'intervista Thompson è tornato sulla tripartizione di Seufert per contestarla.{% rif "2026-11-30-thompson-carrello-commercio-agentico-stratechery" %} Secondo Stripe, che sponsorizza *Stratechery*, il Black Friday 2026 è stato il giorno più intenso per il commercio con gli agenti; Thompson osserva che i suoi acquisti con gli agenti sono esplosi e che nessuno compare in quel conto, perché il tasto «compra» lo ha premuto lui. Racconta di aver lavorato per ore con Claude a un problema di attrezzatura per il suo studio, finché l'agente gli ha lasciato due carrelli pronti su due negozi. Il valore sta nella costruzione del carrello, cioè nel lavoro con cui si capisce il problema, e chi conta le transazioni misura il gradino più basso. L'agente è un modello di Anthropic, e il caso resta un racconto personale.
 
 ## Che cosa resta da fare
 

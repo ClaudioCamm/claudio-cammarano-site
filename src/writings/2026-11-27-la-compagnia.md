@@ -2,6 +2,7 @@
 layout: layouts/catena.njk
 title: "La Compagnia"
 date: 2026-11-27T14:15:00Z
+updated: 2026-12-01
 description: "La Compagnia delle Indie letta due volte da William Dalrymple, le dimissioni e il reintegro di Jensen Huang, i chip di contrabbando verso la Cina, il prospetto di Anthropic, il trust che si muove piano, il culto apocalittico quotato, i dipendenti che vorrebbero rallentare e il paradiso di Etzler: dodici schede su che cosa un'impresa prende in prestito dallo Stato quando diventa troppo importante."
 tesi: "Un'impresa che diventa indispensabile prende in prestito dallo Stato ciò che le serve, la protezione, il salvataggio, una politica estera, senza prenderne la responsabilità verso il pubblico. Che il potere si concentri in un fondatore o in una struttura disegnata per proteggere una missione, il rischio finisce su pochissime persone, e quando quelle persone vacillano a salvarle è lo Stato, come nel 1773."
 category: ["AI", "Storia", "Politica"]
@@ -21,10 +22,11 @@ fonti:
   - 2026-11-18-sun-dipendenti-anthropic-nyt
   - 2026-11-18-lepore-anthropic-paradiso-newyorker
   - 2026-11-24-thompson-eccezione-individuale-stratechery
+  - 2026-11-26-economist-compagnia-indie-anthropic
 controtesi: 2026-11-24-thompson-eccezione-individuale-stratechery
 ---
 
-Nel mese di novembre due fatti hanno occupato le pagine economiche quasi negli stessi giorni: la caduta e il ritorno di Jensen Huang alla guida di Nvidia, e la quotazione di Anthropic. Le undici schede che seguono li leggono insieme, e li leggono attraverso un precedente che William Dalrymple propone da anni, la Compagnia britannica delle Indie Orientali. Metà della catena riguarda Anthropic, e la catena è scritta con un modello di Anthropic: chi legge ne tenga conto, anche dove il giudizio sembra favorevole o severo.
+Nel mese di novembre due fatti hanno occupato le pagine economiche quasi negli stessi giorni: la caduta e il ritorno di Jensen Huang alla guida di Nvidia, e la quotazione di Anthropic. Le dodici schede che seguono li leggono insieme, e li leggono attraverso un precedente che William Dalrymple propone da anni, la Compagnia britannica delle Indie Orientali. Metà della catena riguarda Anthropic, e la catena è scritta con un modello di Anthropic: chi legge ne tenga conto, anche dove il giudizio sembra favorevole o severo.
 
 ## Lo Stato travestito da mercante
 
@@ -61,6 +63,8 @@ Jasmine Sun, che negli ultimi due anni ha parlato con decine di dipendenti di An
 {% scheda "2026-11-18-sun-dipendenti-anthropic-nyt" %}
 
 Jill Lepore, sul *New Yorker*, mette il prospetto accanto a un altro invito a investire.{% rif "2026-11-18-lepore-anthropic-paradiso-newyorker" %} Nel 1833, a Pittsburgh, John Adolphus Etzler offriva azioni da venti dollari in un'associazione che con il sole, il vento e le macchine avrebbe portato il paradiso in dieci anni. Anthropic ha macchine che funzionano davvero, e Lepore la giudica, fra le grandi aziende dell'AI, di gran lunga la più responsabile sul piano etico. Ma a decidere che cosa sia il beneficio pubblico sono i sette cofondatori: il paradiso lo disegna un gruppo piccolissimo di persone. La struttura che doveva proteggere la missione dagli azionisti la consegna a chi l'ha scritta.
+
+L'*Economist* ha fatto lo stesso accostamento nei giorni della quotazione, partendo dall'altra parte.{% rif "2026-11-26-economist-compagnia-indie-anthropic" %} Anthropic, con meno di sei anni, ha fatto la più grande quotazione di sempre e vale più di mille miliardi di dollari, e il precedente più vicino, per il settimanale, è la Compagnia: nate entrambe da un imperativo geopolitico, allora superare olandesi e portoghesi, oggi superare la Cina, e protette entrambe da privilegi pubblici, allora il monopolio della corona, oggi i limiti all'esportazione dei chip. Il difetto comune che indica è il problema principale-agente: i direttori della Compagnia a Londra non controllavano che cosa facessero i loro agenti in India, e gli ingegneri di Anthropic non possono sapere che cosa faranno i loro. Dalrymple guardava a ciò che l'impresa prende dallo Stato; l'*Economist* aggiunge ciò che sfugge all'impresa stessa.
 
 <aside class="catena-apparato" aria-label="Che cosa prende in prestito dallo Stato">
 <p class="catena-apparato-label">Apparato · Che cosa prende in prestito dallo Stato</p>

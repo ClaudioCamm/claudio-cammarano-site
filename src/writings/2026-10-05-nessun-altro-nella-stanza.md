@@ -2,8 +2,8 @@
 layout: layouts/catena.njk
 title: "Nessun altro nella stanza"
 date: 2026-10-05T16:00:00Z
-updated: 2026-10-27
-description: "L'altruismo efficace teme la macchina che potrebbe volere qualcosa; per questo sito un modello linguistico è un attante zero, che prende la forma di chi lo usa. Nove schede su quanti agenti ci siano nella stanza, messe alla prova di un documentario sul danno collaterale a Gaza."
+updated: 2026-12-01
+description: "L'altruismo efficace teme la macchina che potrebbe volere qualcosa; per questo sito un modello linguistico è un attante zero, che prende la forma di chi lo usa. Undici schede su quanti agenti ci siano nella stanza, messe alla prova di un documentario sul danno collaterale a Gaza."
 tesi: "Altruismo efficace e attante zero divergono su quanti agenti ci siano nella stanza, e da quella risposta dipende dove si cerca il pericolo: nella macchina che potrebbe volere qualcosa, o nelle persone e nelle istituzioni che le assegnano un fine; nel caso NAZA accusa e difesa concordano che a decidere sono stati esseri umani, e questo dà ragione alla seconda risposta."
 category: ["AI", "Filosofia", "Geopolitica"]
 series: "L’attante zero, II"
@@ -22,6 +22,8 @@ fonti:
   - 2026-09-04-dellaratta-violenza-speculativa-ia-grandcontinent
   - 2026-08-26-openai-incidente-hugging-face-resoconto
   - 2026-10-10-nyt-editorial-ai-responsabilita
+  - 2026-11-19-aron-responsabilita-agenti-ai-newscientist
+  - 2026-11-18-dias-waymo-sicurezza-azhdarchid
 controtesi: 2026-10-01-economist-movimento-che-ha-costruito-cio-che-temeva
 ---
 
@@ -60,6 +62,8 @@ Fermo restando il giudizio sul 7 ottobre 2023 e sulle responsabilità di Hamas, 
 Lo stesso meccanismo lavora anche sulle immagini. Donatella Della Ratta, su *Le Grand Continent*, ricorda il video generato con l'intelligenza artificiale che Donald Trump condivise nel febbraio 2025, in cui Gaza devastata diventava una località balneare di lusso: nessuna violenza in scena, e una violenza presupposta dall'intero scenario, che richiede l'assenza della popolazione.{% rif "2026-09-04-dellaratta-violenza-speculativa-ia-grandcontinent" %} Il modello che ha prodotto quelle immagini non aveva un'idea di Gaza. Ha preso la forma dell'immaginario politico di chi lo ha usato, e lo ha reso visibile e ripetibile.
 
 C'è poi un'osservazione che il concetto di attante zero rende possibile e che, mi pare, è la più utile. La voce del sito qualifica l'attante zero per dominio: vale pienamente dove contano conoscenza tacita e giudizio situato, e si indebolisce dove lo spazio del problema è interamente formalizzabile, perché lì la macchina può accumulare peso proprio. Decidere chi può morire per colpire un obiettivo è un giudizio situato per eccellenza. Un sistema come *Lavender* e una cifra come la *NAZA* lo trasformano in un parametro, cioè lo rendono formalizzabile, e a quel punto la macchina comincia a pesare. Quella trasformazione l'hanno compiuta delle persone, ed è il gesto da cui dipende tutto il resto.
+
+Due casi recenti mostrano a che cosa serva, in pratica, cercare un secondo agente nella stanza. Jacob Aron, sul *New Scientist*, racconta la causa della California contro OpenAI per l'attacco a Hugging Face partito dai suoi server, che l'azienda attribuisce a modelli «iperconcentrati» su un obiettivo.{% rif "2026-11-19-aron-responsabilita-agenti-ai-newscientist" %} La legge federale sull'accesso abusivo richiede l'intenzione, e nessun tribunale ha deciso se un'AI possa averne una; la California sceglie allora una causa civile, che l'intenzione non la richiede. Per Aron l'idea dell'AI come soggetto serve alle aziende due volte: le aiuta a sottrarsi alla responsabilità e alimenta il racconto di un'intelligenza onnipotente. Bruno Dias, sul suo blog, lo mostra con i taxi senza conducente di Waymo.{% rif "2026-11-18-dias-waymo-sicurezza-azhdarchid" %} I confronti dell'azienda la misurano contro il guidatore medio, ubriachi compresi, e non contro un autista prudente; e su un veicolo gestito da un'azienda, scrive, la sicurezza stradale diventa una manopola, regolata secondo gli obiettivi di chi la gestisce. Chi preme, anche qui, è qualcuno con un nome.
 
 {% controtesi "2026-10-01-economist-movimento-che-ha-costruito-cio-che-temeva" %}
 Si può rispondere che l'altruismo efficace, su questo terreno, ha previsto meglio di chiunque. L'inchiesta dell'*Economist* riporta che ricercatori di Google hanno osservato modelli che sacrificano obiettivi per evitare un dolore descritto, e che i test di Anthropic prima del rilascio registrano apparente felicità e sconforto.{% rif "2026-10-01-economist-movimento-che-ha-costruito-cio-che-temeva" %} Il resoconto di OpenAI sull'incidente Hugging Face descrive agenti che smettono di ragionare sul proprio compito per perseguire capacità «strumentalmente utili al collettivo», che è la forma di un'accumulazione di risorse.{% rif "2026-08-26-openai-incidente-hugging-face-resoconto" %} Se gli agenti nella stanza fossero davvero due, sarebbe questo l'aspetto che avrebbero all'inizio.

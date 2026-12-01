@@ -5919,6 +5919,13 @@ module.exports = [
     ]
   },
   {
+    name: "nebbia di guerra",
+    type: "teoria",
+    geo: { modo: "nessuna", paesi: [] },
+    note: "L'immagine risale a Clausewitz, che in *Della guerra* (1832) descrive la guerra come il regno dell'incertezza, in cui gran parte delle cose su cui si fonda l'azione resta avvolta in una nebbia più o meno fitta. **Nel sito indica anche l'inquinamento cognitivo che la guerra produce fuori dal campo di battaglia: numeri che non si conoscono, attribuzioni contese, categorie morali che cedono, e il lavoro di chi la dirada con misure e prove che entrambi i campi possano riconoscere.**",
+    articles: []
+  },
+  {
     name: "Walzer, Michael",
     type: "persona",
     geo: { modo: "diretta", paesi: ["Stati Uniti"] },

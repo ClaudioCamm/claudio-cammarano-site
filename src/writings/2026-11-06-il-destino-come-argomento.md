@@ -2,7 +2,8 @@
 layout: layouts/catena.njk
 title: "Il destino come argomento"
 date: 2026-11-06T08:00:00Z
-description: "Il Mar Rosso, i minerali critici, la Cina di Xi, i chip di Nvidia, il tianxia, l'Occidente di Comte e di Rubio, Tucidide, i video da tre minuti, gli esperti con le stellette e la Croce Rossa: quindici schede su che cosa copre la parola «geopolitica»."
+updated: 2026-12-01
+description: "Il Mar Rosso, i minerali critici, la Cina di Xi, i chip di Nvidia, il tianxia, l'Occidente di Comte e di Rubio, Tucidide, i video da tre minuti, gli esperti con le stellette e la Croce Rossa: diciotto schede su che cosa copre la parola «geopolitica»."
 tesi: "Con la parola «geopolitica» si indicano due cose che hanno in comune solo il nome: un'analisi condizionale, attenta ai casi, ai tempi e alle scelte, e un racconto di forze ineluttabili, la geografia, la civiltà, il blocco, che circola nei media più che negli studi. La seconda ha un'epistemologia debole, perché non dice mai che cosa la smentirebbe, e un effetto politico preciso: toglie spazio alla volontà, individuale e istituzionale, e finisce per giustificare lo status quo o per dare credito ai miti di destino."
 category: ["Geopolitica", "Epistemologia", "Media"]
 lang: "🇮🇹 Italiano"
@@ -25,10 +26,13 @@ fonti:
   - 2026-10-10-garcia-navarro-spoljaric-croce-rossa-nyt
   - 2026-02-15-gumenyuk-quando-finira-guerra-nyt
   - 2022-06-06-economist-kaliningrad-risorsa-o-ostaggio
+  - 2022-12-01-james-geopolitica-perdenti-aeon
+  - 2022-05-02-zuboff-dsa-ft
+  - 2026-10-20-castellani-piege-italien-grandcontinent
 controtesi: 2022-06-06-economist-kaliningrad-risorsa-o-ostaggio
 ---
 
-Uso spesso la parola «geopolitica», in questo archivio, e la uso perché non ho trovato un termine altrettanto riconosciuto per dire «politica internazionale letta attraverso i rapporti di potenza». Ma è una parola con una storia scomoda. Nasce alla fine dell'Ottocento con lo svedese Rudolf Kjellén, cresce accanto allo *Lebensraum* di Friedrich Ratzel, e fra le due guerre diventa con Karl Haushofer il vocabolario di una scienza dello spazio vitale messa al servizio di un'espansione. Il Destino Manifesto americano, che nel 1845 dava agli Stati Uniti il diritto naturale di estendersi fino al Pacifico, e l'eurasismo che oggi si rivendica a Mosca appartengono alla stessa famiglia: una lettura della carta geografica che trasforma una posizione in un destino. Questa catena mette in fila quindici schede dell'archivio, molte delle quali usano la parola, e prova a separare due cose che quella parola tiene insieme. Una è un'analisi condizionale, che dice «se» e «finché», guarda ai casi e alle scelte e ammette di potersi sbagliare. L'altra è un racconto di forze ineluttabili, che circola soprattutto nei media e ha un effetto preciso: rende superflua la volontà politica.
+Uso spesso la parola «geopolitica», in questo archivio, e la uso perché non ho trovato un termine altrettanto riconosciuto per dire «politica internazionale letta attraverso i rapporti di potenza». Ma è una parola con una storia scomoda. Nasce alla fine dell'Ottocento con lo svedese Rudolf Kjellén, cresce accanto allo *Lebensraum* di Friedrich Ratzel, e fra le due guerre diventa con Karl Haushofer il vocabolario di una scienza dello spazio vitale messa al servizio di un'espansione. Il Destino Manifesto americano, che nel 1845 dava agli Stati Uniti il diritto naturale di estendersi fino al Pacifico, e l'eurasismo che oggi si rivendica a Mosca appartengono alla stessa famiglia: una lettura della carta geografica che trasforma una posizione in un destino. Questa catena mette in fila diciotto schede dell'archivio, molte delle quali usano la parola, e prova a separare due cose che quella parola tiene insieme. Una è un'analisi condizionale, che dice «se» e «finché», guarda ai casi e alle scelte e ammette di potersi sbagliare. L'altra è un racconto di forze ineluttabili, che circola soprattutto nei media e ha un effetto preciso: rende superflua la volontà politica.
 
 ## La geografia non decide
 
@@ -47,6 +51,8 @@ Carl Minzner, su *Foreign Affairs*, fa lo stesso con la demografia, che dei dete
 {% scheda "2026-10-05-minzner-chinas-long-twilight-foreignaffairs" %}
 
 L'ultima scheda di questa sezione porta il ragionamento al suo estremo. Secondo un'inchiesta del *New York Times*, che si fonda su fonti anonime e materiale classificato, la politica americana sulle esportazioni di chip verso la Cina è passata in larga parte per il rapporto personale fra Jensen Huang, amministratore delegato di Nvidia, e il presidente: limiti allentati, un accordo che dà al governo il 25 per cento su certi chip, almeno venti milioni donati al fondo per la sala da ballo della Casa Bianca, e indagini arenate.{% rif "2026-10-29-swan-haberman-huang-spionaggio-nyt" %} Nel racconto corrente la competizione tecnologica fra Stati Uniti e Cina è il caso tipico di forza strutturale. Qui si vede da vicino, e ha la forma di una relazione fra due persone, di una decisione presa e di un'altra non presa.
+
+Harold James, storico di Princeton, ricostruisce da dove venga questa seconda geopolitica.{% rif "2022-12-01-james-geopolitica-perdenti-aeon" %} La parola la conia Rudolf Kjellén nel 1900, ma la sua fortuna si deve a Karl Haushofer, che nella Germania sconfitta ne fece un programma di rivincita passato in parte nella propaganda nazista; la disciplina rinasce nella Russia degli anni Novanta. Per James il pensiero geopolitico prospera dove un paese si sente umiliato e in perdita, e poi contagia gli altri. Il termine ha un uso innocuo, la geografia conta, e uno pericoloso, il mondo come conflitto permanente a somma zero in cui le mappe contano più delle persone.
 
 ## I miti di destino
 
@@ -85,6 +91,8 @@ L'effetto politico del racconto del destino si vede meglio dove la volontà cont
 La scheda nota il rovescio che rende l'intervista utile qui. Spoljaric descrive i conflitti come sistemi che si saldano fra continenti, e da quella descrizione ricava la necessità della volontà politica, non la sua impossibilità: è la risposta implicita al «there is no alternative» in bocca a chi governa, l'analisi strutturale usata come alibi. Ed è una risposta che vale anche per lei, perché sui due pesi con cui si misurano i bisogni umanitari in Europa e in Africa ammette che si continua «perché non possiamo impedirlo».
 
 Nataliya Gumenyuk, giornalista ucraina, racconta sul *New York Times* il caso opposto, quello di un paese che ha smesso di aspettare.{% rif "2026-02-15-gumenyuk-quando-finira-guerra-nyt" %} Nei primi giorni dell'invasione sembrava impossibile che il mondo non intervenisse; la lezione dell'ultimo anno, scrive, è che «il mondo non verrà a salvarci», e una volta accettato di poter contare solo su sé stessi l'umore del paese si è fatto meno ansioso. L'ex ministro della Difesa Andriy Zagorodnyuk chiama la strategia ucraina «neutralizzazione strategica», rendere le offensive russe così costose da non valere la pena. Un paese più piccolo, con meno risorse e la geografia contro, ha trasformato una situazione che ogni carta dava per decisa in una questione di scelte, di costi e di tempo. Un gruista di Nikopol chiude il pezzo: chiedere quando finirà non ha senso, conta come finirà.
+
+Due schede mostrano la volontà che il racconto del destino sopprime, nel momento in cui torna a esercitarsi. Shoshana Zuboff, sul *Financial Times*, legge il Digital Services Act del 2022 come la fine di un vuoto aperto nel 1997, quando Washington affidò all'autoregolazione dei privati la privacy e la tutela dei consumatori in rete.{% rif "2022-05-02-zuboff-dsa-ft" %} La legge smonta il racconto dell'inevitabilità tecnologica: la storia degli ultimi vent'anni è stata una storia di potere, e ciò che è stato fatto dalle persone si può disfare. Lorenzo Castellani, su *Le Grand Continent*, rovescia allo stesso modo il «vincolo esterno» italiano.{% rif "2026-10-20-castellani-piege-italien-grandcontinent" %} Dallo SME a Maastricht al PNRR, sono state le classi dirigenti a cercare e negoziare gli impegni internazionali, per ottenere dall'esterno la disciplina che la politica interna non garantiva. Il vincolo è una scelta politica presentata come una necessità, e il suo prezzo è svuotare le decisioni sottoposte agli elettori.
 
 <aside class="catena-apparato" aria-label="Due geopolitiche">
 <p class="catena-apparato-label">Apparato · Due geopolitiche</p>

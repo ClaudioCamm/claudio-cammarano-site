@@ -2,7 +2,8 @@
 layout: layouts/catena.njk
 title: "Dove passa il confine"
 date: 2026-11-12T10:35:00Z
-description: "Descola e Latour, i canti omerici, il faro delle storie generate, Sellars e lo spazio delle ragioni, una dimostrazione che nessuno ha capito, la scala di Gödel, la giuria di Lilburne: dieci schede su che cosa diventa un modello linguistico a seconda di chi lo guarda."
+updated: 2026-12-01
+description: "Descola e Latour, i canti omerici, il faro delle storie generate, Sellars e lo spazio delle ragioni, una dimostrazione che nessuno ha capito, la scala di Gödel, la giuria di Lilburne, il corpo che ha qualcosa da perdere, Nagel e il metabolismo del cervello: tredici schede su che cosa diventa un modello linguistico a seconda di chi lo guarda."
 tesi: "La domanda su che cosa sia un modello linguistico non ha una risposta di natura: ogni cultura traccia a modo suo il confine fra persone e cose, e i moderni lo tracciano in un modo quando ne parlano e in un altro quando lo praticano. Classificare un modello rivela l'ontologia di chi lo classifica, e il confine, di fatto, si decide nelle pratiche, l'allineamento, la verifica, le istituzioni in cui si sta da pari, più che nelle definizioni."
 category: ["AI", "Filosofia"]
 series: "L’attante zero, IV"
@@ -22,6 +23,9 @@ fonti:
   - 2026-10-15-gheorghiu-ladder-of-knowledge-aeon
   - 2017-03-15-koopman-power-thinker-foucault-aeon
   - 2026-11-09-bejan-uguaglianza-aeon
+  - 2026-11-12-weinberger-coscienza-corpo-mitpress
+  - 2026-11-18-levy-nagel-coscienza-ai-wired
+  - 2026-11-27-colaco-haueis-metabolismo-mente-aeon
 controtesi: 2026-10-31-descola-ia-animalita-grandcontinent
 ---
 
@@ -46,6 +50,8 @@ Henry Farrell e Cosma Shalizi, sull'*Economist*, rifiutano le due letture oppost
 È una classificazione culturale, invece che naturale, e ha una conseguenza che gli autori mettono in chiusura: i miti che scriviamo oggi sugli agenti diventeranno il materiale da cui gli agenti di domani impareranno chi essere. Sil Hamilton e David Mimno, in un preprint di Cornell, mostrano che quella ricomposizione passa per un collo di bottiglia molto stretto.{% rif "2026-05-26-hamilton-mimno-elias-faro-storie-llm-arxiv" %} Chiesto a quattro modelli di «scrivere una storia» ventimila volte, nell'88 per cento dei testi compare almeno una di undici parole, Elias, Mara, Elara, il guardiano, l'orologiaio, e più di metà delle storie ha un faro; Elias è circa novecento volte più frequente che nei romanzi pubblicati. L'omologazione non viene dalla quantità dei dati: viene dal peso che l'allineamento dà a pochi esempi preferiti. La casa dell'intelletto, insomma, viene ricomposta secondo una scelta fatta a valle da poche persone, ed è lì, in una pratica di selezione, che si decide che cosa il canto racconta.
 
 Natalie Wolchover, su *Quanta*, aggiunge il rovescio storico di ogni classificazione.{% rif "2026-10-12-wolchover-attention-intelligenza-quanta" %} Ogni epoca descrive la mente con la tecnologia che ha in mano, la tavoletta, il libro, il computer, e l'attenzione dei transformer è l'ultima di queste metafore. Il confine fra la macchina e la mente si sposta insieme alla metafora: quando la mente è un calcolatore, il calcolatore sembra una mente.
+
+Tre schede arrivate dopo riportano il confine al corpo. David Weinberger, sul *MIT Press Reader*, parte dalla stanza cinese di Searle e cerca in Heidegger da dove venga il significato: le cose ci si mostrano alla luce di ciò che ci sta a cuore, e ci sta a cuore qualcosa perché sappiamo di essere a rischio.{% rif "2026-11-12-weinberger-coscienza-corpo-mitpress" %} La cura si ferma nel corpo, e un modello che ragiona e ricorda non ha niente in gioco, perché non ha un corpo da perdere. Thomas Nagel, intervistato da Steven Levy su *Wired*, giudica «semplicemente ridicolo» prendere sul serio la coscienza dei modelli linguistici, perché presuppone che il sostrato fisico sia irrilevante.{% rif "2026-11-18-levy-nagel-coscienza-ai-wired" %} David Colaço e Philipp Haueis, su *Aeon*, danno a questa obiezione una base empirica: il cervello consuma un quinto delle calorie del corpo, e solo il 60 per cento della sua energia va ai segnali; il resto serve a mantenerlo vivo.{% rif "2026-11-27-colaco-haueis-metabolismo-mente-aeon" %} Se i vincoli energetici decidono quali calcoli si fanno, non si può dare per scontato che un chip e un cervello eseguano lo stesso calcolo: va verificato. Il confine, per tutti e tre, passa per il metabolismo prima che per le pratiche, e la catena registra l'obiezione senza assorbirla: le pratiche decidono come trattare un modello, il corpo decide che cosa gli manchi.
 
 ## Lo spazio delle ragioni
 

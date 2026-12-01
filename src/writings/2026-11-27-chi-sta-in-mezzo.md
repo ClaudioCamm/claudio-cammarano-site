@@ -2,7 +2,8 @@
 layout: layouts/catena.njk
 title: "Chi sta in mezzo"
 date: 2026-11-27T14:05:00Z
-description: "La biblioteca diventata catalogo, ChatGPT che ricorda per chi voti, la comodità che batte la fiducia, l'esperimento di uscire da AI Overviews, Google e Reddit nello stesso giorno, le guide di GTA, il robots.txt rovesciato del Wall Street Journal, la licenza collettiva, gli agenti nelle redazioni, Grokipedia, i link morti, le testate zombie e gli editoriali contro Waymo: sedici schede su chi governa il passaggio fra il lettore e la fonte."
+updated: 2026-12-01
+description: "La biblioteca diventata catalogo, ChatGPT che ricorda per chi voti, la comodità che batte la fiducia, l'esperimento di uscire da AI Overviews, Google e Reddit nello stesso giorno, le guide di GTA, il robots.txt rovesciato del Wall Street Journal, la licenza collettiva, gli agenti nelle redazioni, Grokipedia, i link morti, le testate zombie e gli editoriali contro Waymo, le newsletter che rallentano e il Guardian che paga le firme di Substack: diciannove schede su chi governa il passaggio fra il lettore e la fonte."
 tesi: "Il motore di risposta non toglie soltanto il clic: decide che cosa mettere in evidenza, trattiene su di sé il valore che il link distribuiva e trasforma il permesso di leggere in una merce che sanno vendere solo i grandi. Della fonte resta la reputazione, ed è proprio la reputazione che si compra, si svuota e si riempie di testi generati."
 category: ["Giornalismo", "Media", "AI"]
 series: "Dopo il link, II"
@@ -28,10 +29,13 @@ fonti:
   - 2026-11-08-tani-waymo-editoriali-ai-semafor
   - 2026-10-26-chayka-substack-mckenzie-newyorker
   - 2026-11-10-tobitt-visibilita-google-editori-uk-pressgazette
+  - 2026-11-28-bruell-vranica-newsletter-rallentano-wsj
+  - 2026-11-30-newton-picco-newsletter-platformer
+  - 2026-11-30-scire-guardian-talent-partnerships-niemanlab
 controtesi: 2026-11-10-tobitt-visibilita-google-editori-uk-pressgazette
 ---
 
-La prima parte di questa serie, a fine settembre, seguiva il collegamento ipertestuale da Locke alle risposte generate e concludeva che per le testate la via d'uscita fosse istituzionale, fatta di fiducia e di regole più che di traffico. Le schede arrivate da allora spostano lo sguardo dal link a chi sta in mezzo fra il lettore e la fonte: il motore che risponde, la piattaforma che decide chi entra, l'organismo che vende licenze. Sono sedici, e insieme descrivono un intermediario che sceglie, trattiene e fa pagare. Uno degli autori dichiara un legame con Anthropic, e questa catena è scritta con un modello di Anthropic.
+La prima parte di questa serie, a fine settembre, seguiva il collegamento ipertestuale da Locke alle risposte generate e concludeva che per le testate la via d'uscita fosse istituzionale, fatta di fiducia e di regole più che di traffico. Le schede arrivate da allora spostano lo sguardo dal link a chi sta in mezzo fra il lettore e la fonte: il motore che risponde, la piattaforma che decide chi entra, l'organismo che vende licenze. Sono diciannove, e insieme descrivono un intermediario che sceglie, trattiene e fa pagare. Uno degli autori dichiara un legame con Anthropic, e questa catena è scritta con un modello di Anthropic.
 
 ## L'intermediario che sceglie
 
@@ -80,6 +84,12 @@ Della fonte, allora, resta il nome. Julia Binswanger e Violet Comber-Wilen, per 
 {% scheda "2026-11-11-billypenn-siti-zombie-notizie-locali" %}
 
 Max Tani, su *Semafor*, racconta lo stesso uso della reputazione nella pagina delle opinioni.{% rif "2026-11-08-tani-waymo-editoriali-ai-semafor" %} Gli oppositori di Waymo hanno pubblicato su giornali locali americani articoli che il servizio Pangram stima scritti in buona parte con l'AI, senza alcuna dichiarazione; uno degli autori dice che la prima bozza l'aveva preparata la sua agenzia di relazioni pubbliche. L'editoriale è sempre stato in parte scritto da altri, e l'AI rende misurabile un'abitudine che restava invisibile. Il commento di *Semafor* indica il valore che resta a un giornale quando i chatbot rispondono gratis: la garanzia che una persona abbia verificato ciò che pubblica.
+
+L'ultimo canale che sembrava sfuggire all'intermediario è la posta. Alexandra Bruell e Suzanne Vranica, sul *Wall Street Journal*, registrano che la crescita dei ricavi di Substack rallenta, che Beehiiv ha mancato l'obiettivo del terzo trimestre e che aperture e clic calano in tutto il settore; in trenta giorni i bot di AI hanno fatto centinaia di milioni di richieste per leggere i contenuti ospitati da Beehiiv, e ne sono venute 58.000 visite.{% rif "2026-11-28-bruell-vranica-newsletter-rallentano-wsj" %} Casey Newton, che vive di una newsletter, separa il mercato degli autori da quello delle piattaforme e indica un intermediario nuovo: la sua Gmail gli mostra una «AI Inbox» con le email che Google giudica più urgenti, e nessuna delle sue decine di newsletter ci compare.{% rif "2026-11-30-newton-picco-newsletter-platformer" %} La posta prometteva di mostrare tutti i messaggi nell'ordine in cui arrivano; quando un algoritmo deciderà che cosa si vede per primo, anche la casella avrà qualcuno in mezzo.
+
+{% scheda "2026-11-30-newton-picco-newsletter-platformer" %}
+
+Le testate si adattano pagando l'ingresso nel pubblico di altri. Sarah Scire, su *Nieman Lab*, racconta che il *Guardian* americano ha affidato a una responsabile le collaborazioni con autori esterni, perché le sintesi AI hanno fatto quasi sparire la ricerca come canale con cui i lettori trovano il giornale, e paga firme seguite su Substack per scrivere e per la promozione incrociata.{% rif "2026-11-30-scire-guardian-talent-partnerships-niemanlab" %} Un grande giornale gratuito compra l'accesso al seguito di una persona: la reputazione personale, di nuovo, al posto del traffico.
 
 <aside class="catena-apparato" aria-label="Dove va il valore">
 <p class="catena-apparato-label">Apparato · Dove va il valore</p>
