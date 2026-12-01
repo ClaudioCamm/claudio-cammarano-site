@@ -197,7 +197,10 @@
     "paradosso di Jevons": "Q1474401",
     "economia dell'intenzione": "Q6044442",
     "eterogenesi dei fini": "Q3733698",
-    "realizzabilità multipla": "Q1414884"
+    "realizzabilità multipla": "Q1414884",
+    "problema principale-agente": "Q1053211",
+    "stanza cinese": "Q304726",
+    "crittografia post-quantistica": "Q7233576"
   },
   "nessun_qid": {
     "cosmotecnica": "Solo il libro di Yuk Hui ha un elemento: il concetto eredita la geografia dal teorico.",
@@ -254,7 +257,8 @@
     "teoria dell'aggregazione": "Nessun elemento del concetto; esiste solo un articolo omonimo (Q131147885) (13/11/2026)",
     "culto del fondatore": "Nessun elemento del concetto; affine Q131742854 (founder mode, Paul Graham), più stretto (13/11/2026)",
     "diluizione del mercato": "Nessun elemento del concetto; affine Q131562 (fair use), più largo (16/11/2026)",
-    "AI come tecnologia normale": "Nessun elemento per «AI as Normal Technology» (cerca.sh, 22/11/2026); nessun affine annotato"
+    "AI come tecnologia normale": "Nessun elemento per «AI as Normal Technology» (cerca.sh, 22/11/2026); nessun affine annotato",
+    "notizia sintetica": "Termine coniato da Adam Mendelsohn (Fortune, 2026); nessun elemento Wikidata."
   },
   "da_verificare": {},
   "geo": {
@@ -1072,6 +1076,22 @@
       "paesi": []
     },
     "de-differenziazione del rischio": {
+      "modo": "nessuna",
+      "paesi": []
+    },
+    "problema principale-agente": {
+      "modo": "nessuna",
+      "paesi": []
+    },
+    "stanza cinese": {
+      "modo": "nessuna",
+      "paesi": []
+    },
+    "crittografia post-quantistica": {
+      "modo": "nessuna",
+      "paesi": []
+    },
+    "notizia sintetica": {
       "modo": "nessuna",
       "paesi": []
     }

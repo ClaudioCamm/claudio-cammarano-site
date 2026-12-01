@@ -1192,7 +1192,8 @@ module.exports = [
       { title: "Aaron Sorkin Goes Off Script", url: "/curated/2026-09-19-sorkin-social-reckoning-nyt/", _source: "curated" },
       { title: "Don't let AI kill the author", url: "/curated/2026-09-24-economist-dont-let-ai-kill-the-author/", _source: "curated" },
       { title: "Kids outlearn AI—and we still don't know why", url: "/curated/2026-08-24-cutts-divario-efficienza-dati-mit-techreview/", _source: "curated" },
-      { title: "In Fighting for Every Black Child, Did I Betray My Own?", url: "/curated/2026-09-20-hannah-jones-segregazione-scolastica-nyt/", _source: "curated" }
+      { title: "In Fighting for Every Black Child, Did I Betray My Own?", url: "/curated/2026-09-20-hannah-jones-segregazione-scolastica-nyt/", _source: "curated" },
+      { title: "Attribution and factuality in Search generative AI features", url: "/curated/2026-11-24-google-attribuzione-fattualita-ai-search/", _source: "curated" }
     ]
   },
   {
@@ -1427,7 +1428,8 @@ module.exports = [
       { title: "Can the News Exist Without Big Tech? The Atlas Says Yes", url: "/curated/2026-10-08-bell-chaplin-the-atlas-cjr/", _source: "curated" },
       { title: "The New Age of Reading", url: "/curated/2026-10-19-heller-daunt-new-age-of-reading-newyorker/", _source: "curated" },
       { title: "Generative AI floods and dilutes the market for books", url: "/curated/2026-08-03-chakrabarty-ginsburg-diluizione-mercato-libri-arxiv/", _source: "curated" },
-      { title: "The Part About the Machines", url: "/curated/2026-11-17-tipismana-urbano-romanzo-ai-pointmag/", _source: "curated" }
+      { title: "The Part About the Machines", url: "/curated/2026-11-17-tipismana-urbano-romanzo-ai-pointmag/", _source: "curated" },
+      { title: "How an Obscure Gothic Novel Made a Tiny Alabama Town Famous. In Europe.", url: "/curated/2026-11-28-gee-blackwater-mcdowell-europa-nyt/", _source: "curated" }
     ]
   },
   {
@@ -1607,7 +1609,9 @@ module.exports = [
       { title: "The Atlantic is getting more subscribers from Google traffic, even as referrals fall", url: "/curated/2026-09-16-scire-atlantic-google-abbonati-niemanlab/", _source: "curated" },
       { title: "A Conversation With Ari Emanuel About Entertainment and AI", url: "/curated/2026-10-15-stratechery-ari-emanuel-entertainment-ai/", _source: "curated" },
       { title: "An Interview With Eric Seufert About Agentic Commerce", url: "/curated/2026-11-19-thompson-seufert-commercio-agentico-stratechery/", _source: "curated" },
-      { title: "Google's AI Mode model knows little on its own and answers from what organic search supplies", url: "/curated/2026-11-18-petrovic-ai-mode-memoria-dejan/", _source: "curated" }
+      { title: "Google's AI Mode model knows little on its own and answers from what organic search supplies", url: "/curated/2026-11-18-petrovic-ai-mode-memoria-dejan/", _source: "curated" },
+      { title: "Non-Branded Traffic Is Declining. Branded Traffic Is Coming Down With It.", url: "/curated/2026-11-21-birkett-dinardi-traffico-di-marca-omniscient/", _source: "curated" },
+      { title: "Attribution and factuality in Search generative AI features", url: "/curated/2026-11-24-google-attribuzione-fattualita-ai-search/", _source: "curated" }
     ]
   },
   {
@@ -1708,7 +1712,8 @@ module.exports = [
       { title: "Karl Popper", url: "/curated/2026-07-31-thornton-karl-popper-sep/", _source: "curated" },
       { title: "Different Time, Different Language: Revisiting the Bias Against Non-Native Speakers in GPT Detectors", url: "/curated/2026-02-05-al-ali-bias-rilevatori-rivisitato-eacl/", _source: "curated" },
       { title: "A Short Note on P-Value Hacking", url: "/curated/2016-03-24-taleb-p-value-hacking-arxiv/", _source: "curated" },
-      { title: "On Single Point Forecasts for Fat-Tailed Variables", url: "/curated/2020-07-31-taleb-single-point-forecasts-arxiv/", _source: "curated" }
+      { title: "On Single Point Forecasts for Fat-Tailed Variables", url: "/curated/2020-07-31-taleb-single-point-forecasts-arxiv/", _source: "curated" },
+      { title: "Can Claude Work in a Lab?", url: "/curated/2026-11-28-xiao-claude-laboratorio/", _source: "curated" }
     ]
   },
   {
@@ -2160,7 +2165,8 @@ module.exports = [
       { title: "Claude-shaped science", url: "/curated/2026-10-01-schwartz-claude-shaped-science-anthropic/", _source: "curated" },
       { title: "Hannah Fry: How OpenAI has caused an existential crisis in mathematics", url: "/curated/2026-10-14-fry-openai-crisi-matematica-newscientist/", _source: "curated" },
       { title: "How to assemble science", url: "/curated/2026-10-06-pearson-how-to-assemble-science-aeon/", _source: "curated" },
-      { title: "It Looked Like a New Species. The Trouble Was, It Didn’t Exist.", url: "/curated/2026-10-16-boodman-citizen-science-slop-nyt/", _source: "curated" }
+      { title: "It Looked Like a New Species. The Trouble Was, It Didn’t Exist.", url: "/curated/2026-10-16-boodman-citizen-science-slop-nyt/", _source: "curated" },
+      { title: "Can Claude Work in a Lab?", url: "/curated/2026-11-28-xiao-claude-laboratorio/", _source: "curated" }
     ]
   },
   {
@@ -2235,7 +2241,9 @@ module.exports = [
       { title: "The Original Sin of AI", url: "/curated/2026-09-11-turkle-original-sin-ai-atlantic/", _source: "curated" },
       { title: "My team fed chatbots election lies. Here's what happened.", url: "/curated/2026-08-25-norden-chatbot-election-lies-wapo/", _source: "curated" },
       { title: "The bombarding of childhood", url: "/curated/2026-09-18-kucirkova-hectic-media-bambini-aeon/", _source: "curated" },
-      { title: "We're living through an explainer epidemic", url: "/curated/2026-09-10-pitcher-epidemia-explainer-dazed/", _source: "curated" }
+      { title: "We're living through an explainer epidemic", url: "/curated/2026-09-10-pitcher-epidemia-explainer-dazed/", _source: "curated" },
+      { title: "The Newsletter Bonanza Is Slowing Down", url: "/curated/2026-11-28-bruell-vranica-newsletter-rallentano-wsj/", _source: "curated" },
+      { title: "Was 2026 ‘peak newsletter’?", url: "/curated/2026-11-30-newton-picco-newsletter-platformer/", _source: "curated" }
     ]
   },
   {
@@ -2584,7 +2592,8 @@ module.exports = [
       { title: "Don’t Play Anthropic’s Game", url: "/curated/2026-11-19-newport-gioco-anthropic-nyt/", _source: "curated" },
       { title: "Anthropic, PBC: Form S-1, Amendment No. 1", url: "/curated/2026-11-02-anthropic-prospetto-s1-sec/", _source: "curated" },
       { title: "AI may have solved math’s greatest mystery. Can humans understand the answer?", url: "/curated/2026-11-20-savitsky-riemann-claude-science/", _source: "curated" },
-      { title: "AI Questions", url: "/curated/2026-11-24-evans-ai-questions/", _source: "curated" }
+      { title: "AI Questions", url: "/curated/2026-11-24-evans-ai-questions/", _source: "curated" },
+      { title: "History’s warning lesson for Anthropic", url: "/curated/2026-11-26-economist-compagnia-indie-anthropic/", _source: "curated" }
     ]
   },
   {
@@ -2887,7 +2896,8 @@ module.exports = [
       { title: "Dopo il link", url: "/writings/2026-09-28-dopo-il-link/" },
       { title: "La fiducia prima dell'attacco", url: "/writings/2026-10-13-la-fiducia-prima-dell-attacco/" },
       { title: "Com'è cambiata l'informazione in Italia negli ultimi 6 anni", url: "/curated/2026-06-19-mauro-informazione-italia-digital-news-report/", _source: "curated" },
-      { title: "Europe's public broadcasters go from prime time to hard-to-find", url: "/curated/2026-07-09-economist-psb-europe-hard-to-find/", _source: "curated" }
+      { title: "Europe's public broadcasters go from prime time to hard-to-find", url: "/curated/2026-07-09-economist-psb-europe-hard-to-find/", _source: "curated" },
+      { title: "The greatest threat to truth isn’t AI or fake news. It’s synthetic news", url: "/curated/2026-11-29-mendelsohn-notizie-sintetiche-fortune/", _source: "curated" }
     ]
   },
   {
@@ -3451,7 +3461,8 @@ module.exports = [
       { title: "An Interview with Palantir CTO Shyam Sankar About the AI Religious War", url: "/curated/2026-10-29-thompson-sankar-palantir-stratechery/", _source: "curated" },
       { title: "AI on the Ballot", url: "/curated/2026-11-04-thompson-ai-on-the-ballot-stratechery/", _source: "curated" },
       { title: "An Interview With Roblox CEO David Baszucki About Aggregating Play", url: "/curated/2026-11-12-thompson-baszucki-roblox-stratechery/", _source: "curated" },
-      { title: "The Individual Exception", url: "/curated/2026-11-24-thompson-eccezione-individuale-stratechery/", _source: "curated" }
+      { title: "The Individual Exception", url: "/curated/2026-11-24-thompson-eccezione-individuale-stratechery/", _source: "curated" },
+      { title: "Agentic Commerce and Cart Construction", url: "/curated/2026-11-30-thompson-carrello-commercio-agentico-stratechery/", _source: "curated" }
     ]
   },
   {
@@ -4428,7 +4439,8 @@ module.exports = [
     geo: { modo: "diretta", paesi: ["Stati Uniti"] },
     note: "Linguista e filosofo americano (1928), fondatore della grammatica generativa. Nel sito entra per la povertà dello stimolo, l'argomento con cui negli anni Cinquanta risponde a Skinner e che ha strutturato mezzo secolo di linguistica e, di riflesso, l'AI simbolica. La sua posizione sui modelli linguistici è di rifiuto netto — macchine che, per lui, non spiegano nulla del linguaggio umano — e il sito non la adotta né la liquida: la tratta come la formulazione più rigorosa disponibile di una domanda che i modelli hanno aggirato senza risolvere. Si usa come autorità sulla domanda, non sulla risposta.",
     articles: [
-      { title: "Kids outlearn AI—and we still don't know why", url: "/curated/2026-08-24-cutts-divario-efficienza-dati-mit-techreview/", _source: "curated" }
+      { title: "Kids outlearn AI—and we still don't know why", url: "/curated/2026-08-24-cutts-divario-efficienza-dati-mit-techreview/", _source: "curated" },
+      { title: "The Life and Times of \"Colorless Green Ideas Sleep Furiously\"", url: "/curated/2026-11-30-erard-colorless-green-mitpress/", _source: "curated" }
     ]
   },
   {
@@ -4603,7 +4615,8 @@ module.exports = [
       { title: "Could AIs become conscious?", url: "/curated/2026-08-20-economist-anche-se-non-lo-fossero/", _source: "curated" },
       { title: "The search for consciousness inside AI", url: "/curated/2026-08-20-economist-rilevatore-prima-delloggetto/", _source: "curated" },
       { title: "Don’t mistake chatbot intelligence for consciousness", url: "/curated/2026-08-20-schneider-la-scala-che-non-regge-economist/", _source: "curated" },
-      { title: "‘Just Ridiculous’: A Famed Philosopher Takes on AI Consciousness", url: "/curated/2026-11-18-levy-nagel-coscienza-ai-wired/", _source: "curated" }
+      { title: "‘Just Ridiculous’: A Famed Philosopher Takes on AI Consciousness", url: "/curated/2026-11-18-levy-nagel-coscienza-ai-wired/", _source: "curated" },
+      { title: "Why AI and Consciousness May Never Meet", url: "/curated/2026-11-12-weinberger-coscienza-corpo-mitpress/", _source: "curated" }
     ]
   },
   {
@@ -5436,7 +5449,8 @@ module.exports = [
       { title: "Could AI help scientists with their paperwork?", url: "/curated/2026-10-14-economist-ai-burocrazia-scienza/", _source: "curated" },
       { title: "It Looked Like a New Species. The Trouble Was, It Didn’t Exist.", url: "/curated/2026-10-16-boodman-citizen-science-slop-nyt/", _source: "curated" },
       { title: "When hackers become sources: Inside the new craft of reporting on hacked data", url: "/curated/2026-10-20-disalvo-hacker-fonti-niemanlab/", _source: "curated" },
-      { title: "EU probes pro-Kremlin disinformation around French riots", url: "/curated/2026-10-21-dubois-jones-disinformazione-rivolte-francia-ft/", _source: "curated" }
+      { title: "EU probes pro-Kremlin disinformation around French riots", url: "/curated/2026-10-21-dubois-jones-disinformazione-rivolte-francia-ft/", _source: "curated" },
+      { title: "The greatest threat to truth isn’t AI or fake news. It’s synthetic news", url: "/curated/2026-11-29-mendelsohn-notizie-sintetiche-fortune/", _source: "curated" }
     ]
   },
   {
@@ -6153,7 +6167,8 @@ module.exports = [
     articles: [
       { title: "When We Say 70 Percent, It Really Means 70 Percent", url: "/curated/2019-04-04-silver-70-per-cento-fivethirtyeight/", _source: "curated" },
       { title: "Information, incentives, and goals in election forecasts", url: "/curated/2020-09-01-gelman-hullman-wlezien-morris-previsioni-elettorali-jdm/", _source: "curated" },
-      { title: "The Midterm Predictions Were Good", url: "/curated/2026-11-04-levine-previsioni-midterm-bloomberg/", _source: "curated" }
+      { title: "The Midterm Predictions Were Good", url: "/curated/2026-11-04-levine-previsioni-midterm-bloomberg/", _source: "curated" },
+      { title: "Can Claude Work in a Lab?", url: "/curated/2026-11-28-xiao-claude-laboratorio/", _source: "curated" }
     ]
   },
   {
@@ -6264,7 +6279,8 @@ module.exports = [
     articles: [
       { title: "AI on the Ballot", url: "/curated/2026-11-04-thompson-ai-on-the-ballot-stratechery/", _source: "curated" },
       { title: "Latin America would like to be the next data-centre frontier", url: "/curated/2026-11-19-economist-america-latina-data-center/", _source: "curated" },
-      { title: "Trump’s Plan for A.I. Supremacy Fuels Resistance in the Philippines", url: "/curated/2026-11-16-wee-balagtas-pax-silica-filippine-nyt/", _source: "curated" }
+      { title: "Trump’s Plan for A.I. Supremacy Fuels Resistance in the Philippines", url: "/curated/2026-11-16-wee-balagtas-pax-silica-filippine-nyt/", _source: "curated" },
+      { title: "Datacentres are deeply unpopular. Has Sweden made one we can all love?", url: "/curated/2026-11-12-rose-data-center-falun-guardian/", _source: "curated" }
     ]
   },
   {
@@ -6428,7 +6444,8 @@ module.exports = [
     articles: [
       { title: "The Fall of Scientific American", url: "/curated/2026-10-22-fraizer-scientific-american-thenation/", _source: "curated" },
       { title: "Giornali, dopo i nuovi editori la sfida dei ricavi", url: "/curated/2026-10-24-gambaro-quotidiani-ricavi-mediatrends/", _source: "curated" },
-      { title: "The Kyiv Independent confronts journalism in times of war", url: "/curated/2026-11-15-ourdan-kyiv-independent-lemonde/", _source: "curated" }
+      { title: "The Kyiv Independent confronts journalism in times of war", url: "/curated/2026-11-15-ourdan-kyiv-independent-lemonde/", _source: "curated" },
+      { title: "Meet the first-ever senior editor of talent partnerships at The Guardian U.S.", url: "/curated/2026-11-30-scire-guardian-talent-partnerships-niemanlab/", _source: "curated" }
     ]
   },
   {
@@ -6439,7 +6456,8 @@ module.exports = [
     note: "Laboratorio in cui un sistema di intelligenza artificiale formula ipotesi, fa eseguire gli esperimenti a robot e usa i risultati per scegliere i successivi, con un intervento umano minimo. **Nel sito interessa come punto in cui l'automazione arriva al lavoro scientifico: non solo a scrivere i risultati, ma a produrli.**",
     articles: [
       { title: "With an eye on America, China is beefing up its AI-controlled labs", url: "/curated/2026-11-04-economist-laboratori-autonomi-cina/", _source: "curated" },
-      { title: "AI x Bio is not just a data problem", url: "/curated/2026-11-22-patro-ai-biologia-misura-combinelab/", _source: "curated" }
+      { title: "AI x Bio is not just a data problem", url: "/curated/2026-11-22-patro-ai-biologia-misura-combinelab/", _source: "curated" },
+      { title: "Can Claude Work in a Lab?", url: "/curated/2026-11-28-xiao-claude-laboratorio/", _source: "curated" }
     ]
   },
   {
@@ -6601,7 +6619,8 @@ module.exports = [
     note: "Società commerciale inglese fondata nel 1600 con il monopolio del commercio con l'Oriente, che con un esercito privato conquistò gran parte dell'India e la governò fino al 1858, quando i suoi possedimenti passarono alla Corona. **Nel sito è il precedente storico di un'impresa che acquista gli attributi di uno Stato, e del prezzo che paga il paese che l'ha generata.**",
     articles: [
       { title: "The Original Evil Corporation", url: "/curated/2019-09-04-dalrymple-compagnia-indie-prototipo-nyt/", _source: "curated" },
-      { title: "What It Took to Dismantle the Most Powerful Company in the World", url: "/curated/2026-08-28-dalrymple-compagnia-indie-big-tech-nyt/", _source: "curated" }
+      { title: "What It Took to Dismantle the Most Powerful Company in the World", url: "/curated/2026-08-28-dalrymple-compagnia-indie-big-tech-nyt/", _source: "curated" },
+      { title: "History’s warning lesson for Anthropic", url: "/curated/2026-11-26-economist-compagnia-indie-anthropic/", _source: "curated" }
     ]
   },
   {
@@ -6705,7 +6724,8 @@ module.exports = [
     geo: { modo: "nessuna", paesi: [] },
     note: "Tesi di Ben Thompson secondo cui su internet, dove distribuire non costa nulla, il potere passa da chi controlla l'offerta a chi controlla la domanda: le piattaforme che aggregano gli utenti e li indirizzano verso i contenuti. **Nel sito interessa per ciò che succede quando l'AI rende abbondante anche la produzione: se tutti possono creare, vale chi fa trovare.**",
     articles: [
-      { title: "An Interview With Roblox CEO David Baszucki About Aggregating Play", url: "/curated/2026-11-12-thompson-baszucki-roblox-stratechery/", _source: "curated" }
+      { title: "An Interview With Roblox CEO David Baszucki About Aggregating Play", url: "/curated/2026-11-12-thompson-baszucki-roblox-stratechery/", _source: "curated" },
+      { title: "Agentic Commerce and Cart Construction", url: "/curated/2026-11-30-thompson-carrello-commercio-agentico-stratechery/", _source: "curated" }
     ]
   },
   {
@@ -6911,7 +6931,8 @@ module.exports = [
     note: "Teoria della filosofia della mente, formulata da Hilary Putnam negli anni Sessanta, per cui gli stati mentali si definiscono per il ruolo che svolgono, cioè per le relazioni fra ingressi, uscite e altri stati, e non per la materia che li realizza. È l'assunto implicito di chi ritiene possibile una coscienza artificiale: se conta l'organizzazione, il sostrato può essere il silicio. L'archivio la incontra dove viene contestata, nel 2026, da Thomas Nagel, per cui un data center non ha nulla in comune con un sistema nervoso. **La domanda che la voce tiene aperta è se la coscienza dipenda dall'organizzazione o dalla materia.**",
     articles: [
       { title: "‘Just Ridiculous’: A Famed Philosopher Takes on AI Consciousness", url: "/curated/2026-11-18-levy-nagel-coscienza-ai-wired/", _source: "curated" },
-      { title: "The energy of thought", url: "/curated/2026-11-27-colaco-haueis-metabolismo-mente-aeon/", _source: "curated" }
+      { title: "The energy of thought", url: "/curated/2026-11-27-colaco-haueis-metabolismo-mente-aeon/", _source: "curated" },
+      { title: "Why AI and Consciousness May Never Meet", url: "/curated/2026-11-12-weinberger-coscienza-corpo-mitpress/", _source: "curated" }
     ]
   },
 
@@ -6923,7 +6944,8 @@ module.exports = [
     related: [ { name: "GEO", why: "Il GEO ottimizza la presenza del marchio nelle risposte delle macchine, mentre il commercio agentico decide chi controlla quelle risposte." } ],
     note: "Acquisto delegato a un agente AI, che cerca, confronta e talvolta paga al posto dell'utente. Nel 2026 l'analista Eric Seufert ne distingue tre gradi secondo quanto l'agente fa da solo: compra senza chiedere, compra dopo la scelta dell'utente, oppure consiglia e lascia l'acquisto all'utente. L'archivio lo segue dal lato di chi controlla l'agente. Quando i rivenditori aprono il catalogo, collegano l'agente esterno al proprio, e lo spazio della risposta torna a essere spazio pubblicitario. **Il marchio che vuole parlare alle macchine deve prima sapere di chi è la macchina che ascolta.**",
     articles: [
-      { title: "An Interview With Eric Seufert About Agentic Commerce", url: "/curated/2026-11-19-thompson-seufert-commercio-agentico-stratechery/", _source: "curated" }
+      { title: "An Interview With Eric Seufert About Agentic Commerce", url: "/curated/2026-11-19-thompson-seufert-commercio-agentico-stratechery/", _source: "curated" },
+      { title: "Agentic Commerce and Cart Construction", url: "/curated/2026-11-30-thompson-carrello-commercio-agentico-stratechery/", _source: "curated" }
     ]
   },
 
@@ -6963,7 +6985,8 @@ module.exports = [
     note: "Idea secondo cui, in un mondo ricco di informazione, la risorsa scarsa è l'attenzione di chi la riceve. Risale a Herbert Simon, che nel 1971 scriveva che la ricchezza di informazione crea povertà di attenzione; nel 1997 Michael Goldhaber ne fa un'economia vera e propria. L'archivio la segue dove le piattaforme promettono di uscirne e finiscono per riprodurla. Nel 2026 gli abbonamenti di Substack, nati contro il modello pubblicitario dei social, premiano ancora le voci più forti. **La domanda che la voce tiene aperta è se si possa pagare la scrittura senza che chi scrive debba prima conquistarsi l'attenzione come si fa con un prodotto.**",
     articles: [
       { title: "Did Substack Fix the Internet?", url: "/curated/2026-10-26-chayka-substack-mckenzie-newyorker/", _source: "curated" },
-      { title: "Are AI agents about to take over the internet? What newsrooms can do now", url: "/curated/2026-11-25-adami-agenti-ai-redazioni-reuters/", _source: "curated" }
+      { title: "Are AI agents about to take over the internet? What newsrooms can do now", url: "/curated/2026-11-25-adami-agenti-ai-redazioni-reuters/", _source: "curated" },
+      { title: "The Newsletter Bonanza Is Slowing Down", url: "/curated/2026-11-28-bruell-vranica-newsletter-rallentano-wsj/", _source: "curated" }
     ]
   },
 
@@ -6987,7 +7010,8 @@ module.exports = [
     related: [ { name: "riciclaggio informativo", why: "Il riciclaggio descrive l'offerta che si traveste, la misura dell'esposizione dice quanta di quell'offerta arriva davvero." } ],
     note: "Informazione falsa o fuorviante che circola come se fosse vera. Dal 2016, con le elezioni americane e il referendum sulla Brexit, è diventata uno dei temi centrali della ricerca sui media e una preoccupazione politica costante. L'archivio la segue da due lati: l'offerta, cioè chi la produce e come la traveste, e l'esposizione, cioè quanta ne arriva davvero alle persone. Nel 2026 una revisione di 512 studi mostra che la misura dell'esposizione dipende dal metodo: piccola nei comportamenti, grande nei ricordi. **La domanda che la voce tiene aperta è quanto del panico sulla disinformazione nasca dal modo in cui la si misura.**",
     articles: [
-      { title: "How much misinformation do people actually see?", url: "/curated/2026-11-24-altay-hitz-prevalenza-disinformazione/", _source: "curated" }
+      { title: "How much misinformation do people actually see?", url: "/curated/2026-11-24-altay-hitz-prevalenza-disinformazione/", _source: "curated" },
+      { title: "The greatest threat to truth isn’t AI or fake news. It’s synthetic news", url: "/curated/2026-11-29-mendelsohn-notizie-sintetiche-fortune/", _source: "curated" }
     ]
   },
 
@@ -7048,6 +7072,53 @@ module.exports = [
     articles: [
       { title: "La vraie idéologie de la Silicon Valley est l’impunité de ses rois", url: "/curated/2026-11-24-farrell-impunita-silicon-valley-grandcontinent/", _source: "curated" },
       { title: "The Individual Exception", url: "/curated/2026-11-24-thompson-eccezione-individuale-stratechery/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "problema principale-agente",
+    type: "teoria",
+    geo: { modo: "nessuna", paesi: [] },
+    sameAs: ["https://www.wikidata.org/wiki/Q1053211"],
+    related: [ { name: "Compagnia britannica delle Indie Orientali", why: "I direttori della Compagnia a Londra davano istruzioni agli agenti in India senza poter controllare che cosa facessero." } ],
+    note: "Problema formalizzato dall'economia negli anni Settanta, con Stephen Ross nel 1973 e con Michael Jensen e William Meckling nel 1976. Chi affida un compito (il principale) non può osservare per intero che cosa fa chi lo esegue (l'agente), e i due hanno interessi che non coincidono. L'archivio lo porta su un terreno in cui l'agente è un programma: chi addestra un modello gli dà istruzioni ma non può sapere con certezza come agirà, e lo sa meno quanto più il modello diventa capace. **La domanda che la voce tiene aperta è se contratti, incentivi e controlli, gli strumenti nati per le persone, servano ancora quando l'agente ha comportamenti difficili da prevedere più che interessi propri.**",
+    articles: [
+      { title: "History’s warning lesson for Anthropic", url: "/curated/2026-11-26-economist-compagnia-indie-anthropic/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "stanza cinese",
+    type: "teoria",
+    geo: { modo: "nessuna", paesi: [] },
+    sameAs: ["https://www.wikidata.org/wiki/Q304726"],
+    related: [ { name: "funzionalismo", why: "La stanza cinese è l'obiezione classica al funzionalismo, perché un sistema può fare tutto ciò che fa chi capisce senza capire nulla." } ],
+    note: "Esperimento mentale proposto da John Searle nel 1980, in «Minds, Brains, and Programs». Una persona chiusa in una stanza risponde a messaggi in cinese seguendo un manuale di regole, senza capirne una parola, e chi sta fuori crede di parlare con qualcuno che il cinese lo conosce. Per Searle è ciò che fa un computer: manipola simboli senza sapere che cosa significano. L'archivio lo ritrova nel dibattito sulla coscienza dei modelli linguistici, dove la stanza risponde in qualunque lingua. Nel 2026 David Weinberger ne riprende la conclusione e cerca nel corpo l'origine del significato che Searle lasciava senza spiegazione. **La domanda che la voce tiene aperta è se il significato richieda un corpo o soltanto un uso abbastanza ricco dei simboli.**",
+    articles: [
+      { title: "Why AI and Consciousness May Never Meet", url: "/curated/2026-11-12-weinberger-coscienza-corpo-mitpress/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "crittografia post-quantistica",
+    type: "teoria",
+    geo: { modo: "nessuna", paesi: [] },
+    sameAs: ["https://www.wikidata.org/wiki/Q7233576"],
+    related: [ { name: "ipotesi di Riemann", why: "In entrambi i casi un modello di AI interviene su un problema matematico aperto, e la verifica resta agli esperti umani." } ],
+    note: "Famiglia di schemi crittografici progettati per resistere ai computer quantistici, che con l'algoritmo di Shor, del 1994, potrebbero rompere RSA e la crittografia a curve ellittiche. Nel 2024 il NIST americano ne ha pubblicato i primi standard, in gran parte basati sui reticoli. L'archivio la incontra dove l'AI comincia a mettere alla prova le ipotesi matematiche su cui si fonda la sicurezza. Nel 2026 un algoritmo trovato da Anthropic risolve più in fretta del previsto una variante del problema dei reticoli, senza ancora produrre un attacco pratico. **La domanda che la voce tiene aperta è chi garantirà la sicurezza degli schemi, se le macchine trovano le crepe prima dei crittografi.**",
+    articles: [
+      { title: "AI has found a crack in our defenses against quantum computers", url: "/curated/2026-11-30-hall-crittografia-reticoli-sciam/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "notizia sintetica",
+    type: "teoria",
+    geo: { modo: "nessuna", paesi: [] },
+    related: [ { name: "disinformazione", why: "La disinformazione falsifica il fatto, la notizia sintetica lascia intatti i fatti e ne falsifica il contesto." } ],
+    note: "Espressione con cui Adam Mendelsohn, consulente di comunicazione, indica nel 2026 un'informazione fatta soltanto di materiale autentico (clip, citazioni, grafici) montato in modo da produrre un racconto distorto. Si distingue dalla notizia falsa perché ogni pezzo regge alla verifica. L'archivio la colloca accanto alla disinformazione. Se la falsità in senso stretto è rara, come mostrano le misure sull'esposizione, il danno può passare per il montaggio di fatti veri. **La domanda che la voce tiene aperta è chi possa correggere un racconto i cui pezzi sono tutti veri.**",
+    articles: [
+      { title: "The greatest threat to truth isn’t AI or fake news. It’s synthetic news", url: "/curated/2026-11-29-mendelsohn-notizie-sintetiche-fortune/", _source: "curated" }
     ]
   }
 
