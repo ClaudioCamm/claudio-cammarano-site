@@ -11,3 +11,7 @@ deploy-*.zip
 .claude/
 .build-trash/
 .git-lock-trash/
+
+# Copia locale di un documento che vive nel Project (claude/schede-coda-2026-11-20.md).
+# Ignorato per nome e non per pattern, cosi' un .md nuovo in radice resta visibile.
+/schede-coda-2026-11-20.md
