@@ -299,6 +299,12 @@ const registri = {
     uri: "http://bartoc.org/en/node/21175",
     url: "https://bartoc.org/en/node/21175",
     dal: "2026-11-03"
+  },
+  fairsharing: {
+    id: "9397",
+    url: "https://fairsharing.org/9397",
+    dal: "2026-10-19",
+    stato: "In Development"
   }
 };
 

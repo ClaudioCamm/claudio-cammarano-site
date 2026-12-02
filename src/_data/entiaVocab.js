@@ -52,7 +52,7 @@ module.exports = {
   "dct:description": bilingue("Notazione editoriale a cinque strati per archivi curati: che cosa un pezzo è per chi lo tiene, dichiarato pezzo per pezzo.", EN.scheme.description),
   "dct:creator": { "@id": ORCID, name: "Claudio Cammarano" },
   "dct:license": entia.licenza.url,
-  "dct:identifier": ["https://doi.org/" + entia.deposito.doi, entia.registri.bartoc.uri],
+  "dct:identifier": ["https://doi.org/" + entia.deposito.doi, entia.registri.bartoc.uri, entia.registri.fairsharing.url],
   "dct:hasVersion": entia.spec,
   "dct:modified": entia.deposito.depositato,
   "dct:language": ["it", "en"],
