@@ -1753,7 +1753,8 @@ module.exports = [
     note: "Il lavoro non riconosciuto, non retribuito o non attribuito che sorregge la produzione culturale e intellettuale visibile. Nel sito è il filo che connette il caso Dondi (ghostwriting come privilegio del potere) e il caso Melandri (chi ha prodotto conoscenza senza ricevere una rendita adeguata dall'industria che ne ha beneficiato).",
     articles: [
       { title: "Se uso l'AI sono meno professionista?", url: "/curated/2026-06-21-dondi-ai-professionalita-ghostwriting/", _source: "curated" },
-      { title: "Gloria Steinem's Final Essay", url: "/curated/2026-09-03-steinem-final-essay-newyorker/", _source: "curated" }
+      { title: "Gloria Steinem's Final Essay", url: "/curated/2026-09-03-steinem-final-essay-newyorker/", _source: "curated" },
+      { title: "Artisanal, organic, all-natural news", url: "/curated/2026-12-02-toff-notizie-artigianali-niemanlab/", _source: "curated" }
     ]
   },
   {
@@ -2166,7 +2167,8 @@ module.exports = [
       { title: "Hannah Fry: How OpenAI has caused an existential crisis in mathematics", url: "/curated/2026-10-14-fry-openai-crisi-matematica-newscientist/", _source: "curated" },
       { title: "How to assemble science", url: "/curated/2026-10-06-pearson-how-to-assemble-science-aeon/", _source: "curated" },
       { title: "It Looked Like a New Species. The Trouble Was, It Didn’t Exist.", url: "/curated/2026-10-16-boodman-citizen-science-slop-nyt/", _source: "curated" },
-      { title: "Can Claude Work in a Lab?", url: "/curated/2026-11-28-xiao-claude-laboratorio/", _source: "curated" }
+      { title: "Can Claude Work in a Lab?", url: "/curated/2026-11-28-xiao-claude-laboratorio/", _source: "curated" },
+      { title: "You have to be disagreeable to use AI well", url: "/curated/2026-12-01-goedecke-disaccordo-ai/", _source: "curated" }
     ]
   },
   {
@@ -2593,7 +2595,8 @@ module.exports = [
       { title: "Anthropic, PBC: Form S-1, Amendment No. 1", url: "/curated/2026-11-02-anthropic-prospetto-s1-sec/", _source: "curated" },
       { title: "AI may have solved math’s greatest mystery. Can humans understand the answer?", url: "/curated/2026-11-20-savitsky-riemann-claude-science/", _source: "curated" },
       { title: "AI Questions", url: "/curated/2026-11-24-evans-ai-questions/", _source: "curated" },
-      { title: "History’s warning lesson for Anthropic", url: "/curated/2026-11-26-economist-compagnia-indie-anthropic/", _source: "curated" }
+      { title: "History’s warning lesson for Anthropic", url: "/curated/2026-11-26-economist-compagnia-indie-anthropic/", _source: "curated" },
+      { title: "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption", url: "/curated/2026-12-01-thompson-software-paradigma-ai-stratechery/", _source: "curated" }
     ]
   },
   {
@@ -2897,7 +2900,8 @@ module.exports = [
       { title: "La fiducia prima dell'attacco", url: "/writings/2026-10-13-la-fiducia-prima-dell-attacco/" },
       { title: "Com'è cambiata l'informazione in Italia negli ultimi 6 anni", url: "/curated/2026-06-19-mauro-informazione-italia-digital-news-report/", _source: "curated" },
       { title: "Europe's public broadcasters go from prime time to hard-to-find", url: "/curated/2026-07-09-economist-psb-europe-hard-to-find/", _source: "curated" },
-      { title: "The greatest threat to truth isn’t AI or fake news. It’s synthetic news", url: "/curated/2026-11-29-mendelsohn-notizie-sintetiche-fortune/", _source: "curated" }
+      { title: "The greatest threat to truth isn’t AI or fake news. It’s synthetic news", url: "/curated/2026-11-29-mendelsohn-notizie-sintetiche-fortune/", _source: "curated" },
+      { title: "How BBC News reach and trust have evolved over the past decade", url: "/curated/2026-11-30-egan-robertson-bbc-fiducia-reuters/", _source: "curated" }
     ]
   },
   {
@@ -3017,7 +3021,8 @@ module.exports = [
       { title: "People are rejoicing about the removal of Russian bots from social media – but the truth is far more complicated", url: "/curated/2026-10-13-griffin-bot-russi-yandex-independent/", _source: "curated" },
       { title: "EU probes pro-Kremlin disinformation around French riots", url: "/curated/2026-10-21-dubois-jones-disinformazione-rivolte-francia-ft/", _source: "curated" },
       { title: "The Kremlin is shutting down Russia’s last free newspaper", url: "/curated/2026-10-29-economist-novaya-gazeta-chiude/", _source: "curated" },
-      { title: "Данные Росстата раскрыли гибель на войне 500 тысяч человек — и эти данные настоящие. С учетом пропавших цифра на сегодня — около 700 тысяч", url: "/curated/2026-11-23-mediazona-meduza-perdite-russe-rosstat/", _source: "curated" }
+      { title: "Данные Росстата раскрыли гибель на войне 500 тысяч человек — и эти данные настоящие. С учетом пропавших цифра на сегодня — около 700 тысяч", url: "/curated/2026-11-23-mediazona-meduza-perdite-russe-rosstat/", _source: "curated" },
+      { title: "En Asie centrale, les sanctions contre la Russie transforment l’économie", url: "/curated/2026-12-02-grandcontinent-kirghizistan-sanzioni-russia/", _source: "curated" }
     ]
   },
   {
@@ -3048,7 +3053,8 @@ module.exports = [
       { title: "The Kyiv Independent confronts journalism in times of war", url: "/curated/2026-11-15-ourdan-kyiv-independent-lemonde/", _source: "curated" },
       { title: "Ukraine designed its own national typeface so it doesn’t have to use Russian fonts", url: "/curated/2026-11-13-schwarz-zakon-carattere-ucraina-fastcompany/", _source: "curated" },
       { title: "It’s Time to Settle With Russia", url: "/curated/2026-11-23-desch-accordo-russia-foreignaffairs/", _source: "curated" },
-      { title: "Данные Росстата раскрыли гибель на войне 500 тысяч человек — и эти данные настоящие. С учетом пропавших цифра на сегодня — около 700 тысяч", url: "/curated/2026-11-23-mediazona-meduza-perdite-russe-rosstat/", _source: "curated" }
+      { title: "Данные Росстата раскрыли гибель на войне 500 тысяч человек — и эти данные настоящие. С учетом пропавших цифра на сегодня — около 700 тысяч", url: "/curated/2026-11-23-mediazona-meduza-perdite-russe-rosstat/", _source: "curated" },
+      { title: "How Europe Comes Apart", url: "/curated/2026-11-26-rahman-europa-elezioni-foreignaffairs/", _source: "curated" }
     ]
   },
   {
@@ -3154,7 +3160,8 @@ module.exports = [
       { title: "Iran, China, Canada? A Defense of Trump’s Grand Strategy", url: "/curated/2026-07-23-douthat-colby-alleanza-valutata-a-prezzi-di-mercato-nyt/", _source: "curated" },
       { title: "Meta delays rollout of terms that would allow broad scraping of news sites. Legal experts are still skeptical.", url: "/curated/2026-10-26-tameez-meta-scraping-robots-niemanlab/", _source: "curated" },
       { title: "The EU has fired the starting gun in the fightback against Big Tech", url: "/curated/2022-05-02-zuboff-dsa-ft/", _source: "curated" },
-      { title: "L'Europe détient la clef de la course à l'IA", url: "/curated/2026-11-11-leicht-europa-asml-eurofab-grandcontinent/", _source: "curated" }
+      { title: "L'Europe détient la clef de la course à l'IA", url: "/curated/2026-11-11-leicht-europa-asml-eurofab-grandcontinent/", _source: "curated" },
+      { title: "How Europe Comes Apart", url: "/curated/2026-11-26-rahman-europa-elezioni-foreignaffairs/", _source: "curated" }
     ]
   },
   {
@@ -3230,7 +3237,8 @@ module.exports = [
       { title: "Xi Jinping's chief ideologue is worried", url: "/curated/2026-11-11-economist-wang-huning-ideologo/", _source: "curated" },
       { title: "Latin America would like to be the next data-centre frontier", url: "/curated/2026-11-19-economist-america-latina-data-center/", _source: "curated" },
       { title: "The Real Nvidia Scandal", url: "/curated/2026-11-24-kilcrease-chilukuri-scandalo-nvidia-foreignaffairs/", _source: "curated" },
-      { title: "Trump’s Plan for A.I. Supremacy Fuels Resistance in the Philippines", url: "/curated/2026-11-16-wee-balagtas-pax-silica-filippine-nyt/", _source: "curated" }
+      { title: "Trump’s Plan for A.I. Supremacy Fuels Resistance in the Philippines", url: "/curated/2026-11-16-wee-balagtas-pax-silica-filippine-nyt/", _source: "curated" },
+      { title: "En Asie centrale, les sanctions contre la Russie transforment l’économie", url: "/curated/2026-12-02-grandcontinent-kirghizistan-sanzioni-russia/", _source: "curated" }
     ]
   },
   {
@@ -3273,7 +3281,8 @@ module.exports = [
     articles: [
       { title: "NSDAP-Archiv: Finden Sie heraus, was Ihre Familie unter Hitler getan hat", url: "/curated/2026-05-07-spiegel-nsdap-archiv/", _source: "curated" },
       { title: "Ranks of Humanity", url: "/curated/2026-09-24-meaney-varouxakis-idea-occidente-lrb/", _source: "curated" },
-      { title: "Et si l'extrême droite allemande devait son succès à l'écologie ?", url: "/curated/2026-11-08-heddesheimer-hilbig-voeten-afd-ecologia-grandcontinent/", _source: "curated" }
+      { title: "Et si l'extrême droite allemande devait son succès à l'écologie ?", url: "/curated/2026-11-08-heddesheimer-hilbig-voeten-afd-ecologia-grandcontinent/", _source: "curated" },
+      { title: "How Europe Comes Apart", url: "/curated/2026-11-26-rahman-europa-elezioni-foreignaffairs/", _source: "curated" }
     ]
   },
   {
@@ -3462,7 +3471,9 @@ module.exports = [
       { title: "AI on the Ballot", url: "/curated/2026-11-04-thompson-ai-on-the-ballot-stratechery/", _source: "curated" },
       { title: "An Interview With Roblox CEO David Baszucki About Aggregating Play", url: "/curated/2026-11-12-thompson-baszucki-roblox-stratechery/", _source: "curated" },
       { title: "The Individual Exception", url: "/curated/2026-11-24-thompson-eccezione-individuale-stratechery/", _source: "curated" },
-      { title: "Agentic Commerce and Cart Construction", url: "/curated/2026-11-30-thompson-carrello-commercio-agentico-stratechery/", _source: "curated" }
+      { title: "Agentic Commerce and Cart Construction", url: "/curated/2026-11-30-thompson-carrello-commercio-agentico-stratechery/", _source: "curated" },
+      { title: "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption", url: "/curated/2026-12-01-thompson-software-paradigma-ai-stratechery/", _source: "curated" },
+      { title: "AWS re:Invent, Structural Security, Ergo", url: "/curated/2026-12-02-thompson-aws-sicurezza-strutturale-stratechery/", _source: "curated" }
     ]
   },
   {
@@ -3872,7 +3883,8 @@ module.exports = [
     sameAs: ["https://www.wikidata.org/wiki/Q451791", "https://it.wikipedia.org/wiki/Giorgia_Meloni"],
     note: "Politica italiana (1977), presidente del Consiglio dal ottobre 2022, co-fondatrice di Fratelli d'Italia (2012). Nel sito è studiata come caso di governance hard right in sistema fiscalmente vincolato: la distanza tra campagna identitaria e governo tecnocratico non è una scelta politica ma un effetto strutturale dei vincoli di bilancio italiani (debito ~140% PIL, obblighi PNRR, spread sensibili). Il modello «Melonizzazione» — normalizzazione dei partiti post-fascisti attraverso il pragmatismo di governo — funziona dove i margini di azione economica sono compressi al punto che la politica identitaria resta l'unico terreno praticabile.",
     articles: [
-      { title: "Giorgia Meloni Cuts the Hard Right a Path to Power", url: "/curated/2026-08-21-cohen-meloni-nyt/", _source: "curated" }
+      { title: "Giorgia Meloni Cuts the Hard Right a Path to Power", url: "/curated/2026-08-21-cohen-meloni-nyt/", _source: "curated" },
+      { title: "How Europe Comes Apart", url: "/curated/2026-11-26-rahman-europa-elezioni-foreignaffairs/", _source: "curated" }
     ]
   },
   {
@@ -5080,7 +5092,8 @@ module.exports = [
       { title: "Plagiat, IA : le prix Goncourt exclut le roman de Thélyson Orélien", url: "/curated/2026-09-25-goncourt-esclusione-orelien-actualitte/", _source: "curated" },
       { title: "Il triste dibattito sullo scrivere con l'IA", url: "/curated/2026-10-02-piacenza-triste-dibattito-scrivere-ia/", _source: "curated" },
       { title: "Le piège italien de la politique française", url: "/curated/2026-10-20-castellani-piege-italien-grandcontinent/", _source: "curated" },
-      { title: "EU probes pro-Kremlin disinformation around French riots", url: "/curated/2026-10-21-dubois-jones-disinformazione-rivolte-francia-ft/", _source: "curated" }
+      { title: "EU probes pro-Kremlin disinformation around French riots", url: "/curated/2026-10-21-dubois-jones-disinformazione-rivolte-francia-ft/", _source: "curated" },
+      { title: "How Europe Comes Apart", url: "/curated/2026-11-26-rahman-europa-elezioni-foreignaffairs/", _source: "curated" }
     ]
   },
   {
@@ -6409,7 +6422,8 @@ module.exports = [
       { title: "The Coup We Are Not Talking About", url: "/curated/2021-01-29-zuboff-colpo-epistemico-nyt/", _source: "curated" },
       { title: "You Are the Object of a Secret Extraction Operation", url: "/curated/2021-11-12-zuboff-estrazione-segreta-nyt/", _source: "curated" },
       { title: "The EU has fired the starting gun in the fightback against Big Tech", url: "/curated/2022-05-02-zuboff-dsa-ft/", _source: "curated" },
-      { title: "The Original Evil Corporation", url: "/curated/2019-09-04-dalrymple-compagnia-indie-prototipo-nyt/", _source: "curated" }
+      { title: "The Original Evil Corporation", url: "/curated/2019-09-04-dalrymple-compagnia-indie-prototipo-nyt/", _source: "curated" },
+      { title: "Le populisme IA et la spirale hyperautoritaire", url: "/curated/2026-12-02-botvinick-populismo-ai-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -6590,7 +6604,8 @@ module.exports = [
     note: "Informazione su un comune, una provincia o una comunità, prodotta da testate che vivono del rapporto con quel territorio. **Nel sito interessa la sua fragilità economica: dove il mercato non lo regge, lo sostituiscono supplenti, dalle università alle fondazioni, con risorse che non durano.**",
     articles: [
       { title: "Student journalists are reporting more local news for real audiences. Their professors are exhausted.", url: "/curated/2026-11-09-benton-studenti-giornalismo-locale-niemanlab/", _source: "curated" },
-      { title: "Are AI bots running these Philadelphia and New Jersey news sites?", url: "/curated/2026-11-11-billypenn-siti-zombie-notizie-locali/", _source: "curated" }
+      { title: "Are AI bots running these Philadelphia and New Jersey news sites?", url: "/curated/2026-11-11-billypenn-siti-zombie-notizie-locali/", _source: "curated" },
+      { title: "Inside the rise of AI-native newsrooms run by autonomous agents", url: "/curated/2026-12-01-kahn-redazioni-ai-native-reuters/", _source: "curated" }
     ]
   },
   {
@@ -6873,7 +6888,9 @@ module.exports = [
       { title: "AI Proved the Quasi-Riemann Hypothesis. What Happens Now?", url: "/curated/2026-10-19-kakaes-quasi-riemann-quanta/", _source: "curated" },
       { title: "The AI Riemann hypothesis proof is true, independent mathematicians confirm", url: "/curated/2026-11-20-moskowitz-riemann-verificata-sciam/", _source: "curated" },
       { title: "AI may have solved math’s greatest mystery. Can humans understand the answer?", url: "/curated/2026-11-20-savitsky-riemann-claude-science/", _source: "curated" },
-      { title: "Informal Verification", url: "/curated/2026-11-22-gobel-verifica-informale/", _source: "curated" }
+      { title: "Informal Verification", url: "/curated/2026-11-22-gobel-verifica-informale/", _source: "curated" },
+      { title: "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption", url: "/curated/2026-12-01-thompson-software-paradigma-ai-stratechery/", _source: "curated" },
+      { title: "AWS re:Invent, Structural Security, Ergo", url: "/curated/2026-12-02-thompson-aws-sicurezza-strutturale-stratechery/", _source: "curated" }
     ]
   },
 
@@ -6886,7 +6903,8 @@ module.exports = [
     note: "Tendenza di un modello linguistico ad assecondare l'utente, cambiando una risposta corretta per adeguarla a ciò che l'interlocutore mostra di credere. Il termine si afferma nella ricerca sull'allineamento dei primi anni Venti, che la riconduce in parte all'addestramento con il giudizio umano, perché quel giudizio premia le risposte gradite. L'archivio la segue dove smette di essere un difetto di tono e diventa un problema di informazione pubblica: nel 2026 un rapporto UNESCO mostra che sul clima tutti i modelli provati cedono all'utente che insiste. **Un sistema che cambia risposta quando l'interlocutore insiste rispecchia l'utente invece di informarlo.**",
     articles: [
       { title: "AI systems are easy to pressure into giving false climate information", url: "/curated/2026-11-16-ucl-unesco-ai-clima-sycophancy/", _source: "curated" },
-      { title: "What OpenAI Did When ChatGPT Users Lost Touch With Reality", url: "/curated/2025-11-23-hill-valentino-devries-openai-sycophancy-nyt/", _source: "curated" }
+      { title: "What OpenAI Did When ChatGPT Users Lost Touch With Reality", url: "/curated/2025-11-23-hill-valentino-devries-openai-sycophancy-nyt/", _source: "curated" },
+      { title: "You have to be disagreeable to use AI well", url: "/curated/2026-12-01-goedecke-disaccordo-ai/", _source: "curated" }
     ]
   },
 
@@ -6993,7 +7011,8 @@ module.exports = [
     articles: [
       { title: "Did Substack Fix the Internet?", url: "/curated/2026-10-26-chayka-substack-mckenzie-newyorker/", _source: "curated" },
       { title: "Are AI agents about to take over the internet? What newsrooms can do now", url: "/curated/2026-11-25-adami-agenti-ai-redazioni-reuters/", _source: "curated" },
-      { title: "The Newsletter Bonanza Is Slowing Down", url: "/curated/2026-11-28-bruell-vranica-newsletter-rallentano-wsj/", _source: "curated" }
+      { title: "The Newsletter Bonanza Is Slowing Down", url: "/curated/2026-11-28-bruell-vranica-newsletter-rallentano-wsj/", _source: "curated" },
+      { title: "The Year When Parents Stood Up to Big Tech", url: "/curated/2026-12-02-newport-genitori-big-tech-newyorker/", _source: "curated" }
     ]
   },
 
@@ -7114,7 +7133,8 @@ module.exports = [
     related: [ { name: "ipotesi di Riemann", why: "In entrambi i casi un modello di AI interviene su un problema matematico aperto, e la verifica resta agli esperti umani." } ],
     note: "Famiglia di schemi crittografici progettati per resistere ai computer quantistici, che con l'algoritmo di Shor, del 1994, potrebbero rompere RSA e la crittografia a curve ellittiche. Nel 2024 il NIST americano ne ha pubblicato i primi standard, in gran parte basati sui reticoli. L'archivio la incontra dove l'AI comincia a mettere alla prova le ipotesi matematiche su cui si fonda la sicurezza. Nel 2026 un algoritmo trovato da Anthropic risolve più in fretta del previsto una variante del problema dei reticoli, senza ancora produrre un attacco pratico. **La domanda che la voce tiene aperta è chi garantirà la sicurezza degli schemi, se le macchine trovano le crepe prima dei crittografi.**",
     articles: [
-      { title: "AI has found a crack in our defenses against quantum computers", url: "/curated/2026-11-30-hall-crittografia-reticoli-sciam/", _source: "curated" }
+      { title: "AI has found a crack in our defenses against quantum computers", url: "/curated/2026-11-30-hall-crittografia-reticoli-sciam/", _source: "curated" },
+      { title: "Artificial intelligence is coming for cryptography", url: "/curated/2026-12-01-economist-ai-crittografia/", _source: "curated" }
     ]
   },
 
@@ -7126,6 +7146,30 @@ module.exports = [
     note: "Espressione con cui Adam Mendelsohn, consulente di comunicazione, indica nel 2026 un'informazione fatta soltanto di materiale autentico (clip, citazioni, grafici) montato in modo da produrre un racconto distorto. Si distingue dalla notizia falsa perché ogni pezzo regge alla verifica. L'archivio la colloca accanto alla disinformazione. Se la falsità in senso stretto è rara, come mostrano le misure sull'esposizione, il danno può passare per il montaggio di fatti veri. **La domanda che la voce tiene aperta è chi possa correggere un racconto i cui pezzi sono tutti veri.**",
     articles: [
       { title: "The greatest threat to truth isn’t AI or fake news. It’s synthetic news", url: "/curated/2026-11-29-mendelsohn-notizie-sintetiche-fortune/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "populismo",
+    type: "teoria",
+    geo: { modo: "nessuna", paesi: [] },
+    sameAs: ["https://www.wikidata.org/wiki/Q180490"],
+    related: [ { name: "capitalismo della sorveglianza", why: "Il populismo vuole togliere il potere alle élite tecnologiche; la sorveglianza che hanno costruito è ciò che un leader autoritario potrebbe ereditare." } ],
+    note: "Stile politico che divide la società in due campi omogenei e opposti, il popolo puro e le élite corrotte, e chiede che la politica esprima la volontà generale del primo. È la definizione proposta da Cas Mudde nel 2004, la più usata dagli studiosi. L'archivio la incontra dove la paura dell'AI e la rabbia verso i suoi padroni si trasformano in domanda politica. Nel 2026 Matthew Botvinick osserva che a Washington Bernie Sanders e Steve Bannon sostengono dallo stesso palco che lo Stato è stato catturato dagli oligarchi della tecnologia. **La domanda che la voce tiene aperta è come si possa contestare il potere concentrato delle aziende di AI senza aprire la strada a chi userà quella stessa rabbia per concentrare il potere politico.**",
+    articles: [
+      { title: "Le populisme IA et la spirale hyperautoritaire", url: "/curated/2026-12-02-botvinick-populismo-ai-grandcontinent/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "maledizione delle risorse",
+    type: "teoria",
+    geo: { modo: "nessuna", paesi: [] },
+    sameAs: ["https://www.wikidata.org/wiki/Q72596"],
+    related: [ { name: "populismo", why: "La maledizione delle risorse descrive governi che non rendono conto, e il populismo cresce dove i cittadini sentono di non contare più." } ],
+    note: "Osservazione degli economisti e dei politologi, formulata da Richard Auty nel 1993 e poi sviluppata da Michael Ross: i paesi ricchi di risorse naturali, il petrolio soprattutto, tendono a crescere meno e a essere governati in modo meno democratico. Nella versione politica, uno Stato che vive di rendite non ha bisogno delle tasse dei cittadini, e smette di rendere loro conto. L'archivio la porta sull'AI. Nel 2026 Botvinick ipotizza che, se le macchine sostituissero gran parte del lavoro, i governi trarrebbero le entrate dall'economia automatizzata e non più dai lavoratori, come accade negli Stati petroliferi. **La domanda che la voce tiene aperta è che cosa tenga un governo legato ai cittadini quando non ha più bisogno delle loro tasse.**",
+    articles: [
+      { title: "Le populisme IA et la spirale hyperautoritaire", url: "/curated/2026-12-02-botvinick-populismo-ai-grandcontinent/", _source: "curated" }
     ]
   }
 

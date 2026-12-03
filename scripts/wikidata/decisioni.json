@@ -200,7 +200,9 @@
     "realizzabilità multipla": "Q1414884",
     "problema principale-agente": "Q1053211",
     "stanza cinese": "Q304726",
-    "crittografia post-quantistica": "Q7233576"
+    "crittografia post-quantistica": "Q7233576",
+    "populismo": "Q180490",
+    "maledizione delle risorse": "Q72596"
   },
   "nessun_qid": {
     "cosmotecnica": "Solo il libro di Yuk Hui ha un elemento: il concetto eredita la geografia dal teorico.",
@@ -1092,6 +1094,14 @@
       "paesi": []
     },
     "notizia sintetica": {
+      "modo": "nessuna",
+      "paesi": []
+    },
+    "populismo": {
+      "modo": "nessuna",
+      "paesi": []
+    },
+    "maledizione delle risorse": {
       "modo": "nessuna",
       "paesi": []
     }
