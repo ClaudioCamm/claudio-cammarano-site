@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-22",
+ "updated": "2026-12-07",
  "groups": [
   {
    "key": "reading-batch-1",
@@ -2314,6 +2314,135 @@
      ]
     },
     {
+     "slug": "goldacre-2019",
+     "key": "2KHZBRSC",
+     "title": "COMPare: a prospective cohort study correcting and monitoring 58 misreported trials in real time",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Goldacre",
+       "first": "Ben"
+      },
+      {
+       "last": "Drysdale",
+       "first": "Henry"
+      },
+      {
+       "last": "Dale",
+       "first": "Aaron"
+      },
+      {
+       "last": "Milosevic",
+       "first": "Ioan"
+      },
+      {
+       "last": "Slade",
+       "first": "Eirion"
+      },
+      {
+       "last": "Hartley",
+       "first": "Philip"
+      },
+      {
+       "last": "Marston",
+       "first": "Cicely"
+      },
+      {
+       "last": "Powell-Smith",
+       "first": "Anna"
+      },
+      {
+       "last": "Heneghan",
+       "first": "Carl"
+      },
+      {
+       "last": "Mahtani",
+       "first": "Kamal R."
+      }
+     ],
+     "year": "2019",
+     "publisher": "",
+     "isbn": "",
+     "doi": "10.1186/s13063-019-3173-2",
+     "type": "journalArticle",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "Bibliography for Checks",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "2KHZBRSC"
+     ]
+    },
+    {
+     "slug": "kerr-1998",
+     "key": "9YHKYRHA",
+     "title": "HARKing: Hypothesizing After the Results are Known",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Kerr",
+       "first": "Norbert L."
+      }
+     ],
+     "year": "1998",
+     "publisher": "",
+     "isbn": "",
+     "doi": "10.1207/s15327957pspr0203_4",
+     "type": "journalArticle",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "Bibliography for Checks",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "9YHKYRHA"
+     ]
+    },
+    {
+     "slug": "konstantinovskiy-2021",
+     "key": "8N47HM5Z",
+     "title": "Toward Automated Factchecking: Developing an Annotation Schema and Benchmark for Consistent Automated Claim Detection",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Konstantinovskiy",
+       "first": "Lev"
+      },
+      {
+       "last": "Price",
+       "first": "Oliver"
+      },
+      {
+       "last": "Babakar",
+       "first": "Mevan"
+      },
+      {
+       "last": "Zubiaga",
+       "first": "Arkaitz"
+      }
+     ],
+     "year": "2021",
+     "publisher": "",
+     "isbn": "",
+     "doi": "10.1145/3412869",
+     "type": "journalArticle",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "Bibliography for Checks",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "8N47HM5Z"
+     ]
+    },
+    {
      "slug": "krippendorff-2004",
      "key": "GMHWBCCA",
      "title": "Content analysis: an introduction to its methodology",
@@ -2453,6 +2582,96 @@
      ]
     },
     {
+     "slug": "min-2023",
+     "key": "BYE5FV4C",
+     "title": "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Min",
+       "first": "Sewon"
+      },
+      {
+       "last": "Krishna",
+       "first": "Kalpesh"
+      },
+      {
+       "last": "Lyu",
+       "first": "Xinxi"
+      },
+      {
+       "last": "Lewis",
+       "first": "Mike"
+      },
+      {
+       "last": "Yih",
+       "first": "Wen-tau"
+      },
+      {
+       "last": "Koh",
+       "first": "Pang"
+      },
+      {
+       "last": "Iyyer",
+       "first": "Mohit"
+      },
+      {
+       "last": "Zettlemoyer",
+       "first": "Luke"
+      },
+      {
+       "last": "Hajishirzi",
+       "first": "Hannaneh"
+      }
+     ],
+     "year": "2023",
+     "publisher": "Association for Computational Linguistics",
+     "isbn": "",
+     "doi": "10.18653/v1/2023.emnlp-main.741",
+     "type": "conferencePaper",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "Bibliography for Checks",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "BYE5FV4C"
+     ]
+    },
+    {
+     "slug": "s-holtzman-2014",
+     "key": "425MG2I5",
+     "title": "Wittgenstein: To Follow a Rule",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "S HOLTZMAN",
+       "first": ""
+      },
+      {
+       "last": "C M LEICH",
+       "first": ""
+      }
+     ],
+     "year": "2014",
+     "publisher": "Taylor and Francis",
+     "isbn": "9780415382823",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "Bibliography for Checks",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "425MG2I5"
+     ]
+    },
+    {
      "slug": "shanahan-2023",
      "key": "43GUIEAN",
      "title": "Role play with large language models",
@@ -2520,6 +2739,64 @@
      "also_in": [],
      "keys": [
       "6A9TRNER"
+     ]
+    },
+    {
+     "slug": "spanos-2015",
+     "key": "XPYVLUWB",
+     "title": "Error statistical modeling and inference: Where methodology meets ontology",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Spanos",
+       "first": "Aris"
+      },
+      {
+       "last": "Mayo",
+       "first": "Deborah G."
+      }
+     ],
+     "year": "2015",
+     "publisher": "",
+     "isbn": "",
+     "doi": "10.1007/s11229-015-0744-y",
+     "type": "journalArticle",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "Bibliography for Checks",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "XPYVLUWB"
+     ]
+    },
+    {
+     "slug": "toulmin-2003",
+     "key": "CQT8LV9H",
+     "title": "The uses of argument",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Toulmin",
+       "first": "Stephen"
+      }
+     ],
+     "year": "2003",
+     "publisher": "Cambridge University Press",
+     "isbn": "9780521827485",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "Bibliography for Checks",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "CQT8LV9H"
      ]
     }
    ]
@@ -4921,6 +5198,36 @@
      ]
     }
    ]
+  },
+  {
+   "key": "da-mendeley",
+   "en": "Da Mendeley",
+   "blurb": "",
+   "works": []
+  },
+  {
+   "key": "economics",
+   "en": "Economics",
+   "blurb": "",
+   "works": []
+  },
+  {
+   "key": "ethics",
+   "en": "Ethics",
+   "blurb": "",
+   "works": []
+  },
+  {
+   "key": "humanities-media",
+   "en": "Humanities & Media",
+   "blurb": "",
+   "works": []
+  },
+  {
+   "key": "wushu",
+   "en": "Wushu",
+   "blurb": "",
+   "works": []
   }
  ],
  "withdrawn": []
