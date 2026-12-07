@@ -2314,6 +2314,41 @@
      ]
     },
     {
+     "slug": "festinger-1956",
+     "key": "TE7N8QQV",
+     "title": "When Prophecy Fails",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Festinger",
+       "first": "Leon"
+      },
+      {
+       "last": "Riecken",
+       "first": "Henry W."
+      },
+      {
+       "last": "Schachter",
+       "first": "Stanley"
+      }
+     ],
+     "year": "1956",
+     "publisher": "University of Minnesota Press",
+     "isbn": "",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "Bibliography for Checks",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "TE7N8QQV"
+     ]
+    },
+    {
      "slug": "goldacre-2019",
      "key": "2KHZBRSC",
      "title": "COMPare: a prospective cohort study correcting and monitoring 58 misreported trials in real time",
@@ -2797,6 +2832,41 @@
      "also_in": [],
      "keys": [
       "CQT8LV9H"
+     ]
+    },
+    {
+     "slug": "walton-2008",
+     "key": "XMRFGA9L",
+     "title": "Argumentation Schemes",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Walton",
+       "first": "Douglas"
+      },
+      {
+       "last": "Reed",
+       "first": "Chris"
+      },
+      {
+       "last": "Macagno",
+       "first": "Fabrizio"
+      }
+     ],
+     "year": "2008",
+     "publisher": "Cambridge University Press",
+     "isbn": "",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "Bibliography for Checks",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "XMRFGA9L"
      ]
     }
    ]
