@@ -5268,36 +5268,6 @@
      ]
     }
    ]
-  },
-  {
-   "key": "da-mendeley",
-   "en": "Da Mendeley",
-   "blurb": "",
-   "works": []
-  },
-  {
-   "key": "economics",
-   "en": "Economics",
-   "blurb": "",
-   "works": []
-  },
-  {
-   "key": "ethics",
-   "en": "Ethics",
-   "blurb": "",
-   "works": []
-  },
-  {
-   "key": "humanities-media",
-   "en": "Humanities & Media",
-   "blurb": "",
-   "works": []
-  },
-  {
-   "key": "wushu",
-   "en": "Wushu",
-   "blurb": "",
-   "works": []
   }
  ],
  "withdrawn": []
