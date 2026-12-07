@@ -2,7 +2,8 @@
 layout: layouts/catena.njk
 title: "Chi decide che cosa si legge"
 date: 2026-12-01T11:00:00Z
-description: "Gli adulti che leggono e giocano da bambini, i ragazzi che non trovano protagonisti, quattordicimila romanzi autopubblicati con l'AI, tre premi con la stessa storia, il primo giorno di GTA VI, i librai di Daunt, la Stanford Encyclopedia, Blackwater a puntate, la censura per proprietà e i quotidiani in inglese: dieci schede su chi sceglie che cosa arriva al lettore quando l'offerta cresce per quantità."
+updated: 2026-12-07
+description: "Gli adulti che leggono e giocano da bambini, i ragazzi che non trovano protagonisti, quattordicimila romanzi autopubblicati con l'AI, tre premi con la stessa storia, il primo giorno di GTA VI, i librai di Daunt, la Stanford Encyclopedia, Blackwater a puntate, il romance degli oggetti senzienti, la censura per proprietà e i quotidiani in inglese: undici schede su chi sceglie che cosa arriva al lettore quando l'offerta cresce per quantità."
 tesi: "Quando l'offerta cresce per quantità, con l'AI ma non solo, il valore si sposta su chi seleziona: il libraio, l'editore, la redazione che lascia fuori. La stessa selezione può però perdere i lettori che non cerca, e quando passa per la proprietà diventa censura senza che nessuno debba ordinarla. Conta chi sceglie, con quale criterio e per conto di chi."
 category: ["Editoria", "Cultura", "AI"]
 lang: "🇮🇹 Italiano"
@@ -20,10 +21,11 @@ fonti:
   - 2026-10-22-fraizer-scientific-american-thenation
   - 2026-10-24-gambaro-quotidiani-ricavi-mediatrends
   - 2026-11-05-nguyen-ragazzi-lettura-protagonisti-atlantic
+  - 2026-12-02-wu-romance-oggetti-senzienti-nyt
 controtesi: 2026-11-05-nguyen-ragazzi-lettura-protagonisti-atlantic
 ---
 
-Il mercato del libro discute da anni di quanto si legga. Le dieci schede di questa catena spostano la domanda su chi decida che cosa arriva al lettore, in un momento in cui l'offerta cresce più in fretta dei lettori e una parte di quella crescita la scrive una macchina. Rispondono con una figura che il mestiere conosce bene e che il discorso pubblico tende a dimenticare: chi seleziona.
+Il mercato del libro discute da anni di quanto si legga. Le undici schede di questa catena spostano la domanda su chi decida che cosa arriva al lettore, in un momento in cui l'offerta cresce più in fretta dei lettori e una parte di quella crescita la scrive una macchina. Rispondono con una figura che il mestiere conosce bene e che il discorso pubblico tende a dimenticare: chi seleziona.
 
 ## Il lettore che c'è
 
@@ -52,6 +54,8 @@ Sheon Han, sullo stesso giornale, racconta un'opera che seleziona per statuto, l
 Che la selezione non riguardi solo il testo lo mostra Georgia Gee, sul *New York Times*, con *Blackwater* di Michael McDowell, un gotico del 1983 quasi dimenticato negli Stati Uniti.{% rif "2026-11-28-gee-blackwater-mcdowell-europa-nyt" %} Un editore indipendente francese lo ha pubblicato nel 2022 in sei volumi, con copertine che nascondono dettagli della storia e una campagna fatta di librerie, influencer e cartoline da Perdido; in Europa le copie sono 2,8 milioni, mezzo milione in Italia con Neri Pozza. Il testo è lo stesso sulle due sponde dell'Atlantico. La differenza l'hanno fatta l'uscita a puntate, le copertine e la campagna di un editore.
 
 {% scheda "2026-11-28-gee-blackwater-mcdowell-europa-nyt" %}
+
+C'è anche una selezione che gli editori non fanno e i lettori sì. Ash Wu, sul *New York Times*, racconta il romance degli oggetti senzienti, racconti brevi e quasi tutti autopubblicati in cui porte, aerei e alberi di Natale diventano partner sentimentali.{% rif "2026-12-02-wu-romance-oggetti-senzienti-nyt" %} Vera Valentine dice di aver venduto circa 110.000 copie di un libro su una porta, e secondo Circana BookScan le vendite di romance sono più che raddoppiate dal 2021. Il mercato cresce dividendosi in nicchie che l'editoria tradizionale non vedeva e che i lettori trovano da soli. È il rovescio del catalogo diluito di Chakrabarty: la stessa autopubblicazione che moltiplica i titoli produce anche comunità di lettori che selezionano per conto proprio.
 
 ## Per conto di chi
 

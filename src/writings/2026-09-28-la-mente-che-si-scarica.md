@@ -2,8 +2,8 @@
 layout: layouts/catena.njk
 title: "La mente che si scarica"
 date: 2026-09-28T20:40:00Z
-updated: 2026-10-27
-description: "Ventisettemila studenti cinesi seguiti per due anni e mezzo: con l'AI i compiti migliorano e gli esami peggiorano, tranne per chi le dedica lo stesso tempo di prima. Undici schede su che cosa ci toglie la macchina quando pensa al nostro posto, e su chi paga il conto."
+updated: 2026-12-07
+description: "Ventisettemila studenti cinesi seguiti per due anni e mezzo: con l'AI i compiti migliorano e gli esami peggiorano, tranne per chi le dedica lo stesso tempo di prima. Tredici schede su che cosa ci toglie la macchina quando pensa al nostro posto, e su chi paga il conto."
 tesi: "Il danno cognitivo dell'intelligenza artificiale non viene dallo strumento ma dal tempo e dallo sforzo che sostituisce; per questo separa chi ha bisogno di pensare da chi non ce l'ha, e l'unità di misura giusta è la dieta, non il singolo alimento."
 category: ["Cognizione", "Formazione", "Media"]
 lang: "🇮🇹 Italiano"
@@ -22,6 +22,8 @@ fonti:
   - 2026-06-11-machera-adventure-game-linkideeperlatv
   - 2026-07-09-economist-dementia-defeated
   - 2026-10-13-challenger-deskilling-the-body-aeon
+  - 2026-12-01-goedecke-disaccordo-ai
+  - 2026-12-03-orosz-cultura-scrittura-amazon
 controtesi: 2026-07-09-economist-dementia-defeated
 ---
 
@@ -46,6 +48,8 @@ Melanie Challenger, su *Aeon*, sposta la stessa tesi dalla mente al corpo.{% rif
 Lo stesso meccanismo si vede, prima ancora dell'intelligenza artificiale, nei media con cui cresciamo. Natalia Kucirkova, su *Aeon*, sposta la domanda sui media per bambini dal quanto al come: venti minuti di un cartone fatto di tagli rapidi e ricompense continue non sono venti minuti di Paddington, perché il ritmo decide che cosa si deposita.{% rif "2026-09-18-kucirkova-hectic-media-bambini-aeon" %} Caty Enders, sul *Guardian*, riporta una meta-analisi di circa settanta studi sul video breve in cui l'associazione più forte riguarda l'attenzione e il controllo degli impulsi, più della salute mentale su cui si costruiscono le cause contro le piattaforme; nelle sue ricerche l'uso percepito come fuori controllo si accompagna a una memoria episodica più debole, la stessa che serve a immaginare il futuro.{% rif "2026-09-18-enders-short-form-video-cognizione-guardian" %} Enders stessa avverte che l'evidenza è correlazionale, e la avverto anch'io.
 
 Gianluca Diegoli osserva il fenomeno opposto e complementare: i podcast video di due ore riempiono il bisogno di mezza attenzione che un tempo occupava la televisione del pomeriggio, e piacciono a un pubblico giovane e laureato, come contrappeso all'iperattenzione che salta da una notifica all'altra.{% rif "2026-06-29-diegoli-podcast-lunghi-mezza-attenzione-linkideeperlatv" %} Francesco Tarchetti ricorda, con la tradizione dell'ecologia dei media, che un mezzo è un ambiente e produce effetti che nessuno ha progettato, come la televisione degli anni Cinquanta, patriarcale nei contenuti e femminista, suo malgrado, perché mostrava a tutti le stesse cose.{% rif "2026-07-13-tarchetti-media-ecology-non-ho-capito" %} E Marco Machera, raccontando la storia delle avventure grafiche, mostra un formato in cui la scrittura e il pensiero laterale erano l'infrastruttura competitiva, finché la potenza del 3D non ha spostato il mercato verso ciò che si guarda più che verso ciò che si risolve.{% rif "2026-06-11-machera-adventure-game-linkideeperlatv" %} Anche lì, ciò che l'ambiente premiava ha deciso quale sforzo valesse la pena chiedere.
+
+Due schede arrivate a dicembre descrivono che cosa resta da fare a chi non vuole scaricare tutto. Sean Goedecke, ingegnere del software, paragona i modelli linguistici al palantír del *Signore degli anelli*, che piegò Saruman e Denethor e servì ad Aragorn grazie alla volontà di non fidarsene.{% rif "2026-12-01-goedecke-disaccordo-ai" %} Davanti a dieci suggerimenti bisogna saperne scartare sei anche quando sembrano intelligenti, perché il modello ne produce più di quanti se ne possano capire; accettarne più della metà è il segno che la volontà sta cedendo. Il modello non risponde del lavoro, chi lo firma sì. Gergely Orosz, su *The Pragmatic Engineer*, riprende il racconto di un ex ingegnere di Amazon sulla fine della cultura della scrittura, i documenti di sei pagine letti in silenzio prima di ogni riunione.{% rif "2026-12-03-orosz-cultura-scrittura-amazon" %} Da quando un modello li scrive, le persone hanno smesso di scriverli, e un ingegnere li etichetta «AI;DR», scritto dall'AI e non letto. La scrittura scartava le idee deboli perché le mostrava a chi le scriveva; un modello, data un'idea debole, ne scrive una difesa convincente di sei pagine. Orosz dubita che per l'Amazon di oggi cambi molto. Il pensiero che si scarica, qui, è quello che serviva a rinunciare.
 
 {% controtesi "2026-07-09-economist-dementia-defeated" %}
 Ogni generazione ha temuto che il proprio ambiente mediatico rovinasse le menti, e i dati di lungo periodo raccontano altro. L'*Economist* riporta che nel 1985 tre americani su dieci fra gli ottantacinque e gli ottantanove anni avevano la demenza, e nel 2024 uno su dieci: nei paesi ricchi l'incidenza scende del 13% ogni decennio da quarant'anni, contro le proiezioni catastrofiche su cui si pianificava la sanità.{% rif "2026-07-09-economist-dementia-defeated" %} La riserva cognitiva delle popolazioni è cresciuta proprio negli anni della televisione, dei videogiochi e dello smartphone.

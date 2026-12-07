@@ -2,7 +2,8 @@
 layout: layouts/catena.njk
 title: "La macchina ha un indirizzo"
 date: 2026-12-01T11:10:00Z
-description: "I chip che l'AI toglie a Logitech, la fabbrica europea per gli aspirapolvere robot, i data center del Brasile e la licenza di Washington, il legno e il teleriscaldamento di Falun, le batterie cinesi, i conti che devono tornare entro il 2030, il debito circolare, il consenso come ultima scarsità, Wang Huning, i modelli cinesi come agenti stranieri, i laboratori di Shenzhen e la Pax Silica nelle Filippine: dodici schede sull'AI come cosa che sta in un luogo."
+updated: 2026-12-07
+description: "I chip che l'AI toglie a Logitech, la fabbrica europea per gli aspirapolvere robot, i data center del Brasile e la licenza di Washington, il legno e il teleriscaldamento di Falun, le batterie cinesi, i conti che devono tornare entro il 2030, il debito circolare, il consenso come ultima scarsità, Wang Huning, i modelli cinesi come agenti stranieri, i laboratori di Shenzhen e la Pax Silica nelle Filippine e i modelli aperti cinesi in testa: tredici schede sull'AI come cosa che sta in un luogo."
 tesi: "L'intelligenza artificiale si presenta come software senza luogo, e le schede la riportano a componenti, energia, capitale, consenso e territorio. Ognuna di queste scarsità ha un indirizzo, e chi controlla quegli indirizzi fa politica estera, spesso con effetti opposti a quelli che cercava."
 category: ["AI", "Geopolitica", "Economia"]
 lang: "🇮🇹 Italiano"
@@ -22,10 +23,11 @@ fonti:
   - 2026-11-04-economist-laboratori-autonomi-cina
   - 2026-11-16-wee-balagtas-pax-silica-filippine-nyt
   - 2026-11-12-rose-data-center-falun-guardian
+  - 2026-12-03-raschka-ritardo-modelli-aperti
 controtesi: 2026-11-12-rose-data-center-falun-guardian
 ---
 
-Un modello linguistico si usa da un'applicazione e sembra non stare da nessuna parte. Le dodici schede di questa catena lo riportano a terra: a una fabbrica di chip, a una rete elettrica, a un prestito, a un referendum locale, a un comune filippino che ha saputo dai giornali che cosa gli sarebbe stato costruito accanto. Ogni scarsità dell'AI ha un indirizzo, e chi controlla gli indirizzi fa politica. Due schede riguardano i conti e la quotazione di Anthropic, e questa catena è scritta con un modello di Anthropic.
+Un modello linguistico si usa da un'applicazione e sembra non stare da nessuna parte. Le tredici schede di questa catena lo riportano a terra: a una fabbrica di chip, a una rete elettrica, a un prestito, a un referendum locale, a un comune filippino che ha saputo dai giornali che cosa gli sarebbe stato costruito accanto. Ogni scarsità dell'AI ha un indirizzo, e chi controlla gli indirizzi fa politica. Due schede riguardano i conti e la quotazione di Anthropic, e questa catena è scritta con un modello di Anthropic.
 
 ## I componenti
 
@@ -62,6 +64,8 @@ In Cina il consenso si amministra in un altro modo. L'*Economist* legge l'avvert
 Tal Feldman, su *Foreign Affairs*, segue lo stesso controllo quando esce dai confini.{% rif "2026-11-11-feldman-agenti-stranieri-ai-cinese-foreignaffairs" %} Le regole cinesi impongono ai modelli di sostenere i «valori fondamentali socialisti», e secondo il Dipartimento del Commercio DeepSeek diffonde la linea del partito anche quando gira su server americani. I modelli cinesi a pesi aperti sono scaricati più di quelli americani e costano molto meno. La proposta di Feldman è trattare un modello costruito per servire un governo straniero come un agente di quel governo, e registrarlo come tale: il software senza luogo, qui, porta con sé l'indirizzo di chi l'ha addestrato.
 
 {% scheda "2026-11-11-feldman-agenti-stranieri-ai-cinese-foreignaffairs" %}
+
+Sebastian Raschka, ricercatore di machine learning, misura quanto quei modelli aperti siano indietro rispetto ai migliori proprietari.{% rif "2026-12-03-raschka-ritardo-modelli-aperti" %} Per ogni modello calcola quanti giorni prima un modello chiuso aveva raggiunto lo stesso punteggio: il miglior modello aperto cinese è circa tre mesi dietro la frontiera, il miglior modello aperto americano, Ergo di Amazon, circa sei. Fra i modelli che chiunque può scaricare ed eseguire, la Cina è avanti di tre mesi. Raschka avverte che i laboratori possono aver raggiunto quei punteggi prima, con modelli non pubblici, e il modello in testa alla sua classifica è di Anthropic. Il software senza luogo che chiunque può usare ha, per ora, un indirizzo prevalentemente cinese.
 
 L'*Economist* racconta anche l'uso che Pechino fa dei laboratori automatici.{% rif "2026-11-04-economist-laboratori-autonomi-cina" %} A Shenzhen XtalPi gestisce un laboratorio in cui un modello formula ipotesi e bracci robotici le verificano, giorno e notte; il piano quinquennale chiede di accelerare la scienza guidata dall'AI. Negli Stati Uniti i laboratori automatici attirano capitale di rischio con promesse ambiziose, in Cina servono soprattutto a produrre in fretta molecole e materiali da vendere, e secondo Goldman Sachs nel 2025 circa metà del valore dei farmaci concessi in licenza nel mondo veniva dalla Cina.
 
