@@ -202,7 +202,9 @@
     "stanza cinese": "Q304726",
     "crittografia post-quantistica": "Q7233576",
     "populismo": "Q180490",
-    "maledizione delle risorse": "Q72596"
+    "maledizione delle risorse": "Q72596",
+    "Borges, Jorge Luis": "Q909",
+    "BISAC": "Q56646988"
   },
   "nessun_qid": {
     "cosmotecnica": "Solo il libro di Yuk Hui ha un elemento: il concetto eredita la geografia dal teorico.",
@@ -260,7 +262,8 @@
     "culto del fondatore": "Nessun elemento del concetto; affine Q131742854 (founder mode, Paul Graham), più stretto (13/11/2026)",
     "diluizione del mercato": "Nessun elemento del concetto; affine Q131562 (fair use), più largo (16/11/2026)",
     "AI come tecnologia normale": "Nessun elemento per «AI as Normal Technology» (cerca.sh, 22/11/2026); nessun affine annotato",
-    "notizia sintetica": "Termine coniato da Adam Mendelsohn (Fortune, 2026); nessun elemento Wikidata."
+    "notizia sintetica": "Termine coniato da Adam Mendelsohn (Fortune, 2026); nessun elemento Wikidata.",
+    "reader-interest classification": "Nessun elemento: i risultati vicini sono reader-response criticism (Q1479773), che è teoria della ricezione letteraria."
   },
   "da_verificare": {},
   "geo": {
@@ -1137,7 +1140,8 @@
     "dieta mediatica",
     "estrattivismo cognitivo",
     "vincolo esterno",
-    "de-differenziazione del rischio"
+    "de-differenziazione del rischio",
+    "ENTIA"
   ],
   "cittadinanze_multiple": "si tengono tutte (approvato 25/9)"
 }

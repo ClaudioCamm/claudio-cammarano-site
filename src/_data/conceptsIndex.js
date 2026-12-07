@@ -47,6 +47,7 @@ module.exports = [
     sameAs: ["https://www.wikidata.org/wiki/Q44272", "https://it.wikipedia.org/wiki/Michel_Foucault"],
     note: "Filosofo francese (1926–1984). Nel sito appare come autore il cui post-strutturalismo è stato «appreso in modo deteriore» da Orbán, Trump e Putin: la tesi che tutto sia effetto di discorso viene usata dai populisti per negare la resistenza della realtà agli schemi mentali. Il sito ricorda anche il suo entusiasmo per la rivoluzione iraniana del 1978 — caso esemplare dei rischi dell'antiilluminismo.",
     articles: [
+      { title: "Classificare per l’uso. Com’è fatta ENTIA", url: "/writings/2026-12-07-classificare-per-luso-come-fatta-entia/" },
       { title: "Dieci anni senza Umberto Eco", url: "/writings/2026-04-04-dieci-anni-senza-umberto-eco/" },
       { title: "La dialettica dell'antilluminismo", url: "/writings/2026-06-16-la-dialettica-dell-antilluminismo/" },
       { title: "The power thinker", url: "/curated/2017-03-15-koopman-power-thinker-foucault-aeon/", _source: "curated" },
@@ -1142,6 +1143,7 @@ module.exports = [
     note: "Concetto introdotto nel saggio «La differenza fra Claude e le mie gatte» (aprile 2026) a partire dalla teoria dell'attore-rete di Bruno Latour: un modello linguistico è un attante senza esistenza pre-attanziale, nemmeno residua. Quando non è usato vale zero, quando è usato prende la forma dell'utente, e in questo si separa da ogni altro artefatto tecnico, che conserva almeno un'ontologia residua. La tesi vale per domini. Regge pienamente dove contano conoscenza tacita, corporea o situata, come in una trattativa o in un giudizio estetico; si indebolisce dove lo spazio del problema è interamente formalizzabile, nel Go, nel codice, nella matematica formale, perché lì la validità del risultato si verifica meccanicamente e il modello può accumulare peso come agente. Le dimostrazioni ottenute nel 2026 su problemi aperti da lungo tempo stanno da questa parte del confine. L'archivio usa poi il concetto come discriminante fra posizioni. Contro l'altruismo efficace sposta la ricerca del pericolo dalla macchina che potrebbe volere qualcosa alle persone e alle istituzioni che la usano; nella discussione sulla coscienza delle macchine osserva che il danno di trattarle come coscienti non richiede che lo siano, basta che qualcuno lo creda; davanti alle tradizioni non occidentali, dalla co-azione cinese a Zhuangzi, riconosce che il confine fra persone e cose lo traccia ogni cultura a modo suo. **Il numero degli agenti presenti nella stanza decide dove si cerca il rischio, e per l'attante zero quel numero non comprende la macchina.**",
     revisione: { data: "2026-11-13", pezzi: 29, writings: 4, catene: 5 },
     articles: [
+      { title: "Classificare per l’uso. Com’è fatta ENTIA", url: "/writings/2026-12-07-classificare-per-luso-come-fatta-entia/" },
       { title: "La formula dell’autenticità", url: "/writings/2026-08-23-la-formula-dellautenticita/" },
       { title: "La differenza fra Claude e le mie gatte", url: "/writings/2026-04-30-la-differenza-fra-claude-e-le-mie-gatte/" },
       { title: "La macchina e la lotta", url: "/writings/2026-06-01-la-macchina-e-la-lotta/" },
@@ -1407,6 +1409,7 @@ module.exports = [
     note: "L'attività di selezionare, produrre e diffondere opere e, per estensione, contenuti informativi e culturali. L'archivio la legge dal lato di chi la paga. Dove il contenuto è diventato materia prima per piattaforme e modelli, il mercato smette di remunerare chi lo produce: gli animatori giapponesi in una filiera che ha triplicato il fatturato, la transazione di *Bartz v. Anthropic* che nel settembre 2026 divide a metà fra editori e autori come in una vendita, le biblioteche americane che con l'ebook comprano un permesso a termine invece di un fondo. Al posto del mercato arrivano il mecenate e lo Stato, fino al vitalizio della legge Bacchelli. Dove invece il contenuto è diventato relazione con una comunità il mercato regge, come mostrano gli abbonati del Post senza paywall o quelli dell'Atlantic che crescono mentre cala il traffico da Google, mentre i modelli costruiti sulla piattaforma di un altro, come Quartz, finiscono per togliere il giornalismo. Resta aperta la domanda sulla lettura, che i dati del 2026 non danno per persa: il mercato del libro si allarga quando i libri vengono trattati come oggetti specifici, ciascuno con il proprio pubblico. **Il mercato continua a pagare il contenuto solo dove il contenuto è diventato relazione con chi lo legge; dove è diventato materia prima, al suo posto arrivano il mecenate e lo Stato.**",
     revisione: { data: "2026-11-13", pezzi: 21, writings: 2, catene: 1 },
     articles: [
+      { title: "Classificare per l’uso. Com’è fatta ENTIA", url: "/writings/2026-12-07-classificare-per-luso-come-fatta-entia/" },
       { title: "La formula dell’autenticità", url: "/writings/2026-08-23-la-formula-dellautenticita/" },
       { title: "Podcast: la successione nelle aziende creative", url: "/curated/2026-04-09-podcast-successione-aziende-creative/", _source: "curated" },
       { title: "NSDAP-Archiv: Finden Sie heraus, was Ihre Familie unter Hitler getan hat", url: "/curated/2026-05-07-spiegel-nsdap-archiv/", _source: "curated" },
@@ -5269,6 +5272,7 @@ module.exports = [
     ],
     note: "Istituzione che mette a disposizione di chiunque, gratuitamente, un fondo di opere e lo spazio per usarle. Nel sito entra nell'ottobre 2026 con una raccolta di testimonianze di bibliotecari americani, e vi entra per una doppia trasformazione che conviene tenere distinta, perché le due metà hanno cause diverse e **una sola delle due è stata decisa da qualcuno**.\n\nLa prima è contrattuale, e vale ovunque perché gli editori sono gli stessi. Una biblioteca che acquista una copia di carta la possiede; una che «acquista» un libro elettronico ottiene una licenza a termine, e il suo bilancio ha smesso di comprare fondo per cominciare a comprare permessi. La seconda è di mandato, ed è cresciuta per sottrazione altrui: dove altri servizi si ritirano, la biblioteca diventa l'indirizzo che resta — un computer e una casella di posta per chi non li ha, un posto al caldo o al fresco, un bagno, assistenza nel compilare un modulo. Nessuno ha deliberato questa seconda trasformazione: si è accumulata.\n\nIl finanziamento non si esporta, e va detto ogni volta che si cita il caso americano. Negli Stati Uniti la biblioteca pubblica dipende in larga parte dall'imposta immobiliare locale ed è governata da consigli locali, il che la espone a una maggioranza di quartiere in un modo che i sistemi finanziati su base statale o comunale non conoscono. Le polemiche americane su quali libri tenere a scaffale vanno lette dentro questa struttura, non importate come se fosse la stessa ovunque.",
     articles: [
+      { title: "Classificare per l’uso. Com’è fatta ENTIA", url: "/writings/2026-12-07-classificare-per-luso-come-fatta-entia/" },
       { title: "Librarians on Libraries", url: "/curated/2026-10-01-egan-maher-libro-che-biblioteca-non-possiede-nyt/", _source: "curated" },
       { title: "Where to live? How climate change is forcing us to rethink our relationship with our surroundings", url: "/curated/2026-09-28-legros-abitabilita-non-e-una-soglia-lemonde/", _source: "curated" },
       { title: "Putin’s war on schools: ‘millions of books burnt before my eyes’", url: "/curated/2026-10-10-hauschild-johanson-libri-scuola-ucraina-sundaytimes/", _source: "curated" }
@@ -7172,6 +7176,60 @@ module.exports = [
     note: "Osservazione degli economisti e dei politologi, formulata da Richard Auty nel 1993 e poi sviluppata da Michael Ross: i paesi ricchi di risorse naturali, il petrolio soprattutto, tendono a crescere meno e a essere governati in modo meno democratico. Nella versione politica, uno Stato che vive di rendite non ha bisogno delle tasse dei cittadini, e smette di rendere loro conto. L'archivio la porta sull'AI. Nel 2026 Botvinick ipotizza che, se le macchine sostituissero gran parte del lavoro, i governi trarrebbero le entrate dall'economia automatizzata e non più dai lavoratori, come accade negli Stati petroliferi. **La domanda che la voce tiene aperta è che cosa tenga un governo legato ai cittadini quando non ha più bisogno delle loro tasse.**",
     articles: [
       { title: "Le populisme IA et la spirale hyperautoritaire", url: "/curated/2026-12-02-botvinick-populismo-ai-grandcontinent/", _source: "curated" }
+    ]
+  },
+  {
+    name: "ENTIA",
+    type: "teoria",
+    geo: { modo: "nessuna", paesi: [] },
+    related: [
+      { name: "LLM come attante zero", why: "Il soggetto che assegna una funzione può essere la coppia formata dal modello e da chi lo usa e risponde del risultato." }
+    ],
+    note: "Notazione editoriale a cinque strati, definita nel saggio «Classificare per l'uso. Com'è fatta ENTIA» (2026) e depositata su Zenodo dall'ottobre 2026 con licenza CC BY 4.0. Assegna a ogni lettura dell'archivio una funzione, cioè a che cosa serve nella raccolta che la conserva, e ogni assegnazione porta una data e un soggetto che ne risponde. **Gli strati sono ordinati secondo quanto lavora il giudizio di chi cura, dal tag libero fino alla geometria, che nessuno sceglie.**",
+    revisione: { data: "2026-12-07", pezzi: 1, writings: 1, catene: 0 },
+    articles: [
+      { title: "Classificare per l’uso. Com’è fatta ENTIA", url: "/writings/2026-12-07-classificare-per-luso-come-fatta-entia/" }
+    ]
+  },
+  {
+    name: "BISAC",
+    type: "testo",
+    geo: { modo: "diretta", paesi: ["Stati Uniti"] },
+    sameAs: ["https://www.wikidata.org/wiki/Q56646988", "https://en.wikipedia.org/wiki/BISAC_Subject_Headings"],
+    related: [
+      { name: "editoria", why: "La lista di soggetti con cui la filiera nordamericana del libro si scambia i dati: una classificazione nata per il commercio." }
+    ],
+    note: "Lista di soggetti dell'editoria nordamericana, mantenuta negli Stati Uniti dal Book Industry Study Group attraverso un comitato di editori, librai e grossisti: nell'edizione del 2015, 53 termini di primo livello e codici di nove caratteri per lo scambio di dati lungo la filiera. In Europa la stessa funzione la svolge Thema, lanciato da EDItEUR nel 2013. Entra nell'archivio come antenato di ENTIA per la regola con cui cresce: **una nuova intestazione richiede almeno cento titoli di editori diversi, e quindi la classe esiste quando esiste un mercato.**",
+    revisione: { data: "2026-12-07", pezzi: 1, writings: 1, catene: 0 },
+    articles: [
+      { title: "Classificare per l’uso. Com’è fatta ENTIA", url: "/writings/2026-12-07-classificare-per-luso-come-fatta-entia/" }
+    ]
+  },
+  {
+    name: "reader-interest classification",
+    type: "teoria",
+    geo: { modo: "teorico", paesi: ["Stati Uniti"] },
+    related: [
+      { name: "biblioteca pubblica", why: "Nasce in una biblioteca pubblica, a Detroit, per avvicinare lo scaffale a chi sfoglia." }
+    ],
+    note: "Disposizione dei libri per interesse del lettore, alternativa alle classi disciplinari, nata alla Detroit Public Library: proposta da Ralph Ulverling nel 1936, sperimentata nel 1941 e chiamata così da Ruth Rutzen nel 1952; la letteratura più recente la chiama anche *bookstore arrangement*. La ricostruzione di riferimento è di Daniel Martínez-Ávila per l'ISKO Encyclopedia (2017). L'archivio ne prende l'obiezione più seria, quella di Douglas Betts sulle categorie che servono il bibliotecario più del lettore, e la rovescia in premessa: **chi classifica per l'uso dichiara sé stesso come soggetto della classificazione.**",
+    revisione: { data: "2026-12-07", pezzi: 1, writings: 1, catene: 0 },
+    articles: [
+      { title: "Classificare per l’uso. Com’è fatta ENTIA", url: "/writings/2026-12-07-classificare-per-luso-come-fatta-entia/" }
+    ]
+  },
+  {
+    name: "Borges, Jorge Luis",
+    type: "persona",
+    geo: { modo: "diretta", paesi: ["Argentina"] },
+    sameAs: ["https://www.wikidata.org/wiki/Q909", "https://it.wikipedia.org/wiki/Jorge_Luis_Borges"],
+    related: [
+      { name: "Foucault, Michel", why: "Foucault apre «Les mots et les choses» (1966) da una pagina di Borges sull'enciclopedia cinese." }
+    ],
+    note: "Scrittore argentino (Buenos Aires 1899, Ginevra 1986). Nel saggio «El idioma analítico de John Wilkins», uscito su *La Nación* nel febbraio 1942 e poi in *Otras inquisiciones* (1952), affianca un'enciclopedia cinese inventata alla classificazione reale dell'Istituto bibliografico di Bruxelles, e conclude che non c'è classificazione dell'universo che non sia arbitraria e congetturale. L'archivio lo legge attraverso Foucault, che da quella pagina fa partire *Les mots et les choses*: **ogni ordine poggia su un terreno che chi classifica usa senza vederlo, ed è il terreno che ENTIA prova a dichiarare.**",
+    revisione: { data: "2026-12-07", pezzi: 1, writings: 1, catene: 0 },
+    articles: [
+      { title: "Classificare per l’uso. Com’è fatta ENTIA", url: "/writings/2026-12-07-classificare-per-luso-come-fatta-entia/" }
     ]
   }
 

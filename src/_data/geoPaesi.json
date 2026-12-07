@@ -2,6 +2,7 @@
   "_nota": "Forme-stato della carta (audit 2026, L8-L9). Chiave = nome usato nel campo geo dell'indice; iso = codice ISO 3166 numerico. Le regioni distribuiscono il peso sugli Stati membri.",
   "stati": {
     "Albania": "008",
+    "Argentina": "032",
     "Australia": "036",
     "Austria": "040",
     "Belgio": "056",
@@ -159,6 +160,7 @@
   "nomiEn": {
     "Africa subsahariana": "Sub-Saharan Africa",
     "Albania": "Albania",
+    "Argentina": "Argentina",
     "Australia": "Australia",
     "Austria": "Austria",
     "Belgio": "Belgium",
