@@ -298,7 +298,8 @@ module.exports = [
       { title: "Financial Predictionization", url: "/curated/2026-11-05-levine-pacing-frontier-cartello-bloomberg/", _source: "curated" },
       { title: "The Flaw at the Heart of Anthropic's I.P.O.", url: "/curated/2026-11-15-sarin-anthropic-ipo-nyt/", _source: "curated" },
       { title: "I Spent a Year Talking to Anthropic Employees. Here’s What They Believe.", url: "/curated/2026-11-18-sun-dipendenti-anthropic-nyt/", _source: "curated" },
-      { title: "Don’t Play Anthropic’s Game", url: "/curated/2026-11-19-newport-gioco-anthropic-nyt/", _source: "curated" }
+      { title: "Don’t Play Anthropic’s Game", url: "/curated/2026-11-19-newport-gioco-anthropic-nyt/", _source: "curated" },
+      { title: "Anthropic & OpenAI should release their secret internal models", url: "/curated/2026-12-02-patel-modelli-interni-pubblici/", _source: "curated" }
     ]
   },
   {
@@ -822,7 +823,8 @@ module.exports = [
       { title: "Could AIs become conscious?", url: "/curated/2026-08-20-economist-anche-se-non-lo-fossero/", _source: "curated" },
       { title: "A.I. Companies Say They Aren’t Responsible for Their Unpredictable Products. Don’t Believe Them.", url: "/curated/2026-10-10-nyt-editorial-ai-responsabilita/", _source: "curated" },
       { title: "AI is a technological version of the Homeric songs", url: "/curated/2026-10-28-farrell-shalizi-canti-omerici-economist/", _source: "curated" },
-      { title: "Elias in the Lighthouse, Again? Diagnosing Low Diversity in LLM Stories", url: "/curated/2026-05-26-hamilton-mimno-elias-faro-storie-llm-arxiv/", _source: "curated" }
+      { title: "Elias in the Lighthouse, Again? Diagnosing Low Diversity in LLM Stories", url: "/curated/2026-05-26-hamilton-mimno-elias-faro-storie-llm-arxiv/", _source: "curated" },
+      { title: "Anthropic & OpenAI should release their secret internal models", url: "/curated/2026-12-02-patel-modelli-interni-pubblici/", _source: "curated" }
     ]
   },
   {
@@ -1072,7 +1074,8 @@ module.exports = [
       { title: "Japanese author Rie Kudan wins prestigious Akutagawa Prize for novel partly written by ChatGPT", url: "/curated/2024-01-17-kudan-akutagawa-cinque-per-cento-cnn/", _source: "curated" },
       { title: "Il triste dibattito sullo scrivere con l'IA", url: "/curated/2026-10-02-piacenza-triste-dibattito-scrivere-ia/", _source: "curated" },
       { title: "Don't let robots write your first draft", url: "/curated/2026-10-22-getty-cooper-prima-bozza-ideo/", _source: "curated" },
-      { title: "Elias in the Lighthouse, Again? Diagnosing Low Diversity in LLM Stories", url: "/curated/2026-05-26-hamilton-mimno-elias-faro-storie-llm-arxiv/", _source: "curated" }
+      { title: "Elias in the Lighthouse, Again? Diagnosing Low Diversity in LLM Stories", url: "/curated/2026-05-26-hamilton-mimno-elias-faro-storie-llm-arxiv/", _source: "curated" },
+      { title: "The Pulse: Is Amazon’s writing culture collapsing because of AI?", url: "/curated/2026-12-03-orosz-cultura-scrittura-amazon/", _source: "curated" }
     ]
   },
   {
@@ -1375,7 +1378,8 @@ module.exports = [
     sameAs: ["https://www.wikidata.org/wiki/Q2827815", "https://it.wikipedia.org/wiki/Aiuto_allo_sviluppo"],
     note: "Il complesso di politiche, programmi e architetture istituzionali con cui paesi e organizzazioni internazionali trasferiscono risorse ai paesi a basso reddito. Nel sito è il bersaglio implicito del dibattito sui trasferimenti monetari diretti: l'evidenza che la semplicità batta la sofisticazione costringe a riconsiderare l'intero impianto tradizionale.",
     articles: [
-      { title: "One neat trick to end extreme poverty", url: "/curated/2026-04-09-end-extreme-poverty/", _source: "curated" }
+      { title: "One neat trick to end extreme poverty", url: "/curated/2026-04-09-end-extreme-poverty/", _source: "curated" },
+      { title: "What the World’s Richest Man Did to the World’s Poorest Children", url: "/curated/2026-11-28-kristof-usaid-sud-sudan-nyt/", _source: "curated" }
     ]
   },
   {
@@ -1432,7 +1436,8 @@ module.exports = [
       { title: "The New Age of Reading", url: "/curated/2026-10-19-heller-daunt-new-age-of-reading-newyorker/", _source: "curated" },
       { title: "Generative AI floods and dilutes the market for books", url: "/curated/2026-08-03-chakrabarty-ginsburg-diluizione-mercato-libri-arxiv/", _source: "curated" },
       { title: "The Part About the Machines", url: "/curated/2026-11-17-tipismana-urbano-romanzo-ai-pointmag/", _source: "curated" },
-      { title: "How an Obscure Gothic Novel Made a Tiny Alabama Town Famous. In Europe.", url: "/curated/2026-11-28-gee-blackwater-mcdowell-europa-nyt/", _source: "curated" }
+      { title: "How an Obscure Gothic Novel Made a Tiny Alabama Town Famous. In Europe.", url: "/curated/2026-11-28-gee-blackwater-mcdowell-europa-nyt/", _source: "curated" },
+      { title: "Vampires Are So Yesterday. Today’s Lust Object May Be a Doorknob.", url: "/curated/2026-12-02-wu-romance-oggetti-senzienti-nyt/", _source: "curated" }
     ]
   },
   {
@@ -2171,7 +2176,8 @@ module.exports = [
       { title: "How to assemble science", url: "/curated/2026-10-06-pearson-how-to-assemble-science-aeon/", _source: "curated" },
       { title: "It Looked Like a New Species. The Trouble Was, It Didn’t Exist.", url: "/curated/2026-10-16-boodman-citizen-science-slop-nyt/", _source: "curated" },
       { title: "Can Claude Work in a Lab?", url: "/curated/2026-11-28-xiao-claude-laboratorio/", _source: "curated" },
-      { title: "You have to be disagreeable to use AI well", url: "/curated/2026-12-01-goedecke-disaccordo-ai/", _source: "curated" }
+      { title: "You have to be disagreeable to use AI well", url: "/curated/2026-12-01-goedecke-disaccordo-ai/", _source: "curated" },
+      { title: "The Pulse: Is Amazon’s writing culture collapsing because of AI?", url: "/curated/2026-12-03-orosz-cultura-scrittura-amazon/", _source: "curated" }
     ]
   },
   {
@@ -3164,7 +3170,8 @@ module.exports = [
       { title: "Meta delays rollout of terms that would allow broad scraping of news sites. Legal experts are still skeptical.", url: "/curated/2026-10-26-tameez-meta-scraping-robots-niemanlab/", _source: "curated" },
       { title: "The EU has fired the starting gun in the fightback against Big Tech", url: "/curated/2022-05-02-zuboff-dsa-ft/", _source: "curated" },
       { title: "L'Europe détient la clef de la course à l'IA", url: "/curated/2026-11-11-leicht-europa-asml-eurofab-grandcontinent/", _source: "curated" },
-      { title: "How Europe Comes Apart", url: "/curated/2026-11-26-rahman-europa-elezioni-foreignaffairs/", _source: "curated" }
+      { title: "How Europe Comes Apart", url: "/curated/2026-11-26-rahman-europa-elezioni-foreignaffairs/", _source: "curated" },
+      { title: "Les électorats de Marine Le Pen et de Giorgia Meloni ont plus de divergences que de points communs", url: "/curated/2026-12-05-grandcontinent-elettori-le-pen-meloni/", _source: "curated" }
     ]
   },
   {
@@ -3887,7 +3894,8 @@ module.exports = [
     note: "Politica italiana (1977), presidente del Consiglio dal ottobre 2022, co-fondatrice di Fratelli d'Italia (2012). Nel sito è studiata come caso di governance hard right in sistema fiscalmente vincolato: la distanza tra campagna identitaria e governo tecnocratico non è una scelta politica ma un effetto strutturale dei vincoli di bilancio italiani (debito ~140% PIL, obblighi PNRR, spread sensibili). Il modello «Melonizzazione» — normalizzazione dei partiti post-fascisti attraverso il pragmatismo di governo — funziona dove i margini di azione economica sono compressi al punto che la politica identitaria resta l'unico terreno praticabile.",
     articles: [
       { title: "Giorgia Meloni Cuts the Hard Right a Path to Power", url: "/curated/2026-08-21-cohen-meloni-nyt/", _source: "curated" },
-      { title: "How Europe Comes Apart", url: "/curated/2026-11-26-rahman-europa-elezioni-foreignaffairs/", _source: "curated" }
+      { title: "How Europe Comes Apart", url: "/curated/2026-11-26-rahman-europa-elezioni-foreignaffairs/", _source: "curated" },
+      { title: "Les électorats de Marine Le Pen et de Giorgia Meloni ont plus de divergences que de points communs", url: "/curated/2026-12-05-grandcontinent-elettori-le-pen-meloni/", _source: "curated" }
     ]
   },
   {
@@ -3906,7 +3914,9 @@ module.exports = [
       { title: "Intelligenza artificiale e rischio estinzione, che cosa pensano (davvero) gli scienziati?", url: "/curated/2026-09-26-signorelli-rischio-estinzione-scienziati-backdoor/", _source: "curated" },
       { title: "Elon Musk’s Grokipedia is littered with mistakes. But Wikipedia could still learn some things from it.", url: "/curated/2026-11-02-adair-grokipedia-errori-niemanlab/", _source: "curated" },
       { title: "What It Took to Dismantle the Most Powerful Company in the World", url: "/curated/2026-08-28-dalrymple-compagnia-indie-big-tech-nyt/", _source: "curated" },
-      { title: "I profeti del codice", url: "/curated/2026-10-20-garcia-carbajo-profeti-del-codice-sole24ore/", _source: "curated" }
+      { title: "I profeti del codice", url: "/curated/2026-10-20-garcia-carbajo-profeti-del-codice-sole24ore/", _source: "curated" },
+      { title: "What the World’s Richest Man Did to the World’s Poorest Children", url: "/curated/2026-11-28-kristof-usaid-sud-sudan-nyt/", _source: "curated" },
+      { title: "How Trump Made Buying American Weapons a Bad Deal", url: "/curated/2026-12-02-weiss-armi-americane-europa-atlantic/", _source: "curated" }
     ]
   },
   {
@@ -4229,7 +4239,9 @@ module.exports = [
       { title: "Jensen Huang Thinks A.I. Alarmism Has Gone Too Far", url: "/curated/2026-09-23-klein-huang-alarmismo-ai-nyt/", _source: "curated" },
       { title: "China's AI stock-market struggles are a warning", url: "/curated/2026-11-03-economist-borsa-cina-ai/", _source: "curated" },
       { title: "The Jensen Huang Story Gets Worse, Washington vs. New York, Silicon Valley", url: "/curated/2026-11-10-thompson-huang-tre-citta-stratechery/", _source: "curated" },
-      { title: "A New Kind of Foreign Agent", url: "/curated/2026-11-11-feldman-agenti-stranieri-ai-cinese-foreignaffairs/", _source: "curated" }
+      { title: "A New Kind of Foreign Agent", url: "/curated/2026-11-11-feldman-agenti-stranieri-ai-cinese-foreignaffairs/", _source: "curated" },
+      { title: "Journalism escapes the AI subsidy trap", url: "/curated/2026-12-03-grut-trappola-sussidi-ai-niemanlab/", _source: "curated" },
+      { title: "How Far Behind Are Open-Weight Models?", url: "/curated/2026-12-03-raschka-ritardo-modelli-aperti/", _source: "curated" }
     ]
   },
   {
@@ -4289,7 +4301,8 @@ module.exports = [
       { title: "China’s universities are rich. But they're getting squeezed", url: "/curated/2026-10-20-economist-universita-cinesi/", _source: "curated" },
       { title: "America does not produce world-beating statistics. Who does?", url: "/curated/2026-11-16-economist-statistiche-ufficiali/", _source: "curated" },
       { title: "Data drunk", url: "/curated/2026-11-25-smith-ubriachi-di-dati-raremind/", _source: "curated" },
-      { title: "What OpenAI Did When ChatGPT Users Lost Touch With Reality", url: "/curated/2025-11-23-hill-valentino-devries-openai-sycophancy-nyt/", _source: "curated" }
+      { title: "What OpenAI Did When ChatGPT Users Lost Touch With Reality", url: "/curated/2025-11-23-hill-valentino-devries-openai-sycophancy-nyt/", _source: "curated" },
+      { title: "Some thoughts on AI and mathematics", url: "/curated/2026-12-01-maciver-ai-matematica/", _source: "curated" }
     ]
   },
   {
@@ -5096,7 +5109,8 @@ module.exports = [
       { title: "Il triste dibattito sullo scrivere con l'IA", url: "/curated/2026-10-02-piacenza-triste-dibattito-scrivere-ia/", _source: "curated" },
       { title: "Le piège italien de la politique française", url: "/curated/2026-10-20-castellani-piege-italien-grandcontinent/", _source: "curated" },
       { title: "EU probes pro-Kremlin disinformation around French riots", url: "/curated/2026-10-21-dubois-jones-disinformazione-rivolte-francia-ft/", _source: "curated" },
-      { title: "How Europe Comes Apart", url: "/curated/2026-11-26-rahman-europa-elezioni-foreignaffairs/", _source: "curated" }
+      { title: "How Europe Comes Apart", url: "/curated/2026-11-26-rahman-europa-elezioni-foreignaffairs/", _source: "curated" },
+      { title: "Les électorats de Marine Le Pen et de Giorgia Meloni ont plus de divergences que de points communs", url: "/curated/2026-12-05-grandcontinent-elettori-le-pen-meloni/", _source: "curated" }
     ]
   },
   {
@@ -5603,7 +5617,8 @@ module.exports = [
     note: "Situazione del partner più debole di un'alleanza asimmetrica, che teme insieme di essere trascinato nelle guerre del più forte e di esserne abbandonato davanti al nemico comune: ridurre un rischio aumenta l'altro. La formulazione classica è di Glenn H. Snyder, «The Security Dilemma in Alliance Politics», *World Politics*, 1984; la versione più antica è nel dialogo dei Meli di Tucidide, dove i Meli contano su Sparta e gli Ateniesi rispondono che Sparta non rischierà per loro.\n\nNell'archivio entra con F. Gregory Gause, che ne fa il caso da manuale dei paesi del Golfo nella guerra del 2026 fra Stati Uniti, Israele e Iran: prima irritati di trovarsi nel mirino iraniano per una scelta americana, poi timorosi che il memorandum di giugno li lasciasse soli. Lo stesso nodo attraversa la dottrina di Elbridge Colby e il caso canadese. **Più un alleato dichiara condizionata la propria protezione, più il partner debole oscilla fra le due paure, e meno la garanzia scoraggia il nemico.**",
     articles: [
       { title: "Iran, China, Canada? A Defense of Trump’s Grand Strategy", url: "/curated/2026-07-23-douthat-colby-alleanza-valutata-a-prezzi-di-mercato-nyt/", _source: "curated" },
-      { title: "The New Old Middle East", url: "/curated/2026-07-30-gause-new-old-middle-east-foreignaffairs/", _source: "curated" }
+      { title: "The New Old Middle East", url: "/curated/2026-07-30-gause-new-old-middle-east-foreignaffairs/", _source: "curated" },
+      { title: "How Trump Made Buying American Weapons a Bad Deal", url: "/curated/2026-12-02-weiss-armi-americane-europa-atlantic/", _source: "curated" }
     ]
   },
   {
@@ -6470,7 +6485,8 @@ module.exports = [
       { title: "The Fall of Scientific American", url: "/curated/2026-10-22-fraizer-scientific-american-thenation/", _source: "curated" },
       { title: "Giornali, dopo i nuovi editori la sfida dei ricavi", url: "/curated/2026-10-24-gambaro-quotidiani-ricavi-mediatrends/", _source: "curated" },
       { title: "The Kyiv Independent confronts journalism in times of war", url: "/curated/2026-11-15-ourdan-kyiv-independent-lemonde/", _source: "curated" },
-      { title: "Meet the first-ever senior editor of talent partnerships at The Guardian U.S.", url: "/curated/2026-11-30-scire-guardian-talent-partnerships-niemanlab/", _source: "curated" }
+      { title: "Meet the first-ever senior editor of talent partnerships at The Guardian U.S.", url: "/curated/2026-11-30-scire-guardian-talent-partnerships-niemanlab/", _source: "curated" },
+      { title: "Journalism escapes the AI subsidy trap", url: "/curated/2026-12-03-grut-trappola-sussidi-ai-niemanlab/", _source: "curated" }
     ]
   },
   {
@@ -6696,7 +6712,8 @@ module.exports = [
       { title: "L'Europe détient la clef de la course à l'IA", url: "/curated/2026-11-11-leicht-europa-asml-eurofab-grandcontinent/", _source: "curated" },
       { title: "Ukraine designed its own national typeface so it doesn’t have to use Russian fonts", url: "/curated/2026-11-13-schwarz-zakon-carattere-ucraina-fastcompany/", _source: "curated" },
       { title: "Latin America would like to be the next data-centre frontier", url: "/curated/2026-11-19-economist-america-latina-data-center/", _source: "curated" },
-      { title: "The Real Nvidia Scandal", url: "/curated/2026-11-24-kilcrease-chilukuri-scandalo-nvidia-foreignaffairs/", _source: "curated" }
+      { title: "The Real Nvidia Scandal", url: "/curated/2026-11-24-kilcrease-chilukuri-scandalo-nvidia-foreignaffairs/", _source: "curated" },
+      { title: "How Trump Made Buying American Weapons a Bad Deal", url: "/curated/2026-12-02-weiss-armi-americane-europa-atlantic/", _source: "curated" }
     ]
   },
   {
@@ -6895,7 +6912,9 @@ module.exports = [
       { title: "AI may have solved math’s greatest mystery. Can humans understand the answer?", url: "/curated/2026-11-20-savitsky-riemann-claude-science/", _source: "curated" },
       { title: "Informal Verification", url: "/curated/2026-11-22-gobel-verifica-informale/", _source: "curated" },
       { title: "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption", url: "/curated/2026-12-01-thompson-software-paradigma-ai-stratechery/", _source: "curated" },
-      { title: "AWS re:Invent, Structural Security, Ergo", url: "/curated/2026-12-02-thompson-aws-sicurezza-strutturale-stratechery/", _source: "curated" }
+      { title: "AWS re:Invent, Structural Security, Ergo", url: "/curated/2026-12-02-thompson-aws-sicurezza-strutturale-stratechery/", _source: "curated" },
+      { title: "Some thoughts on AI and mathematics", url: "/curated/2026-12-01-maciver-ai-matematica/", _source: "curated" },
+      { title: "With a Counterexample, Mathematicians Show That It’s an Unfair World", url: "/curated/2026-12-02-klarreich-divisione-equa-quanta/", _source: "curated" }
     ]
   },
 
@@ -6990,7 +7009,8 @@ module.exports = [
     articles: [
       { title: "AI Proved the Quasi-Riemann Hypothesis. What Happens Now?", url: "/curated/2026-10-19-kakaes-quasi-riemann-quanta/", _source: "curated" },
       { title: "The AI Riemann hypothesis proof is true, independent mathematicians confirm", url: "/curated/2026-11-20-moskowitz-riemann-verificata-sciam/", _source: "curated" },
-      { title: "AI may have solved math’s greatest mystery. Can humans understand the answer?", url: "/curated/2026-11-20-savitsky-riemann-claude-science/", _source: "curated" }
+      { title: "AI may have solved math’s greatest mystery. Can humans understand the answer?", url: "/curated/2026-11-20-savitsky-riemann-claude-science/", _source: "curated" },
+      { title: "Some thoughts on AI and mathematics", url: "/curated/2026-12-01-maciver-ai-matematica/", _source: "curated" }
     ]
   },
 
@@ -7140,7 +7160,8 @@ module.exports = [
     note: "Famiglia di schemi crittografici progettati per resistere ai computer quantistici, che con l'algoritmo di Shor, del 1994, potrebbero rompere RSA e la crittografia a curve ellittiche. Nel 2024 il NIST americano ne ha pubblicato i primi standard, in gran parte basati sui reticoli. L'archivio la incontra dove l'AI comincia a mettere alla prova le ipotesi matematiche su cui si fonda la sicurezza. Nel 2026 un algoritmo trovato da Anthropic risolve più in fretta del previsto una variante del problema dei reticoli, senza ancora produrre un attacco pratico. **La domanda che la voce tiene aperta è chi garantirà la sicurezza degli schemi, se le macchine trovano le crepe prima dei crittografi.**",
     articles: [
       { title: "AI has found a crack in our defenses against quantum computers", url: "/curated/2026-11-30-hall-crittografia-reticoli-sciam/", _source: "curated" },
-      { title: "Artificial intelligence is coming for cryptography", url: "/curated/2026-12-01-economist-ai-crittografia/", _source: "curated" }
+      { title: "Artificial intelligence is coming for cryptography", url: "/curated/2026-12-01-economist-ai-crittografia/", _source: "curated" },
+      { title: "What to Make of the NSA Advisory", url: "/curated/2026-12-02-valsorda-avviso-nsa/", _source: "curated" }
     ]
   },
 
@@ -7163,7 +7184,8 @@ module.exports = [
     related: [ { name: "capitalismo della sorveglianza", why: "Il populismo vuole togliere il potere alle élite tecnologiche; la sorveglianza che hanno costruito è ciò che un leader autoritario potrebbe ereditare." } ],
     note: "Stile politico che divide la società in due campi omogenei e opposti, il popolo puro e le élite corrotte, e chiede che la politica esprima la volontà generale del primo. È la definizione proposta da Cas Mudde nel 2004, la più usata dagli studiosi. L'archivio la incontra dove la paura dell'AI e la rabbia verso i suoi padroni si trasformano in domanda politica. Nel 2026 Matthew Botvinick osserva che a Washington Bernie Sanders e Steve Bannon sostengono dallo stesso palco che lo Stato è stato catturato dagli oligarchi della tecnologia. **La domanda che la voce tiene aperta è come si possa contestare il potere concentrato delle aziende di AI senza aprire la strada a chi userà quella stessa rabbia per concentrare il potere politico.**",
     articles: [
-      { title: "Le populisme IA et la spirale hyperautoritaire", url: "/curated/2026-12-02-botvinick-populismo-ai-grandcontinent/", _source: "curated" }
+      { title: "Le populisme IA et la spirale hyperautoritaire", url: "/curated/2026-12-02-botvinick-populismo-ai-grandcontinent/", _source: "curated" },
+      { title: "Les électorats de Marine Le Pen et de Giorgia Meloni ont plus de divergences que de points communs", url: "/curated/2026-12-05-grandcontinent-elettori-le-pen-meloni/", _source: "curated" }
     ]
   },
 
@@ -7230,6 +7252,18 @@ module.exports = [
     revisione: { data: "2026-12-07", pezzi: 1, writings: 1, catene: 0 },
     articles: [
       { title: "Classificare per l’uso. Com’è fatta ENTIA", url: "/writings/2026-12-07-classificare-per-luso-come-fatta-entia/" }
+    ]
+  },
+
+  {
+    name: "auto-miglioramento ricorsivo",
+    type: "teoria",
+    geo: { modo: "nessuna", paesi: [] },
+    sameAs: ["https://www.wikidata.org/wiki/Q1768494"],
+    related: [ { name: "allineamento AI", why: "Se un modello aiuta a costruire il successore, i suoi difetti di allineamento passano alla generazione dopo prima che qualcuno li veda." } ],
+    note: "Processo in cui un sistema di intelligenza artificiale contribuisce a progettare un successore più capace, che a sua volta ne progetta uno ancora migliore. L'idea risale a Irving John Good, che nel 1965 parlava di una «esplosione di intelligenza» innescata dalla prima macchina capace di migliorarsi. Nel 2026 non è più un'ipotesi: i laboratori usano i propri modelli per accelerare la ricerca sui modelli successivi. L'archivio la incontra dove diventa una questione di regole: Dario Amodei propone un periodo di attesa prima di usare un modello per costruirne un altro, e Dwarkesh Patel chiede che in quel periodo il modello sia pubblico. **La domanda che la voce tiene aperta è chi possa verificare un modello che lavora solo dentro il laboratorio che lo ha costruito.**",
+    articles: [
+      { title: "Anthropic & OpenAI should release their secret internal models", url: "/curated/2026-12-02-patel-modelli-interni-pubblici/", _source: "curated" }
     ]
   }
 
