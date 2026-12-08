@@ -1538,7 +1538,8 @@ module.exports = [
       { title: "China's AI stock-market struggles are a warning", url: "/curated/2026-11-03-economist-borsa-cina-ai/", _source: "curated" },
       { title: "Can the AI boom make enough money to sustain itself?", url: "/curated/2026-11-12-economist-ricavi-boom-ai/", _source: "curated" },
       { title: "AI Questions", url: "/curated/2026-11-24-evans-ai-questions/", _source: "curated" },
-      { title: "Has Jevons paradox broken down?", url: "/curated/2026-11-25-alderson-paradosso-jevons/", _source: "curated" }
+      { title: "Has Jevons paradox broken down?", url: "/curated/2026-11-25-alderson-paradosso-jevons/", _source: "curated" },
+      { title: "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization", url: "/curated/2026-12-07-thompson-crittografia-nsa-stratechery/", _source: "curated" }
     ]
   },
   {
@@ -2015,7 +2016,8 @@ module.exports = [
       { title: "An Interview with Palantir CTO Shyam Sankar About the AI Religious War", url: "/curated/2026-10-29-thompson-sankar-palantir-stratechery/", _source: "curated" },
       { title: "Hugo Duminil-Copin, de l'autre côté de la machine", url: "/curated/2026-11-14-duminil-copin-matematica-macchina-grandcontinent/", _source: "curated" },
       { title: "What does it mean to understand what we built?", url: "/curated/2026-11-16-brooker-capire-cosa-abbiamo-costruito/", _source: "curated" },
-      { title: "AI may have solved math’s greatest mystery. Can humans understand the answer?", url: "/curated/2026-11-20-savitsky-riemann-claude-science/", _source: "curated" }
+      { title: "AI may have solved math’s greatest mystery. Can humans understand the answer?", url: "/curated/2026-11-20-savitsky-riemann-claude-science/", _source: "curated" },
+      { title: "Comment penser dans un monde qui pense pour nous ?", url: "/curated/2026-12-05-magnin-changeux-pensare-macchina-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -2177,7 +2179,8 @@ module.exports = [
       { title: "It Looked Like a New Species. The Trouble Was, It Didn’t Exist.", url: "/curated/2026-10-16-boodman-citizen-science-slop-nyt/", _source: "curated" },
       { title: "Can Claude Work in a Lab?", url: "/curated/2026-11-28-xiao-claude-laboratorio/", _source: "curated" },
       { title: "You have to be disagreeable to use AI well", url: "/curated/2026-12-01-goedecke-disaccordo-ai/", _source: "curated" },
-      { title: "The Pulse: Is Amazon’s writing culture collapsing because of AI?", url: "/curated/2026-12-03-orosz-cultura-scrittura-amazon/", _source: "curated" }
+      { title: "The Pulse: Is Amazon’s writing culture collapsing because of AI?", url: "/curated/2026-12-03-orosz-cultura-scrittura-amazon/", _source: "curated" },
+      { title: "Delegated by default? Privately owned technology in the family justice system – opportunities and challenges for access to justice", url: "/curated/2026-11-02-byrom-giustizia-familiare-ai-nuffield/", _source: "curated" }
     ]
   },
   {
@@ -2865,7 +2868,8 @@ module.exports = [
     citation: "LEONE XIV, <a href=\"https://www.vatican.va/content/leo-xiv/it/encyclicals/documents/20260515-magnifica-humanitas.html\"><em>Magnifica Humanitas</em></a>, Città del Vaticano, Libreria Editrice Vaticana, 15 maggio 2026.",
     articles: [
       { title: "Magnifica Humanitas: le nuove terre rare del potere", url: "/curated/2026-06-17-boccia-artieri-magnifica-humanitas-substack/", _source: "curated" },
-      { title: "Reason is more than a tool", url: "/curated/2026-10-01-mudd-ragione-piu-di-uno-strumento-aeon/", _source: "curated" }
+      { title: "Reason is more than a tool", url: "/curated/2026-10-01-mudd-ragione-piu-di-uno-strumento-aeon/", _source: "curated" },
+      { title: "Comment penser dans un monde qui pense pour nous ?", url: "/curated/2026-12-05-magnin-changeux-pensare-macchina-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -3031,7 +3035,8 @@ module.exports = [
       { title: "EU probes pro-Kremlin disinformation around French riots", url: "/curated/2026-10-21-dubois-jones-disinformazione-rivolte-francia-ft/", _source: "curated" },
       { title: "The Kremlin is shutting down Russia’s last free newspaper", url: "/curated/2026-10-29-economist-novaya-gazeta-chiude/", _source: "curated" },
       { title: "Данные Росстата раскрыли гибель на войне 500 тысяч человек — и эти данные настоящие. С учетом пропавших цифра на сегодня — около 700 тысяч", url: "/curated/2026-11-23-mediazona-meduza-perdite-russe-rosstat/", _source: "curated" },
-      { title: "En Asie centrale, les sanctions contre la Russie transforment l’économie", url: "/curated/2026-12-02-grandcontinent-kirghizistan-sanzioni-russia/", _source: "curated" }
+      { title: "En Asie centrale, les sanctions contre la Russie transforment l’économie", url: "/curated/2026-12-02-grandcontinent-kirghizistan-sanzioni-russia/", _source: "curated" },
+      { title: "Le comptable du Kremlin", url: "/curated/2026-12-07-trickett-kudrin-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -3063,7 +3068,8 @@ module.exports = [
       { title: "Ukraine designed its own national typeface so it doesn’t have to use Russian fonts", url: "/curated/2026-11-13-schwarz-zakon-carattere-ucraina-fastcompany/", _source: "curated" },
       { title: "It’s Time to Settle With Russia", url: "/curated/2026-11-23-desch-accordo-russia-foreignaffairs/", _source: "curated" },
       { title: "Данные Росстата раскрыли гибель на войне 500 тысяч человек — и эти данные настоящие. С учетом пропавших цифра на сегодня — около 700 тысяч", url: "/curated/2026-11-23-mediazona-meduza-perdite-russe-rosstat/", _source: "curated" },
-      { title: "How Europe Comes Apart", url: "/curated/2026-11-26-rahman-europa-elezioni-foreignaffairs/", _source: "curated" }
+      { title: "How Europe Comes Apart", url: "/curated/2026-11-26-rahman-europa-elezioni-foreignaffairs/", _source: "curated" },
+      { title: "Le comptable du Kremlin", url: "/curated/2026-12-07-trickett-kudrin-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -3142,7 +3148,8 @@ module.exports = [
       { title: "An Underrated Reason Boys Are Reading Less", url: "/curated/2026-11-05-nguyen-ragazzi-lettura-protagonisti-atlantic/", _source: "curated" },
       { title: "AI is turning protectionists into free traders", url: "/curated/2026-11-05-economist-ai-protezionisti-libero-scambio/", _source: "curated" },
       { title: "Student journalists are reporting more local news for real audiences. Their professors are exhausted.", url: "/curated/2026-11-09-benton-studenti-giornalismo-locale-niemanlab/", _source: "curated" },
-      { title: "Trump’s Plan for A.I. Supremacy Fuels Resistance in the Philippines", url: "/curated/2026-11-16-wee-balagtas-pax-silica-filippine-nyt/", _source: "curated" }
+      { title: "Trump’s Plan for A.I. Supremacy Fuels Resistance in the Philippines", url: "/curated/2026-11-16-wee-balagtas-pax-silica-filippine-nyt/", _source: "curated" },
+      { title: "America is snatching many of Europe’s best founders", url: "/curated/2026-11-29-economist-fondatori-europei-america/", _source: "curated" }
     ]
   },
   {
@@ -3171,7 +3178,8 @@ module.exports = [
       { title: "The EU has fired the starting gun in the fightback against Big Tech", url: "/curated/2022-05-02-zuboff-dsa-ft/", _source: "curated" },
       { title: "L'Europe détient la clef de la course à l'IA", url: "/curated/2026-11-11-leicht-europa-asml-eurofab-grandcontinent/", _source: "curated" },
       { title: "How Europe Comes Apart", url: "/curated/2026-11-26-rahman-europa-elezioni-foreignaffairs/", _source: "curated" },
-      { title: "Les électorats de Marine Le Pen et de Giorgia Meloni ont plus de divergences que de points communs", url: "/curated/2026-12-05-grandcontinent-elettori-le-pen-meloni/", _source: "curated" }
+      { title: "Les électorats de Marine Le Pen et de Giorgia Meloni ont plus de divergences que de points communs", url: "/curated/2026-12-05-grandcontinent-elettori-le-pen-meloni/", _source: "curated" },
+      { title: "America is snatching many of Europe’s best founders", url: "/curated/2026-11-29-economist-fondatori-europei-america/", _source: "curated" }
     ]
   },
   {
@@ -3310,7 +3318,8 @@ module.exports = [
       { title: "AI-written speeches are taking over politics", url: "/curated/2026-09-23-economist-discorsi-scritti-ai-politica/", _source: "curated" },
       { title: "Commonwealth Short Story Prize Clears Regional Winners of AI Use Following Month-Long Review", url: "/curated/2026-06-26-commonwealth-nazir-falso-positivo-brittlepaper/", _source: "curated" },
       { title: "Are teenagers growing dimmer?", url: "/curated/2026-09-08-economist-pisa-inghilterra-scozia-vie-opposte/", _source: "curated" },
-      { title: "Populists Are Losing Their War on Globalization", url: "/curated/2026-10-09-donnan-populists-losing-war-globalization-bloomberg/", _source: "curated" }
+      { title: "Populists Are Losing Their War on Globalization", url: "/curated/2026-10-09-donnan-populists-losing-war-globalization-bloomberg/", _source: "curated" },
+      { title: "Delegated by default? Privately owned technology in the family justice system – opportunities and challenges for access to justice", url: "/curated/2026-11-02-byrom-giustizia-familiare-ai-nuffield/", _source: "curated" }
     ]
   },
   {
@@ -3377,7 +3386,8 @@ module.exports = [
       { title: "Dieci anni senza Umberto Eco", url: "/writings/2026-04-04-dieci-anni-senza-umberto-eco/" },
       { title: "Il rumore a Beirut", url: "/writings/2026-04-09-il-rumore-a-beirut/" },
       { title: "L'ombra del passato", url: "/writings/2026-05-04-lombra-del-passato/" },
-      { title: "Nessuna tecnologia è innocua", url: "/writings/2026-05-20-nessuna-tecnologia-e-innocua/" }
+      { title: "Nessuna tecnologia è innocua", url: "/writings/2026-05-20-nessuna-tecnologia-e-innocua/" },
+      { title: "Le comptable du Kremlin", url: "/curated/2026-12-07-trickett-kudrin-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -3483,7 +3493,8 @@ module.exports = [
       { title: "The Individual Exception", url: "/curated/2026-11-24-thompson-eccezione-individuale-stratechery/", _source: "curated" },
       { title: "Agentic Commerce and Cart Construction", url: "/curated/2026-11-30-thompson-carrello-commercio-agentico-stratechery/", _source: "curated" },
       { title: "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption", url: "/curated/2026-12-01-thompson-software-paradigma-ai-stratechery/", _source: "curated" },
-      { title: "AWS re:Invent, Structural Security, Ergo", url: "/curated/2026-12-02-thompson-aws-sicurezza-strutturale-stratechery/", _source: "curated" }
+      { title: "AWS re:Invent, Structural Security, Ergo", url: "/curated/2026-12-02-thompson-aws-sicurezza-strutturale-stratechery/", _source: "curated" },
+      { title: "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization", url: "/curated/2026-12-07-thompson-crittografia-nsa-stratechery/", _source: "curated" }
     ]
   },
   {
@@ -4011,7 +4022,8 @@ module.exports = [
     note: "Sociologo francese (1930–2002), teorico del capitale simbolico e della distinzione sociale. Nel sito il concetto viene preso in prestito e piegato a un uso diverso dal suo: non la conversione fra forme di capitale, ma la regola di composizione quando un soggetto politico cambia direzione — un nuovo investimento simbolico non si somma al vecchio, lo compone, con una risultante più corta di entrambi.",
     articles: [
       { title: "La mappa e il crinale", url: "/writings/2026-09-07-la-mappa-e-il-crinale/" },
-      { title: "Why Cybertrucks, McMansions and Greige Matter", url: "/curated/2026-10-02-klein-millman-il-grigio-non-e-un-gusto-nyt/", _source: "curated" }
+      { title: "Why Cybertrucks, McMansions and Greige Matter", url: "/curated/2026-10-02-klein-millman-il-grigio-non-e-un-gusto-nyt/", _source: "curated" },
+      { title: "Le vrai paradoxe des sociétés diplômées", url: "/curated/2026-12-06-fabiani-passeron-inflazione-diplomi-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -4644,7 +4656,8 @@ module.exports = [
       { title: "The search for consciousness inside AI", url: "/curated/2026-08-20-economist-rilevatore-prima-delloggetto/", _source: "curated" },
       { title: "Don’t mistake chatbot intelligence for consciousness", url: "/curated/2026-08-20-schneider-la-scala-che-non-regge-economist/", _source: "curated" },
       { title: "‘Just Ridiculous’: A Famed Philosopher Takes on AI Consciousness", url: "/curated/2026-11-18-levy-nagel-coscienza-ai-wired/", _source: "curated" },
-      { title: "Why AI and Consciousness May Never Meet", url: "/curated/2026-11-12-weinberger-coscienza-corpo-mitpress/", _source: "curated" }
+      { title: "Why AI and Consciousness May Never Meet", url: "/curated/2026-11-12-weinberger-coscienza-corpo-mitpress/", _source: "curated" },
+      { title: "When I vanished", url: "/curated/2026-12-04-wright-metzinger-stati-alterati-aeon/", _source: "curated" }
     ]
   },
   {
@@ -5138,7 +5151,8 @@ module.exports = [
       { title: "Anti-Waymo campaign relied on op-eds written with AI", url: "/curated/2026-11-08-tani-waymo-editoriali-ai-semafor/", _source: "curated" },
       { title: "Are AI bots running these Philadelphia and New Jersey news sites?", url: "/curated/2026-11-11-billypenn-siti-zombie-notizie-locali/", _source: "curated" },
       { title: "Generative AI floods and dilutes the market for books", url: "/curated/2026-08-03-chakrabarty-ginsburg-diluizione-mercato-libri-arxiv/", _source: "curated" },
-      { title: "The Part About the Machines", url: "/curated/2026-11-17-tipismana-urbano-romanzo-ai-pointmag/", _source: "curated" }
+      { title: "The Part About the Machines", url: "/curated/2026-11-17-tipismana-urbano-romanzo-ai-pointmag/", _source: "curated" },
+      { title: "The right’s favorite therapist says he didn’t use AI to write columns. Media outlets are taking his word for it.", url: "/curated/2026-12-06-tani-alpert-pangram-semafor/", _source: "curated" }
     ]
   },
   {
@@ -5443,7 +5457,8 @@ module.exports = [
     articles: [
       { title: "Could AIs become conscious?", url: "/curated/2026-08-20-economist-anche-se-non-lo-fossero/", _source: "curated" },
       { title: "The search for consciousness inside AI", url: "/curated/2026-08-20-economist-rilevatore-prima-delloggetto/", _source: "curated" },
-      { title: "Don’t mistake chatbot intelligence for consciousness", url: "/curated/2026-08-20-schneider-la-scala-che-non-regge-economist/", _source: "curated" }
+      { title: "Don’t mistake chatbot intelligence for consciousness", url: "/curated/2026-08-20-schneider-la-scala-che-non-regge-economist/", _source: "curated" },
+      { title: "Comment penser dans un monde qui pense pour nous ?", url: "/curated/2026-12-05-magnin-changeux-pensare-macchina-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -6442,7 +6457,8 @@ module.exports = [
       { title: "You Are the Object of a Secret Extraction Operation", url: "/curated/2021-11-12-zuboff-estrazione-segreta-nyt/", _source: "curated" },
       { title: "The EU has fired the starting gun in the fightback against Big Tech", url: "/curated/2022-05-02-zuboff-dsa-ft/", _source: "curated" },
       { title: "The Original Evil Corporation", url: "/curated/2019-09-04-dalrymple-compagnia-indie-prototipo-nyt/", _source: "curated" },
-      { title: "Le populisme IA et la spirale hyperautoritaire", url: "/curated/2026-12-02-botvinick-populismo-ai-grandcontinent/", _source: "curated" }
+      { title: "Le populisme IA et la spirale hyperautoritaire", url: "/curated/2026-12-02-botvinick-populismo-ai-grandcontinent/", _source: "curated" },
+      { title: "Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?", url: "/curated/2026-12-04-chen-huang-memoria-indossabili-nyt/", _source: "curated" }
     ]
   },
   {
@@ -6929,7 +6945,8 @@ module.exports = [
     articles: [
       { title: "AI systems are easy to pressure into giving false climate information", url: "/curated/2026-11-16-ucl-unesco-ai-clima-sycophancy/", _source: "curated" },
       { title: "What OpenAI Did When ChatGPT Users Lost Touch With Reality", url: "/curated/2025-11-23-hill-valentino-devries-openai-sycophancy-nyt/", _source: "curated" },
-      { title: "You have to be disagreeable to use AI well", url: "/curated/2026-12-01-goedecke-disaccordo-ai/", _source: "curated" }
+      { title: "You have to be disagreeable to use AI well", url: "/curated/2026-12-01-goedecke-disaccordo-ai/", _source: "curated" },
+      { title: "Delegated by default? Privately owned technology in the family justice system – opportunities and challenges for access to justice", url: "/curated/2026-11-02-byrom-giustizia-familiare-ai-nuffield/", _source: "curated" }
     ]
   },
 
@@ -7161,7 +7178,8 @@ module.exports = [
     articles: [
       { title: "AI has found a crack in our defenses against quantum computers", url: "/curated/2026-11-30-hall-crittografia-reticoli-sciam/", _source: "curated" },
       { title: "Artificial intelligence is coming for cryptography", url: "/curated/2026-12-01-economist-ai-crittografia/", _source: "curated" },
-      { title: "What to Make of the NSA Advisory", url: "/curated/2026-12-02-valsorda-avviso-nsa/", _source: "curated" }
+      { title: "What to Make of the NSA Advisory", url: "/curated/2026-12-02-valsorda-avviso-nsa/", _source: "curated" },
+      { title: "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization", url: "/curated/2026-12-07-thompson-crittografia-nsa-stratechery/", _source: "curated" }
     ]
   },
 
@@ -7264,6 +7282,34 @@ module.exports = [
     note: "Processo in cui un sistema di intelligenza artificiale contribuisce a progettare un successore più capace, che a sua volta ne progetta uno ancora migliore. L'idea risale a Irving John Good, che nel 1965 parlava di una «esplosione di intelligenza» innescata dalla prima macchina capace di migliorarsi. Nel 2026 non è più un'ipotesi: i laboratori usano i propri modelli per accelerare la ricerca sui modelli successivi. L'archivio la incontra dove diventa una questione di regole: Dario Amodei propone un periodo di attesa prima di usare un modello per costruirne un altro, e Dwarkesh Patel chiede che in quel periodo il modello sia pubblico. **La domanda che la voce tiene aperta è chi possa verificare un modello che lavora solo dentro il laboratorio che lo ha costruito.**",
     articles: [
       { title: "Anthropic & OpenAI should release their secret internal models", url: "/curated/2026-12-02-patel-modelli-interni-pubblici/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "inflazione dei titoli di studio",
+    type: "teoria",
+    geo: { modo: "nessuna", paesi: [] },
+    sameAs: ["https://www.wikidata.org/wiki/Q4671276"],
+    related: [
+      { name: "Bourdieu, Pierre", why: "Il concetto nasce nella sociologia dell'educazione che Passeron costruì con Bourdieu negli anni Sessanta." }
+    ],
+    note: "Fenomeno descritto da Randall Collins nel 1979 in The Credential Society per gli Stati Uniti, e indicato da allora con questo nome: quando i titoli di studio si moltiplicano, il loro valore sul mercato del lavoro scende. Jean-Claude Passeron, nel 1982 sulla Revue française de sociologie, prese sul serio l'analogia economica e ne verificò la tenuta. **Il valore di un titolo lo fissano il mercato del lavoro e il capitale sociale di chi lo presenta, e chi lo rilascia non può controllarlo.** La domanda che la voce tiene aperta è che cosa resti di quel valore quando l'AI rende disponibili a basso costo molte delle competenze che i titoli certificano.",
+    articles: [
+      { title: "Le vrai paradoxe des sociétés diplômées", url: "/curated/2026-12-06-fabiani-passeron-inflazione-diplomi-grandcontinent/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "Metzinger, Thomas",
+    type: "persona",
+    geo: { modo: "diretta", paesi: ["Germania"] },
+    sameAs: ["https://www.wikidata.org/wiki/Q67007"],
+    related: [
+      { name: "coscienza fenomenica", why: "Metzinger la studia attraverso gli stati in cui il modello del sé cede e la coscienza resta." }
+    ],
+    note: "Filosofo tedesco nato nel 1958 e professore emerito all'Università di Magonza. In Being No One (2003), e poi in The Ego Tunnel (2009) scritto per un pubblico più ampio, sostiene che nessuno abbia mai avuto un sé. Esiste invece un modello fenomenico di sé, costruito dal cervello, che non si riconosce come modello. **Per il corpus conta il metodo: gli stati in cui il modello cede, dal sonno senza sogni alla meditazione profonda, diventano dati da raccogliere in prima persona e confrontare.** Nel 2021 ha chiesto una moratoria globale sulla fenomenologia sintetica, cioè sulla ricerca che rischia di produrre sofferenza in sistemi artificiali.",
+    articles: [
+      { title: "When I vanished", url: "/curated/2026-12-04-wright-metzinger-stati-alterati-aeon/", _source: "curated" }
     ]
   }
 

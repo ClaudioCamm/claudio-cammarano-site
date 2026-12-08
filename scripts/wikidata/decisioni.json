@@ -205,7 +205,9 @@
     "maledizione delle risorse": "Q72596",
     "Borges, Jorge Luis": "Q909",
     "BISAC": "Q56646988",
-    "auto-miglioramento ricorsivo": "Q1768494"
+    "auto-miglioramento ricorsivo": "Q1768494",
+    "inflazione dei titoli di studio": "Q4671276",
+    "Metzinger, Thomas": "Q67007"
   },
   "nessun_qid": {
     "cosmotecnica": "Solo il libro di Yuk Hui ha un elemento: il concetto eredita la geografia dal teorico.",
@@ -1112,6 +1114,16 @@
     "auto-miglioramento ricorsivo": {
       "modo": "nessuna",
       "paesi": []
+    },
+    "inflazione dei titoli di studio": {
+      "modo": "nessuna",
+      "paesi": []
+    },
+    "Metzinger, Thomas": {
+      "modo": "diretta",
+      "paesi": [
+        "Germania"
+      ]
     }
   },
   "conio": [
