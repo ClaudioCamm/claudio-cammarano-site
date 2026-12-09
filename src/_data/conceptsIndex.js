@@ -410,7 +410,8 @@ module.exports = [
     sameAs: ["https://www.wikidata.org/wiki/Q185105", "https://it.wikipedia.org/wiki/Fernand_Braudel"],
     note: "Storico francese (1902–1985), fondatore della scuola delle Annales, autore di La Méditerranée (1949). Nel sito è citato come modello del pensatore capace di studiare il Mediterraneo «come nessuno», con competenza analitica rara. Rappresenta l'approccio strategico al bacino marino che l'Italia non ha saputo applicare.",
     articles: [
-      { title: "Cartolina dal paese più bello del mondo", url: "/writings/2026-04-24-cartolina-dal-paese-piu-bello-del-mondo/" }
+      { title: "Cartolina dal paese più bello del mondo", url: "/writings/2026-04-24-cartolina-dal-paese-piu-bello-del-mondo/" },
+      { title: "The whole of capitalism", url: "/curated/2026-12-08-beckert-capitalismo-asia-aeon/", _source: "curated" }
     ]
   },
   {
@@ -1313,7 +1314,9 @@ module.exports = [
       { title: "Naomi Klein: 'Extreme wealth has a deranging effect. It turns you into a supremacist'", url: "/curated/2026-09-18-klein-end-times-fascism-guardian/", _source: "curated" },
       { title: "以贡献为导向深化高校分类评价改革", url: "/curated/2026-03-24-xia-valutazione-differenziata-universita-cina/", _source: "curated" },
       { title: "In Fighting for Every Black Child, Did I Betray My Own?", url: "/curated/2026-09-20-hannah-jones-segregazione-scolastica-nyt/", _source: "curated" },
-      { title: "China’s Long Twilight", url: "/curated/2026-10-05-minzner-chinas-long-twilight-foreignaffairs/", _source: "curated" }
+      { title: "China’s Long Twilight", url: "/curated/2026-10-05-minzner-chinas-long-twilight-foreignaffairs/", _source: "curated" },
+      { title: "America’s Bad Bargain in Venezuela", url: "/curated/2026-11-20-corrales-venezuela-rendita-foreignaffairs/", _source: "curated" },
+      { title: "The whole of capitalism", url: "/curated/2026-12-08-beckert-capitalismo-asia-aeon/", _source: "curated" }
     ]
   },
   {
@@ -2084,7 +2087,8 @@ module.exports = [
       { title: "Per contare devi farti amare (l'attenzione non basta più)", url: "/curated/2025-11-10-tarchetti-love-brand-editoria-nonhocapito/", _source: "curated" },
       { title: "Unmasking the anonymous hosts of 'Russians With Attitude,' a pro-war podcast popular with US far right", url: "/curated/2026-04-06-hourani-russians-with-attitude-kyivindependent/", _source: "curated" },
       { title: "A Florida local newspaper ran an oped. It was an Iranian AI fake.", url: "/curated/2026-10-09-waldvogel-iran-articoli-ai-giornali-usa-washingtonpost/", _source: "curated" },
-      { title: "The Believer", url: "/curated/2023-09-11-chotiner-douthat-persuasione-newyorker/", _source: "curated" }
+      { title: "The Believer", url: "/curated/2023-09-11-chotiner-douthat-persuasione-newyorker/", _source: "curated" },
+      { title: "Tu ne sloperas point", url: "/curated/2026-12-08-eckert-slop-referenzialita-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -2180,7 +2184,8 @@ module.exports = [
       { title: "Can Claude Work in a Lab?", url: "/curated/2026-11-28-xiao-claude-laboratorio/", _source: "curated" },
       { title: "You have to be disagreeable to use AI well", url: "/curated/2026-12-01-goedecke-disaccordo-ai/", _source: "curated" },
       { title: "The Pulse: Is Amazon’s writing culture collapsing because of AI?", url: "/curated/2026-12-03-orosz-cultura-scrittura-amazon/", _source: "curated" },
-      { title: "Delegated by default? Privately owned technology in the family justice system – opportunities and challenges for access to justice", url: "/curated/2026-11-02-byrom-giustizia-familiare-ai-nuffield/", _source: "curated" }
+      { title: "Delegated by default? Privately owned technology in the family justice system – opportunities and challenges for access to justice", url: "/curated/2026-11-02-byrom-giustizia-familiare-ai-nuffield/", _source: "curated" },
+      { title: "How I used a swarm of AI agents to create a site contextualising Italy’s crime numbers", url: "/curated/2026-12-08-ottaviani-sciame-agenti-atlante-reuters/", _source: "curated" }
     ]
   },
   {
@@ -2608,7 +2613,8 @@ module.exports = [
       { title: "AI may have solved math’s greatest mystery. Can humans understand the answer?", url: "/curated/2026-11-20-savitsky-riemann-claude-science/", _source: "curated" },
       { title: "AI Questions", url: "/curated/2026-11-24-evans-ai-questions/", _source: "curated" },
       { title: "History’s warning lesson for Anthropic", url: "/curated/2026-11-26-economist-compagnia-indie-anthropic/", _source: "curated" },
-      { title: "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption", url: "/curated/2026-12-01-thompson-software-paradigma-ai-stratechery/", _source: "curated" }
+      { title: "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption", url: "/curated/2026-12-01-thompson-software-paradigma-ai-stratechery/", _source: "curated" },
+      { title: "How I used a swarm of AI agents to create a site contextualising Italy’s crime numbers", url: "/curated/2026-12-08-ottaviani-sciame-agenti-atlante-reuters/", _source: "curated" }
     ]
   },
   {
@@ -2855,7 +2861,8 @@ module.exports = [
     articles: [
       { title: "The history of liberalism: a timeline", url: "/curated/2026-06-25-economist-liberalism-timeline/", _source: "curated" },
       { title: "New York Times training editor: Take these four steps before you roll out new things", url: "/curated/2026-09-18-athas-rollout-redazione-niemanlab/", _source: "curated" },
-      { title: "The Disruption Machine", url: "/curated/2014-06-16-lepore-disruption-machine-newyorker/", _source: "curated" }
+      { title: "The Disruption Machine", url: "/curated/2014-06-16-lepore-disruption-machine-newyorker/", _source: "curated" },
+      { title: "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd", url: "/curated/2026-12-08-thompson-nyt-letterboxd-stratechery/", _source: "curated" }
     ]
   },
 
@@ -3149,7 +3156,9 @@ module.exports = [
       { title: "AI is turning protectionists into free traders", url: "/curated/2026-11-05-economist-ai-protezionisti-libero-scambio/", _source: "curated" },
       { title: "Student journalists are reporting more local news for real audiences. Their professors are exhausted.", url: "/curated/2026-11-09-benton-studenti-giornalismo-locale-niemanlab/", _source: "curated" },
       { title: "Trump’s Plan for A.I. Supremacy Fuels Resistance in the Philippines", url: "/curated/2026-11-16-wee-balagtas-pax-silica-filippine-nyt/", _source: "curated" },
-      { title: "America is snatching many of Europe’s best founders", url: "/curated/2026-11-29-economist-fondatori-europei-america/", _source: "curated" }
+      { title: "America is snatching many of Europe’s best founders", url: "/curated/2026-11-29-economist-fondatori-europei-america/", _source: "curated" },
+      { title: "America’s Bad Bargain in Venezuela", url: "/curated/2026-11-20-corrales-venezuela-rendita-foreignaffairs/", _source: "curated" },
+      { title: "The Right Way to Wield American Power", url: "/curated/2026-12-08-khanna-buon-vicinato-trattato-ai-foreignaffairs/", _source: "curated" }
     ]
   },
   {
@@ -3179,7 +3188,8 @@ module.exports = [
       { title: "L'Europe détient la clef de la course à l'IA", url: "/curated/2026-11-11-leicht-europa-asml-eurofab-grandcontinent/", _source: "curated" },
       { title: "How Europe Comes Apart", url: "/curated/2026-11-26-rahman-europa-elezioni-foreignaffairs/", _source: "curated" },
       { title: "Les électorats de Marine Le Pen et de Giorgia Meloni ont plus de divergences que de points communs", url: "/curated/2026-12-05-grandcontinent-elettori-le-pen-meloni/", _source: "curated" },
-      { title: "America is snatching many of Europe’s best founders", url: "/curated/2026-11-29-economist-fondatori-europei-america/", _source: "curated" }
+      { title: "America is snatching many of Europe’s best founders", url: "/curated/2026-11-29-economist-fondatori-europei-america/", _source: "curated" },
+      { title: "L’opinion publique européenne existe : nous l’avons mesurée", url: "/curated/2026-12-08-cluster17-eurobazooka-opinione-europea-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -3256,7 +3266,9 @@ module.exports = [
       { title: "Latin America would like to be the next data-centre frontier", url: "/curated/2026-11-19-economist-america-latina-data-center/", _source: "curated" },
       { title: "The Real Nvidia Scandal", url: "/curated/2026-11-24-kilcrease-chilukuri-scandalo-nvidia-foreignaffairs/", _source: "curated" },
       { title: "Trump’s Plan for A.I. Supremacy Fuels Resistance in the Philippines", url: "/curated/2026-11-16-wee-balagtas-pax-silica-filippine-nyt/", _source: "curated" },
-      { title: "En Asie centrale, les sanctions contre la Russie transforment l’économie", url: "/curated/2026-12-02-grandcontinent-kirghizistan-sanzioni-russia/", _source: "curated" }
+      { title: "En Asie centrale, les sanctions contre la Russie transforment l’économie", url: "/curated/2026-12-02-grandcontinent-kirghizistan-sanzioni-russia/", _source: "curated" },
+      { title: "The whole of capitalism", url: "/curated/2026-12-08-beckert-capitalismo-asia-aeon/", _source: "curated" },
+      { title: "The Right Way to Wield American Power", url: "/curated/2026-12-08-khanna-buon-vicinato-trattato-ai-foreignaffairs/", _source: "curated" }
     ]
   },
   {
@@ -3494,7 +3506,8 @@ module.exports = [
       { title: "Agentic Commerce and Cart Construction", url: "/curated/2026-11-30-thompson-carrello-commercio-agentico-stratechery/", _source: "curated" },
       { title: "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption", url: "/curated/2026-12-01-thompson-software-paradigma-ai-stratechery/", _source: "curated" },
       { title: "AWS re:Invent, Structural Security, Ergo", url: "/curated/2026-12-02-thompson-aws-sicurezza-strutturale-stratechery/", _source: "curated" },
-      { title: "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization", url: "/curated/2026-12-07-thompson-crittografia-nsa-stratechery/", _source: "curated" }
+      { title: "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization", url: "/curated/2026-12-07-thompson-crittografia-nsa-stratechery/", _source: "curated" },
+      { title: "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd", url: "/curated/2026-12-08-thompson-nyt-letterboxd-stratechery/", _source: "curated" }
     ]
   },
   {
@@ -3753,7 +3766,8 @@ module.exports = [
     geo: { modo: "diretta", paesi: ["Italia"] },
     note: "Giornalista e informatico italiano, senior strategist a Code for Africa e fellow del Reuters Institute. Premio per il data journalism, lavora all'incrocio tra codice, dati e storytelling su temi sociali urgenti. Nel sito è il caso che mostra il capitale semantico in azione: ha ricostruito in due giorni *Patrie Galere* (mappa delle morti nelle carceri italiane) che nel 2012 gli aveva richiesto tre settimane, usando il vibe coding strutturato — divide et impera applicato all'AI.",
     articles: [
-      { title: "From weeks of work to days: How I rebuilt two data journalism projects with AI", url: "/curated/2026-06-26-ottaviani-data-journalism-ai-reuters/", _source: "curated" }
+      { title: "From weeks of work to days: How I rebuilt two data journalism projects with AI", url: "/curated/2026-06-26-ottaviani-data-journalism-ai-reuters/", _source: "curated" },
+      { title: "How I used a swarm of AI agents to create a site contextualising Italy’s crime numbers", url: "/curated/2026-12-08-ottaviani-sciame-agenti-atlante-reuters/", _source: "curated" }
     ]
   },
   {
@@ -5152,7 +5166,8 @@ module.exports = [
       { title: "Are AI bots running these Philadelphia and New Jersey news sites?", url: "/curated/2026-11-11-billypenn-siti-zombie-notizie-locali/", _source: "curated" },
       { title: "Generative AI floods and dilutes the market for books", url: "/curated/2026-08-03-chakrabarty-ginsburg-diluizione-mercato-libri-arxiv/", _source: "curated" },
       { title: "The Part About the Machines", url: "/curated/2026-11-17-tipismana-urbano-romanzo-ai-pointmag/", _source: "curated" },
-      { title: "The right’s favorite therapist says he didn’t use AI to write columns. Media outlets are taking his word for it.", url: "/curated/2026-12-06-tani-alpert-pangram-semafor/", _source: "curated" }
+      { title: "The right’s favorite therapist says he didn’t use AI to write columns. Media outlets are taking his word for it.", url: "/curated/2026-12-06-tani-alpert-pangram-semafor/", _source: "curated" },
+      { title: "Tu ne sloperas point", url: "/curated/2026-12-08-eckert-slop-referenzialita-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -5172,7 +5187,8 @@ module.exports = [
       { title: "Plagiat, IA : le prix Goncourt exclut le roman de Thélyson Orélien", url: "/curated/2026-09-25-goncourt-esclusione-orelien-actualitte/", _source: "curated" },
       { title: "Il triste dibattito sullo scrivere con l'IA", url: "/curated/2026-10-02-piacenza-triste-dibattito-scrivere-ia/", _source: "curated" },
       { title: "Anti-Waymo campaign relied on op-eds written with AI", url: "/curated/2026-11-08-tani-waymo-editoriali-ai-semafor/", _source: "curated" },
-      { title: "A New Kind of Foreign Agent", url: "/curated/2026-11-11-feldman-agenti-stranieri-ai-cinese-foreignaffairs/", _source: "curated" }
+      { title: "A New Kind of Foreign Agent", url: "/curated/2026-11-11-feldman-agenti-stranieri-ai-cinese-foreignaffairs/", _source: "curated" },
+      { title: "How I used a swarm of AI agents to create a site contextualising Italy’s crime numbers", url: "/curated/2026-12-08-ottaviani-sciame-agenti-atlante-reuters/", _source: "curated" }
     ]
   },
   {
@@ -6359,7 +6375,8 @@ module.exports = [
     sameAs: ["https://www.wikidata.org/wiki/Q275372"],
     note: "Effetto di un'attività su chi non partecipa allo scambio, e quindi non lo paga né ne viene compensato. **Nel sito serve a capire perché certi beni informativi, dai prezzi dei mercati predittivi alle notizie, sono preziosi e insieme difficili da far pagare.**",
     articles: [
-      { title: "The Midterm Predictions Were Good", url: "/curated/2026-11-04-levine-previsioni-midterm-bloomberg/", _source: "curated" }
+      { title: "The Midterm Predictions Were Good", url: "/curated/2026-11-04-levine-previsioni-midterm-bloomberg/", _source: "curated" },
+      { title: "Tu ne sloperas point", url: "/curated/2026-12-08-eckert-slop-referenzialita-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -6678,7 +6695,8 @@ module.exports = [
     articles: [
       { title: "The Original Evil Corporation", url: "/curated/2019-09-04-dalrymple-compagnia-indie-prototipo-nyt/", _source: "curated" },
       { title: "What It Took to Dismantle the Most Powerful Company in the World", url: "/curated/2026-08-28-dalrymple-compagnia-indie-big-tech-nyt/", _source: "curated" },
-      { title: "History’s warning lesson for Anthropic", url: "/curated/2026-11-26-economist-compagnia-indie-anthropic/", _source: "curated" }
+      { title: "History’s warning lesson for Anthropic", url: "/curated/2026-11-26-economist-compagnia-indie-anthropic/", _source: "curated" },
+      { title: "The whole of capitalism", url: "/curated/2026-12-08-beckert-capitalismo-asia-aeon/", _source: "curated" }
     ]
   },
   {
@@ -7055,7 +7073,8 @@ module.exports = [
       { title: "Did Substack Fix the Internet?", url: "/curated/2026-10-26-chayka-substack-mckenzie-newyorker/", _source: "curated" },
       { title: "Are AI agents about to take over the internet? What newsrooms can do now", url: "/curated/2026-11-25-adami-agenti-ai-redazioni-reuters/", _source: "curated" },
       { title: "The Newsletter Bonanza Is Slowing Down", url: "/curated/2026-11-28-bruell-vranica-newsletter-rallentano-wsj/", _source: "curated" },
-      { title: "The Year When Parents Stood Up to Big Tech", url: "/curated/2026-12-02-newport-genitori-big-tech-newyorker/", _source: "curated" }
+      { title: "The Year When Parents Stood Up to Big Tech", url: "/curated/2026-12-02-newport-genitori-big-tech-newyorker/", _source: "curated" },
+      { title: "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd", url: "/curated/2026-12-08-thompson-nyt-letterboxd-stratechery/", _source: "curated" }
     ]
   },
 
@@ -7215,7 +7234,8 @@ module.exports = [
     related: [ { name: "populismo", why: "La maledizione delle risorse descrive governi che non rendono conto, e il populismo cresce dove i cittadini sentono di non contare più." } ],
     note: "Osservazione degli economisti e dei politologi, formulata da Richard Auty nel 1993 e poi sviluppata da Michael Ross: i paesi ricchi di risorse naturali, il petrolio soprattutto, tendono a crescere meno e a essere governati in modo meno democratico. Nella versione politica, uno Stato che vive di rendite non ha bisogno delle tasse dei cittadini, e smette di rendere loro conto. L'archivio la porta sull'AI. Nel 2026 Botvinick ipotizza che, se le macchine sostituissero gran parte del lavoro, i governi trarrebbero le entrate dall'economia automatizzata e non più dai lavoratori, come accade negli Stati petroliferi. **La domanda che la voce tiene aperta è che cosa tenga un governo legato ai cittadini quando non ha più bisogno delle loro tasse.**",
     articles: [
-      { title: "Le populisme IA et la spirale hyperautoritaire", url: "/curated/2026-12-02-botvinick-populismo-ai-grandcontinent/", _source: "curated" }
+      { title: "Le populisme IA et la spirale hyperautoritaire", url: "/curated/2026-12-02-botvinick-populismo-ai-grandcontinent/", _source: "curated" },
+      { title: "America’s Bad Bargain in Venezuela", url: "/curated/2026-11-20-corrales-venezuela-rendita-foreignaffairs/", _source: "curated" }
     ]
   },
   {
@@ -7281,7 +7301,8 @@ module.exports = [
     related: [ { name: "allineamento AI", why: "Se un modello aiuta a costruire il successore, i suoi difetti di allineamento passano alla generazione dopo prima che qualcuno li veda." } ],
     note: "Processo in cui un sistema di intelligenza artificiale contribuisce a progettare un successore più capace, che a sua volta ne progetta uno ancora migliore. L'idea risale a Irving John Good, che nel 1965 parlava di una «esplosione di intelligenza» innescata dalla prima macchina capace di migliorarsi. Nel 2026 non è più un'ipotesi: i laboratori usano i propri modelli per accelerare la ricerca sui modelli successivi. L'archivio la incontra dove diventa una questione di regole: Dario Amodei propone un periodo di attesa prima di usare un modello per costruirne un altro, e Dwarkesh Patel chiede che in quel periodo il modello sia pubblico. **La domanda che la voce tiene aperta è chi possa verificare un modello che lavora solo dentro il laboratorio che lo ha costruito.**",
     articles: [
-      { title: "Anthropic & OpenAI should release their secret internal models", url: "/curated/2026-12-02-patel-modelli-interni-pubblici/", _source: "curated" }
+      { title: "Anthropic & OpenAI should release their secret internal models", url: "/curated/2026-12-02-patel-modelli-interni-pubblici/", _source: "curated" },
+      { title: "The Right Way to Wield American Power", url: "/curated/2026-12-08-khanna-buon-vicinato-trattato-ai-foreignaffairs/", _source: "curated" }
     ]
   },
 
