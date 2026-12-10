@@ -7078,7 +7078,8 @@ module.exports = [
       { title: "Are AI agents about to take over the internet? What newsrooms can do now", url: "/curated/2026-11-25-adami-agenti-ai-redazioni-reuters/", _source: "curated" },
       { title: "The Newsletter Bonanza Is Slowing Down", url: "/curated/2026-11-28-bruell-vranica-newsletter-rallentano-wsj/", _source: "curated" },
       { title: "The Year When Parents Stood Up to Big Tech", url: "/curated/2026-12-02-newport-genitori-big-tech-newyorker/", _source: "curated" },
-      { title: "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd", url: "/curated/2026-12-08-thompson-nyt-letterboxd-stratechery/", _source: "curated" }
+      { title: "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd", url: "/curated/2026-12-08-thompson-nyt-letterboxd-stratechery/", _source: "curated" },
+      { title: "Success in books: a big data approach to bestsellers", url: "/curated/2018-04-06-yucesoy-barabasi-bestseller-epjds/", _source: "curated" }
     ]
   },
 
@@ -7335,6 +7336,20 @@ module.exports = [
     note: "Filosofo tedesco nato nel 1958 e professore emerito all'Università di Magonza. In Being No One (2003), e poi in The Ego Tunnel (2009) scritto per un pubblico più ampio, sostiene che nessuno abbia mai avuto un sé. Esiste invece un modello fenomenico di sé, costruito dal cervello, che non si riconosce come modello. **Per il corpus conta il metodo: gli stati in cui il modello cede, dal sonno senza sogni alla meditazione profonda, diventano dati da raccogliere in prima persona e confrontare.** Nel 2021 ha chiesto una moratoria globale sulla fenomenologia sintetica, cioè sulla ricerca che rischia di produrre sofferenza in sistemi artificiali.",
     articles: [
       { title: "When I vanished", url: "/curated/2026-12-04-wright-metzinger-stati-alterati-aeon/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "attaccamento preferenziale",
+    type: "teoria",
+    geo: { modo: "nessuna", paesi: [] },
+    sameAs: ["https://www.wikidata.org/wiki/Q7239828"],
+    related: [
+      { name: "economia dell'attenzione", why: "Il successo che attira altro successo è il modo in cui l'attenzione si concentra quando è scarsa." }
+    ],
+    note: "Meccanismo formalizzato da Albert-László Barabási e Réka Albert nel 1999, su Science, per spiegare come crescono le reti: un nuovo nodo si collega di preferenza ai nodi che hanno già molti legami. Riprende il vantaggio cumulativo che Derek de Solla Price aveva descritto nel 1976 per le citazioni scientifiche. Applicato alle vendite dei libri, riduce a una regola il passaparola, le classifiche e la visibilità in libreria: **chi ha già venduto ha più probabilità di vendere ancora, e per questo le classifiche premiano chi parte in testa.**",
+    articles: [
+      { title: "Success in books: a big data approach to bestsellers", url: "/curated/2018-04-06-yucesoy-barabasi-bestseller-epjds/", _source: "curated" }
     ]
   }
 

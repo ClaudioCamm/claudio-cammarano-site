@@ -207,7 +207,8 @@
     "BISAC": "Q56646988",
     "auto-miglioramento ricorsivo": "Q1768494",
     "inflazione dei titoli di studio": "Q4671276",
-    "Metzinger, Thomas": "Q67007"
+    "Metzinger, Thomas": "Q67007",
+    "attaccamento preferenziale": "Q7239828"
   },
   "nessun_qid": {
     "cosmotecnica": "Solo il libro di Yuk Hui ha un elemento: il concetto eredita la geografia dal teorico.",
@@ -1124,6 +1125,10 @@
       "paesi": [
         "Germania"
       ]
+    },
+    "attaccamento preferenziale": {
+      "modo": "nessuna",
+      "paesi": []
     }
   },
   "conio": [
