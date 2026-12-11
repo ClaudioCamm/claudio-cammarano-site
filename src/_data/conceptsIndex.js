@@ -7351,6 +7351,21 @@ module.exports = [
     articles: [
       { title: "Success in books: a big data approach to bestsellers", url: "/curated/2018-04-06-yucesoy-barabasi-bestseller-epjds/", _source: "curated" }
     ]
+  },
+
+  {
+    name: "Barabási, Albert-László",
+    type: "persona",
+    geo: { modo: "diretta", paesi: ["Stati Uniti"] },
+    sameAs: ["https://www.wikidata.org/wiki/Q725467"],
+    related: [
+      { name: "attaccamento preferenziale", why: "Il meccanismo che formalizzò con Réka Albert nel 1999 e che ha poi ritrovato nelle citazioni scientifiche e nelle vendite dei libri." }
+    ],
+    note: "Fisico nato nel 1967 in Transilvania, in Romania, da una famiglia ungherese. Insegna alla Northeastern University di Boston e alla Central European University. Nel 1999, con Réka Albert, ha mostrato che molte reti reali crescono per attaccamento preferenziale, e nel 2002 ha divulgato la scienza delle reti in Linked. Con The Formula (2018) ha portato gli stessi strumenti allo studio del successo. **Per il corpus conta il programma di misurare il successo come fenomeno collettivo, distinto dalla qualità dell'opera che lo innesca.** Nei suoi studi sui libri il modello conferma ciò che gli editori sanno per mestiere e misura quanto pesa ciò che circonda un libro: il marchio, la storia dell'autore, la notorietà.",
+    articles: [
+      { title: "Success in books: a big data approach to bestsellers", url: "/curated/2018-04-06-yucesoy-barabasi-bestseller-epjds/", _source: "curated" },
+      { title: "Success in books: predicting book sales before publication", url: "/curated/2019-10-17-wang-barabasi-previsione-vendite-epjds/", _source: "curated" }
+    ]
   }
 
 ];

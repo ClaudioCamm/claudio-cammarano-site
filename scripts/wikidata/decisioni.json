@@ -208,7 +208,8 @@
     "auto-miglioramento ricorsivo": "Q1768494",
     "inflazione dei titoli di studio": "Q4671276",
     "Metzinger, Thomas": "Q67007",
-    "attaccamento preferenziale": "Q7239828"
+    "attaccamento preferenziale": "Q7239828",
+    "Barabási, Albert-László": "Q725467"
   },
   "nessun_qid": {
     "cosmotecnica": "Solo il libro di Yuk Hui ha un elemento: il concetto eredita la geografia dal teorico.",
@@ -1129,6 +1130,12 @@
     "attaccamento preferenziale": {
       "modo": "nessuna",
       "paesi": []
+    },
+    "Barabási, Albert-László": {
+      "modo": "diretta",
+      "paesi": [
+        "Stati Uniti"
+      ]
     }
   },
   "conio": [
