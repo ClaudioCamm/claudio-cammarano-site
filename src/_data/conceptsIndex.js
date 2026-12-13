@@ -1488,7 +1488,9 @@ module.exports = [
       { title: "Giordano: “L’Ucraina deve essere difesa, anche dalle false verità”", url: "/curated/2026-10-21-cuzzocrea-giordano-ucraina-repubblica/", _source: "curated" },
       { title: "L'Ucraina chiusa in un guscio di noce: «Ora lo sappiamo, nessuno ci salverà»", url: "/curated/2026-02-22-giordano-guscio-di-noce-corriere/", _source: "curated" },
       { title: "The Kremlin is shutting down Russia’s last free newspaper", url: "/curated/2026-10-29-economist-novaya-gazeta-chiude/", _source: "curated" },
-      { title: "A New Kind of Foreign Agent", url: "/curated/2026-11-11-feldman-agenti-stranieri-ai-cinese-foreignaffairs/", _source: "curated" }
+      { title: "A New Kind of Foreign Agent", url: "/curated/2026-11-11-feldman-agenti-stranieri-ai-cinese-foreignaffairs/", _source: "curated" },
+      { title: "From shield to sword: Europe’s offensive strategy for the hybrid age", url: "/curated/2026-03-06-ecfr-dallo-scudo-alla-spada/", _source: "curated" },
+      { title: "Exclusive: Kremlin ties found behind Europe's anti-rearmament protests, report shows", url: "/curated/2026-12-10-fornusek-rushton-reti-russe-proteste-kyivindependent/", _source: "curated" }
     ]
   },
   {
@@ -3045,7 +3047,8 @@ module.exports = [
       { title: "The Kremlin is shutting down Russia’s last free newspaper", url: "/curated/2026-10-29-economist-novaya-gazeta-chiude/", _source: "curated" },
       { title: "Данные Росстата раскрыли гибель на войне 500 тысяч человек — и эти данные настоящие. С учетом пропавших цифра на сегодня — около 700 тысяч", url: "/curated/2026-11-23-mediazona-meduza-perdite-russe-rosstat/", _source: "curated" },
       { title: "En Asie centrale, les sanctions contre la Russie transforment l’économie", url: "/curated/2026-12-02-grandcontinent-kirghizistan-sanzioni-russia/", _source: "curated" },
-      { title: "Le comptable du Kremlin", url: "/curated/2026-12-07-trickett-kudrin-grandcontinent/", _source: "curated" }
+      { title: "Le comptable du Kremlin", url: "/curated/2026-12-07-trickett-kudrin-grandcontinent/", _source: "curated" },
+      { title: "Exclusive: Kremlin ties found behind Europe's anti-rearmament protests, report shows", url: "/curated/2026-12-10-fornusek-rushton-reti-russe-proteste-kyivindependent/", _source: "curated" }
     ]
   },
   {
@@ -3192,7 +3195,9 @@ module.exports = [
       { title: "Les électorats de Marine Le Pen et de Giorgia Meloni ont plus de divergences que de points communs", url: "/curated/2026-12-05-grandcontinent-elettori-le-pen-meloni/", _source: "curated" },
       { title: "America is snatching many of Europe’s best founders", url: "/curated/2026-11-29-economist-fondatori-europei-america/", _source: "curated" },
       { title: "L’opinion publique européenne existe : nous l’avons mesurée", url: "/curated/2026-12-08-cluster17-eurobazooka-opinione-europea-grandcontinent/", _source: "curated" },
-      { title: "Il faut bâtir l’Europe des nations libres et encordées", url: "/curated/2026-12-10-barnier-nazioni-in-cordata-grandcontinent/", _source: "curated" }
+      { title: "Il faut bâtir l’Europe des nations libres et encordées", url: "/curated/2026-12-10-barnier-nazioni-in-cordata-grandcontinent/", _source: "curated" },
+      { title: "From shield to sword: Europe’s offensive strategy for the hybrid age", url: "/curated/2026-03-06-ecfr-dallo-scudo-alla-spada/", _source: "curated" },
+      { title: "Exclusive: Kremlin ties found behind Europe's anti-rearmament protests, report shows", url: "/curated/2026-12-10-fornusek-rushton-reti-russe-proteste-kyivindependent/", _source: "curated" }
     ]
   },
   {
@@ -7109,7 +7114,8 @@ module.exports = [
     note: "Informazione falsa o fuorviante che circola come se fosse vera. Dal 2016, con le elezioni americane e il referendum sulla Brexit, è diventata uno dei temi centrali della ricerca sui media e una preoccupazione politica costante. L'archivio la segue da due lati: l'offerta, cioè chi la produce e come la traveste, e l'esposizione, cioè quanta ne arriva davvero alle persone. Nel 2026 una revisione di 512 studi mostra che la misura dell'esposizione dipende dal metodo: piccola nei comportamenti, grande nei ricordi. **La domanda che la voce tiene aperta è quanto del panico sulla disinformazione nasca dal modo in cui la si misura.**",
     articles: [
       { title: "How much misinformation do people actually see?", url: "/curated/2026-11-24-altay-hitz-prevalenza-disinformazione/", _source: "curated" },
-      { title: "The greatest threat to truth isn’t AI or fake news. It’s synthetic news", url: "/curated/2026-11-29-mendelsohn-notizie-sintetiche-fortune/", _source: "curated" }
+      { title: "The greatest threat to truth isn’t AI or fake news. It’s synthetic news", url: "/curated/2026-11-29-mendelsohn-notizie-sintetiche-fortune/", _source: "curated" },
+      { title: "From shield to sword: Europe’s offensive strategy for the hybrid age", url: "/curated/2026-03-06-ecfr-dallo-scudo-alla-spada/", _source: "curated" }
     ]
   },
 
