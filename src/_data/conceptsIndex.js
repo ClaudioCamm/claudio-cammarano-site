@@ -3191,7 +3191,8 @@ module.exports = [
       { title: "How Europe Comes Apart", url: "/curated/2026-11-26-rahman-europa-elezioni-foreignaffairs/", _source: "curated" },
       { title: "Les électorats de Marine Le Pen et de Giorgia Meloni ont plus de divergences que de points communs", url: "/curated/2026-12-05-grandcontinent-elettori-le-pen-meloni/", _source: "curated" },
       { title: "America is snatching many of Europe’s best founders", url: "/curated/2026-11-29-economist-fondatori-europei-america/", _source: "curated" },
-      { title: "L’opinion publique européenne existe : nous l’avons mesurée", url: "/curated/2026-12-08-cluster17-eurobazooka-opinione-europea-grandcontinent/", _source: "curated" }
+      { title: "L’opinion publique européenne existe : nous l’avons mesurée", url: "/curated/2026-12-08-cluster17-eurobazooka-opinione-europea-grandcontinent/", _source: "curated" },
+      { title: "Il faut bâtir l’Europe des nations libres et encordées", url: "/curated/2026-12-10-barnier-nazioni-in-cordata-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -3334,7 +3335,8 @@ module.exports = [
       { title: "Commonwealth Short Story Prize Clears Regional Winners of AI Use Following Month-Long Review", url: "/curated/2026-06-26-commonwealth-nazir-falso-positivo-brittlepaper/", _source: "curated" },
       { title: "Are teenagers growing dimmer?", url: "/curated/2026-09-08-economist-pisa-inghilterra-scozia-vie-opposte/", _source: "curated" },
       { title: "Populists Are Losing Their War on Globalization", url: "/curated/2026-10-09-donnan-populists-losing-war-globalization-bloomberg/", _source: "curated" },
-      { title: "Delegated by default? Privately owned technology in the family justice system – opportunities and challenges for access to justice", url: "/curated/2026-11-02-byrom-giustizia-familiare-ai-nuffield/", _source: "curated" }
+      { title: "Delegated by default? Privately owned technology in the family justice system – opportunities and challenges for access to justice", url: "/curated/2026-11-02-byrom-giustizia-familiare-ai-nuffield/", _source: "curated" },
+      { title: "The first big social media ban isn't working", url: "/curated/2026-12-10-newton-divieto-social-australia-platformer/", _source: "curated" }
     ]
   },
   {
@@ -4674,7 +4676,8 @@ module.exports = [
       { title: "Don’t mistake chatbot intelligence for consciousness", url: "/curated/2026-08-20-schneider-la-scala-che-non-regge-economist/", _source: "curated" },
       { title: "‘Just Ridiculous’: A Famed Philosopher Takes on AI Consciousness", url: "/curated/2026-11-18-levy-nagel-coscienza-ai-wired/", _source: "curated" },
       { title: "Why AI and Consciousness May Never Meet", url: "/curated/2026-11-12-weinberger-coscienza-corpo-mitpress/", _source: "curated" },
-      { title: "When I vanished", url: "/curated/2026-12-04-wright-metzinger-stati-alterati-aeon/", _source: "curated" }
+      { title: "When I vanished", url: "/curated/2026-12-04-wright-metzinger-stati-alterati-aeon/", _source: "curated" },
+      { title: "The vindication of Ernst Mach?", url: "/curated/2026-12-11-mullen-mach-planck-realta-aeon/", _source: "curated" }
     ]
   },
   {
@@ -5141,7 +5144,8 @@ module.exports = [
       { title: "Le piège italien de la politique française", url: "/curated/2026-10-20-castellani-piege-italien-grandcontinent/", _source: "curated" },
       { title: "EU probes pro-Kremlin disinformation around French riots", url: "/curated/2026-10-21-dubois-jones-disinformazione-rivolte-francia-ft/", _source: "curated" },
       { title: "How Europe Comes Apart", url: "/curated/2026-11-26-rahman-europa-elezioni-foreignaffairs/", _source: "curated" },
-      { title: "Les électorats de Marine Le Pen et de Giorgia Meloni ont plus de divergences que de points communs", url: "/curated/2026-12-05-grandcontinent-elettori-le-pen-meloni/", _source: "curated" }
+      { title: "Les électorats de Marine Le Pen et de Giorgia Meloni ont plus de divergences que de points communs", url: "/curated/2026-12-05-grandcontinent-elettori-le-pen-meloni/", _source: "curated" },
+      { title: "Il faut bâtir l’Europe des nations libres et encordées", url: "/curated/2026-12-10-barnier-nazioni-in-cordata-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -7079,7 +7083,8 @@ module.exports = [
       { title: "The Newsletter Bonanza Is Slowing Down", url: "/curated/2026-11-28-bruell-vranica-newsletter-rallentano-wsj/", _source: "curated" },
       { title: "The Year When Parents Stood Up to Big Tech", url: "/curated/2026-12-02-newport-genitori-big-tech-newyorker/", _source: "curated" },
       { title: "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd", url: "/curated/2026-12-08-thompson-nyt-letterboxd-stratechery/", _source: "curated" },
-      { title: "Success in books: a big data approach to bestsellers", url: "/curated/2018-04-06-yucesoy-barabasi-bestseller-epjds/", _source: "curated" }
+      { title: "Success in books: a big data approach to bestsellers", url: "/curated/2018-04-06-yucesoy-barabasi-bestseller-epjds/", _source: "curated" },
+      { title: "The first big social media ban isn't working", url: "/curated/2026-12-10-newton-divieto-social-australia-platformer/", _source: "curated" }
     ]
   },
 
