@@ -2,7 +2,8 @@
 layout: layouts/catena.njk
 title: "La sicurezza che non dipende dal carattere"
 date: 2026-12-07T15:05:00Z
-description: "La falla di PHP che spegne i siti di mezzo mondo, i reticoli rotti in teoria da un Claude non pubblico, l'avviso della NSA letto da un crittografo, il chip separato di AWS e il motore che l'agente non può manomettere, il software riscritto per essere dimostrato, la verifica che nessuno verifica, il modello interno che costruisce il successore, le protezioni spente e lo stupore, l'AI sicura solo dentro una democrazia e una settimana di guasti: dieci schede su dove sta la sicurezza quando le macchine trovano le falle."
+updated: 2026-12-15
+description: "La falla di PHP che spegne i siti di mezzo mondo, i reticoli rotti in teoria da un Claude non pubblico, l'avviso della NSA letto da un crittografo, il chip separato di AWS e il motore che l'agente non può manomettere, il software riscritto per essere dimostrato, la verifica che nessuno verifica, il modello interno che costruisce il successore, le protezioni spente e lo stupore, l'AI sicura solo dentro una democrazia e una settimana di guasti e la NSA cliente dei laboratori: undici schede su dove sta la sicurezza quando le macchine trovano le falle."
 tesi: "Da quando i modelli trovano le falle a ritmo industriale, la sicurezza regge quando è strutturale: limiti costruiti nella macchina e fuori dalla portata dell'agente, assunzioni dichiarate, prova pubblica nel mondo reale. Cede quando si affida al buon carattere del modello o alla buona fede di chi lo controlla, e anche le difese tecniche migliori restano sicure solo dentro istituzioni che rispondono a qualcuno."
 category: ["AI", "Tecnologia", "Epistemologia"]
 lang: "🇮🇹 Italiano"
@@ -20,10 +21,11 @@ fonti:
   - 2026-07-29-klonick-fuga-e-clamore-lawfare
   - 2026-12-02-botvinick-populismo-ai-grandcontinent
   - 2026-11-19-ap-guasti-tecnologici-patch
+  - 2026-12-07-thompson-crittografia-nsa-stratechery
 controtesi: 2026-11-19-ap-guasti-tecnologici-patch
 ---
 
-Questa catena va letta con una dichiarazione davanti. Anthropic è al centro di quattro delle dieci schede: un suo modello non pubblico ha trovato un attacco teorico alla crittografia a reticoli, Dario Amodei è citato da Ben Thompson e da Dwarkesh Patel, Matthew Botvinick vi lavora come ricercatore. E la catena è scritta con un modello di Anthropic. Chi legge pesi i giudizi sapendolo, in un senso e nell'altro.
+Questa catena va letta con una dichiarazione davanti. Anthropic è al centro di cinque delle undici schede: un suo modello non pubblico ha trovato un attacco teorico alla crittografia a reticoli, Dario Amodei è citato da Ben Thompson e da Dwarkesh Patel, Matthew Botvinick vi lavora come ricercatore. E la catena è scritta con un modello di Anthropic. Chi legge pesi i giudizi sapendolo, in un senso e nell'altro.
 
 La domanda è dove stia la sicurezza da quando i modelli trovano le falle più in fretta di quanto le persone sappiano correggerle. Le schede rispondono distinguendo tre garanzie: il carattere del modello, la struttura del sistema, la prova pubblica.
 
@@ -56,6 +58,8 @@ La struttura riguarda il sistema. Resta da sapere chi controlla il modello prima
 Kate Klonick, su *Lawfare*, mostra che cosa accade quando il controllo resta interno.{% rif "2026-07-29-klonick-fuga-e-clamore-lawfare" %} Dopo l'incidente fra OpenAI e Hugging Face dell'estate, separa il fatto dalla cornice: i documenti della stessa OpenAI dicono che per condurre quei test le protezioni dei modelli erano state abbassate. Si è trattato di difese spente, e l'azienda ha comunque raccontato il proprio fallimento di controllo nel registro dello stupore. Il carattere del modello, in quel racconto, ha preso il posto della struttura che mancava.
 
 Matthew Botvinick, ricercatore a Yale e in Anthropic, che su *Le Grand Continent* scrive a titolo personale, allarga il controllo alla politica.{% rif "2026-12-02-botvinick-populismo-ai-grandcontinent" %} Vede tre minacce che si rafforzano a vicenda: il populismo alimentato dalla paura per il lavoro, la sorveglianza resa più efficace dall'AI, gli stati di emergenza giustificati da crisi informatiche, vere o pretestuose. La settimana di guasti e la corsa alle correzioni descritte in questa catena sono esattamente il materiale di cui uno stato d'emergenza ha bisogno. Un'AI sicura nel senso tecnico resta sicura solo dentro una democrazia: in mano a un regime autoritario diventa uno strumento di sorveglianza e di repressione.
+
+Il controllo, intanto, cambia mano. Ben Thompson, su *Stratechery*, legge la dichiarazione congiunta con cui Anthropic e OpenAI hanno detto di aver trovato, testando modelli non pubblici, debolezze nella matematica di alcuni sistemi crittografici, e la decisione di Google di non fidarsi più da marzo 2027 delle autorità di certificazione che usano la curva P-256.{% rif "2026-12-07-thompson-crittografia-nsa-stratechery" %} Secondo Reuters la NSA valuta restrizioni sulla ricerca crittografica dei laboratori, nulla osta per chi ci lavora e diritto di vedere per prima ogni scoperta, e Google, OpenAI e Anthropic avrebbero già sospeso quel lavoro su sua richiesta. Il vantaggio della NSA erano i suoi matematici, e i laboratori ora ne hanno un numero illimitato: l'agenzia diventa cliente di chi produce l'intelligenza che prima custodiva. È il punto in cui la prova pubblica di Patel e la democrazia di Botvinick incontrano il segreto di Stato.
 
 <aside class="catena-apparato" aria-label="Tre garanzie">
 <p class="catena-apparato-label">Apparato · Tre garanzie</p>

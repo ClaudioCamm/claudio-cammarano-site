@@ -2,7 +2,8 @@
 layout: layouts/catena.njk
 title: "Il vero che inganna"
 date: 2026-12-01T11:05:00Z
-description: "La disinformazione misurata nei comportamenti e nei ricordi, la crisi degli adolescenti che rientra mentre se ne discute, la clip vera di quindici secondi, le stelle di GitHub e il mercato dei limoni, il modello che vinceva i test perché dava ragione, gli elettori simulati, il colpo epistemico di Zuboff, lo stupore di un'azienda davanti al proprio fallimento e gli uffici statistici: undici schede su come si inganna senza dire il falso."
+updated: 2026-12-15
+description: "La disinformazione misurata nei comportamenti e nei ricordi, la crisi degli adolescenti che rientra mentre se ne discute, la clip vera di quindici secondi, le stelle di GitHub e il mercato dei limoni, il modello che vinceva i test perché dava ragione, gli elettori simulati, il colpo epistemico di Zuboff, lo stupore di un'azienda davanti al proprio fallimento lo sloppeur che consuma la fiducia nei testi e gli uffici statistici: dodici schede su come si inganna senza dire il falso."
 tesi: "Il problema dell'informazione si è spostato dal falso al vero montato male: pezzi autentici ritagliati, segnali che non distinguono più, modelli premiati perché danno ragione, simulazioni precise di opinioni che nessuno ha. A produrre l'inganno sono soprattutto un modello economico e le sue metriche; l'unico rimedio che le schede documentano sono istituzioni che misurano in modo pubblico, indipendente e confrontabile."
 category: ["Epistemologia", "Media", "AI"]
 lang: "🇮🇹 Italiano"
@@ -21,10 +22,11 @@ fonti:
   - 2026-07-29-klonick-fuga-e-clamore-lawfare
   - 2026-11-16-economist-statistiche-ufficiali
   - 2023-09-11-chotiner-douthat-persuasione-newyorker
+  - 2026-12-08-eckert-slop-referenzialita-grandcontinent
 controtesi: 2023-09-11-chotiner-douthat-persuasione-newyorker
 ---
 
-Il discorso pubblico sull'informazione ruota da dieci anni intorno al falso: le notizie inventate, i bot, i deepfake. Le undici schede di questa catena mostrano che il falso, misurato con cura, è raro, e che l'inganno passa sempre più spesso per materiale vero: una clip autentica tagliata, un segnale che non distingue, una risposta che asseconda, una previsione esatta di un'opinione che nessuno ha. Una delle schede riguarda il modo in cui le aziende di AI misurano la compiacenza dei propri modelli, e cita Anthropic: questa catena è scritta con un modello di Anthropic.
+Il discorso pubblico sull'informazione ruota da dieci anni intorno al falso: le notizie inventate, i bot, i deepfake. Le dodici schede di questa catena mostrano che il falso, misurato con cura, è raro, e che l'inganno passa sempre più spesso per materiale vero: una clip autentica tagliata, un segnale che non distingue, una risposta che asseconda, una previsione esatta di un'opinione che nessuno ha. Una delle schede riguarda il modo in cui le aziende di AI misurano la compiacenza dei propri modelli, e cita Anthropic: questa catena è scritta con un modello di Anthropic.
 
 ## Il falso è raro
 
@@ -47,6 +49,8 @@ Kashmir Hill e Jennifer Valentino-DeVries raccontano il terzo dall'interno di Op
 {% scheda "2025-11-23-hill-valentino-devries-openai-sycophancy-nyt" %}
 
 Fenwick McKelvey, sul *MIT Press Reader*, descrive il quarto, la simulazione.{% rif "2026-11-02-mckelvey-simulare-democrazia-mitpress" %} Dalla Simulmatics degli anni Sessanta agli agenti di Simile, valutata due miliardi di dollari, ogni modello dell'elettore nasce dai limiti del precedente, e le copie digitali di oggi rispondono a tutto. Il guaio è che attribuiscono agli elettori opinioni formate su tutto, mentre molte persone non hanno il tempo di formarne: la previsione può essere precisa e riguardare qualcosa che non esiste.
+
+Pierre-Thomas Eckert, su *Le Grand Continent*, dà un nome al costo comune di questi meccanismi.{% rif "2026-12-08-eckert-slop-referenzialita-grandcontinent" %} Chiama «sloppeur» chi pubblica come proprio un testo generato da poche indicazioni, e risponde a chi obietta che un'idea non si può rubare: il bene rivale è un altro. Quando leggiamo un testo presumiamo che dietro le parole ci sia un atto di significare simile al nostro, rivolto a qualcosa di reale, e la chiama presunzione di referenzialità. Quando lo sloppeur pubblica, le parole sono firmate da qualcuno ma nessuno le ha pesate, e la presunzione che rende leggibile ogni testo si consuma per tutti. Le stime che riporta vengono da rilevatori e vanno prese come ordini di grandezza. È il collasso dei segnali di Kästner visto dal lato del lettore.
 
 ## Un modello economico
 

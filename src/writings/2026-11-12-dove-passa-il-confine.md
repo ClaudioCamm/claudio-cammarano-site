@@ -2,8 +2,8 @@
 layout: layouts/catena.njk
 title: "Dove passa il confine"
 date: 2026-11-12T10:35:00Z
-updated: 2026-12-01
-description: "Descola e Latour, i canti omerici, il faro delle storie generate, Sellars e lo spazio delle ragioni, una dimostrazione che nessuno ha capito, la scala di Gödel, la giuria di Lilburne, il corpo che ha qualcosa da perdere, Nagel e il metabolismo del cervello: tredici schede su che cosa diventa un modello linguistico a seconda di chi lo guarda."
+updated: 2026-12-15
+description: "Descola e Latour, i canti omerici, il faro delle storie generate, Sellars e lo spazio delle ragioni, una dimostrazione che nessuno ha capito, la scala di Gödel, la giuria di Lilburne, il corpo che ha qualcosa da perdere, Nagel, il metabolismo del cervello e la coscienza senza io: quattordici schede su che cosa diventa un modello linguistico a seconda di chi lo guarda."
 tesi: "La domanda su che cosa sia un modello linguistico non ha una risposta di natura: ogni cultura traccia a modo suo il confine fra persone e cose, e i moderni lo tracciano in un modo quando ne parlano e in un altro quando lo praticano. Classificare un modello rivela l'ontologia di chi lo classifica, e il confine, di fatto, si decide nelle pratiche, l'allineamento, la verifica, le istituzioni in cui si sta da pari, più che nelle definizioni."
 category: ["AI", "Filosofia"]
 series: "L’attante zero, IV"
@@ -26,10 +26,11 @@ fonti:
   - 2026-11-12-weinberger-coscienza-corpo-mitpress
   - 2026-11-18-levy-nagel-coscienza-ai-wired
   - 2026-11-27-colaco-haueis-metabolismo-mente-aeon
+  - 2026-12-04-wright-metzinger-stati-alterati-aeon
 controtesi: 2026-10-31-descola-ia-animalita-grandcontinent
 ---
 
-Le prime tre parti di questa serie hanno posto la stessa domanda a oggetti diversi: quanti agenti ci sono davvero quando una macchina agisce. La prima ha mostrato che l'allineamento dei modelli codifica un'etica occidentale presentata come universale; la seconda ha messo a confronto l'altruismo efficace, che nella stanza vede due agenti, con l'attante zero, che ne vede uno; la terza si è chiesta se prima di cercare qualcuno in casa non convenga chiedersi se la domanda sia ben posta. Questa quarta parte fa un passo indietro e si chiede da dove venga la domanda stessa. Philippe Descola, in un saggio su *Le Grand Continent*, scrive che per un antropologo non esiste un'umanità universale: ogni collettivo la definisce in base a ciò che lo separa dagli altri esseri.{% rif "2026-10-31-descola-ia-animalita-grandcontinent" %} Se è così, chiedere che cosa sia un modello linguistico significa chiedere dove una cultura mette il proprio confine, e le dieci schede che seguono mostrano che quel confine si traccia più nelle pratiche che nelle definizioni.
+Le prime tre parti di questa serie hanno posto la stessa domanda a oggetti diversi: quanti agenti ci sono davvero quando una macchina agisce. La prima ha mostrato che l'allineamento dei modelli codifica un'etica occidentale presentata come universale; la seconda ha messo a confronto l'altruismo efficace, che nella stanza vede due agenti, con l'attante zero, che ne vede uno; la terza si è chiesta se prima di cercare qualcuno in casa non convenga chiedersi se la domanda sia ben posta. Questa quarta parte fa un passo indietro e si chiede da dove venga la domanda stessa. Philippe Descola, in un saggio su *Le Grand Continent*, scrive che per un antropologo non esiste un'umanità universale: ogni collettivo la definisce in base a ciò che lo separa dagli altri esseri.{% rif "2026-10-31-descola-ia-animalita-grandcontinent" %} Se è così, chiedere che cosa sia un modello linguistico significa chiedere dove una cultura mette il proprio confine, e le quattordici schede che seguono mostrano che quel confine si traccia più nelle pratiche che nelle definizioni.
 
 ## Il confine come ontologia
 
@@ -52,6 +53,8 @@ Henry Farrell e Cosma Shalizi, sull'*Economist*, rifiutano le due letture oppost
 Natalie Wolchover, su *Quanta*, aggiunge il rovescio storico di ogni classificazione.{% rif "2026-10-12-wolchover-attention-intelligenza-quanta" %} Ogni epoca descrive la mente con la tecnologia che ha in mano, la tavoletta, il libro, il computer, e l'attenzione dei transformer è l'ultima di queste metafore. Il confine fra la macchina e la mente si sposta insieme alla metafora: quando la mente è un calcolatore, il calcolatore sembra una mente.
 
 Tre schede arrivate dopo riportano il confine al corpo. David Weinberger, sul *MIT Press Reader*, parte dalla stanza cinese di Searle e cerca in Heidegger da dove venga il significato: le cose ci si mostrano alla luce di ciò che ci sta a cuore, e ci sta a cuore qualcosa perché sappiamo di essere a rischio.{% rif "2026-11-12-weinberger-coscienza-corpo-mitpress" %} La cura si ferma nel corpo, e un modello che ragiona e ricorda non ha niente in gioco, perché non ha un corpo da perdere. Thomas Nagel, intervistato da Steven Levy su *Wired*, giudica «semplicemente ridicolo» prendere sul serio la coscienza dei modelli linguistici, perché presuppone che il sostrato fisico sia irrilevante.{% rif "2026-11-18-levy-nagel-coscienza-ai-wired" %} David Colaço e Philipp Haueis, su *Aeon*, danno a questa obiezione una base empirica: il cervello consuma un quinto delle calorie del corpo, e solo il 60 per cento della sua energia va ai segnali; il resto serve a mantenerlo vivo.{% rif "2026-11-27-colaco-haueis-metabolismo-mente-aeon" %} Se i vincoli energetici decidono quali calcoli si fanno, non si può dare per scontato che un chip e un cervello eseguano lo stesso calcolo: va verificato. Il confine, per tutti e tre, passa per il metabolismo prima che per le pratiche, e la catena registra l'obiezione senza assorbirla: le pratiche decidono come trattare un modello, il corpo decide che cosa gli manchi.
+
+Il confine passa anche dentro la persona. Webb Wright, su *Aeon*, racconta la crisi convulsiva che a diciotto anni gli dissolse per qualche minuto il senso di sé, senza togliergli la consapevolezza, e intervista Thomas Metzinger, per cui l'io è un modello che il cervello costruisce di sé.{% rif "2026-12-04-wright-metzinger-stati-alterati-aeon" %} Il Minimal Phenomenal Experience Project di Metzinger raccoglie dal 2020 resoconti di stati in cui c'è coscienza ma manca l'io, e li tratta come dati. Se coscienza e io si possono separare, chiedere se una macchina sia qualcuno diventa due domande.
 
 ## Lo spazio delle ragioni
 

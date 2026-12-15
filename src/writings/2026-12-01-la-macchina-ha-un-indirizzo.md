@@ -2,8 +2,8 @@
 layout: layouts/catena.njk
 title: "La macchina ha un indirizzo"
 date: 2026-12-01T11:10:00Z
-updated: 2026-12-07
-description: "I chip che l'AI toglie a Logitech, la fabbrica europea per gli aspirapolvere robot, i data center del Brasile e la licenza di Washington, il legno e il teleriscaldamento di Falun, le batterie cinesi, i conti che devono tornare entro il 2030, il debito circolare, il consenso come ultima scarsità, Wang Huning, i modelli cinesi come agenti stranieri, i laboratori di Shenzhen e la Pax Silica nelle Filippine e i modelli aperti cinesi in testa: tredici schede sull'AI come cosa che sta in un luogo."
+updated: 2026-12-15
+description: "I chip che l'AI toglie a Logitech, la fabbrica europea per gli aspirapolvere robot, i data center del Brasile e la licenza di Washington, il legno e il teleriscaldamento di Falun, le batterie cinesi, i conti che devono tornare entro il 2030, il debito circolare, il consenso come ultima scarsità, Wang Huning, i modelli cinesi come agenti stranieri, i laboratori di Shenzhen e la Pax Silica nelle Filippine e i modelli aperti cinesi in testa, i gigawatt inutilizzati e due idee diverse di AGI: quindici schede sull'AI come cosa che sta in un luogo."
 tesi: "L'intelligenza artificiale si presenta come software senza luogo, e le schede la riportano a componenti, energia, capitale, consenso e territorio. Ognuna di queste scarsità ha un indirizzo, e chi controlla quegli indirizzi fa politica estera, spesso con effetti opposti a quelli che cercava."
 category: ["AI", "Geopolitica", "Economia"]
 lang: "🇮🇹 Italiano"
@@ -24,10 +24,12 @@ fonti:
   - 2026-11-16-wee-balagtas-pax-silica-filippine-nyt
   - 2026-11-12-rose-data-center-falun-guardian
   - 2026-12-03-raschka-ritardo-modelli-aperti
+  - 2026-12-11-brooks-gigawatt-inutilizzati
+  - 2026-12-14-pieranni-agi-usa-cina-altriorienti
 controtesi: 2026-11-12-rose-data-center-falun-guardian
 ---
 
-Un modello linguistico si usa da un'applicazione e sembra non stare da nessuna parte. Le tredici schede di questa catena lo riportano a terra: a una fabbrica di chip, a una rete elettrica, a un prestito, a un referendum locale, a un comune filippino che ha saputo dai giornali che cosa gli sarebbe stato costruito accanto. Ogni scarsità dell'AI ha un indirizzo, e chi controlla gli indirizzi fa politica. Due schede riguardano i conti e la quotazione di Anthropic, e questa catena è scritta con un modello di Anthropic.
+Un modello linguistico si usa da un'applicazione e sembra non stare da nessuna parte. Le quindici schede di questa catena lo riportano a terra: a una fabbrica di chip, a una rete elettrica, a un prestito, a un referendum locale, a un comune filippino che ha saputo dai giornali che cosa gli sarebbe stato costruito accanto. Ogni scarsità dell'AI ha un indirizzo, e chi controlla gli indirizzi fa politica. Due schede riguardano i conti e la quotazione di Anthropic, e questa catena è scritta con un modello di Anthropic.
 
 ## I componenti
 
@@ -42,6 +44,8 @@ L'*Economist* mostra che cosa accade a chi l'indirizzo lo offre senza controllar
 ## L'energia
 
 Il *New York Times* documenta come la Cina stia integrando su scala massiccia le batterie di accumulo nella propria rete, trasformando in pochi anni un sistema basato sul carbone in un'infrastruttura di rinnovabili e accumulo.{% rif "2026-04-13-nyt-china-energy-battery-grid" %} La scheda è breve, e la domanda che pone basta: per un'industria in cui l'energia è diventata il vincolo, chi controlla la rete controlla il calcolo che vi si allaccia.
+
+Sam Brooks mette in dubbio che l'energia sia davvero la scarsità.{% rif "2026-12-11-brooks-gigawatt-inutilizzati" %} Confronta la capacità promessa con i consumi ricostruibili dai documenti di utility e regolatori: Microsoft ha un contratto da 192 megawatt a Douglasville, in Georgia, e i suoi data center dell'area di Atlanta hanno consumato in media 1,3 megawatt nel 2025; in Texas i data center in funzione o autorizzati valevano 9.850 megawatt contro una domanda media di 3.600. Se la capacità c'è e resta inutilizzata, il collo di bottiglia sta nella domanda, e il costo della capacità costruita a vuoto rischia di ricadere sugli altri clienti della rete. L'indirizzo, in questo caso, è un impianto mezzo vuoto, e la bolletta la pagano i vicini.
 
 ## Il capitale
 
@@ -70,6 +74,8 @@ Sebastian Raschka, ricercatore di machine learning, misura quanto quei modelli a
 L'*Economist* racconta anche l'uso che Pechino fa dei laboratori automatici.{% rif "2026-11-04-economist-laboratori-autonomi-cina" %} A Shenzhen XtalPi gestisce un laboratorio in cui un modello formula ipotesi e bracci robotici le verificano, giorno e notte; il piano quinquennale chiede di accelerare la scienza guidata dall'AI. Negli Stati Uniti i laboratori automatici attirano capitale di rischio con promesse ambiziose, in Cina servono soprattutto a produrre in fretta molecole e materiali da vendere, e secondo Goldman Sachs nel 2025 circa metà del valore dei farmaci concessi in licenza nel mondo veniva dalla Cina.
 
 Sui-Lee Wee e Aie Balagtas, sul *New York Times*, raccontano l'indirizzo visto da chi ci abita.{% rif "2026-11-16-wee-balagtas-pax-silica-filippine-nyt" %} Pax Silica, l'iniziativa americana per una filiera dell'AI indipendente dalla Cina, prevede nelle Filippine un polo a New Clark City; il sindaco del comune dove sorgerà ne ha saputo dai giornali. Le stime parlano di un consumo d'acqua pari al triplo di quella disponibile nella stagione secca, e secondo una bozza d'accordo le controversie andrebbero a un tribunale di Pax Silica a New York. Un'iniziativa pensata per tenere vicini gli alleati riaccende il risentimento verso l'antico dominatore coloniale.
+
+Simone Pieranni, su *Altri Orienti*, aggiunge un indirizzo che nessuna mappa di data center mostra.{% rif "2026-12-14-pieranni-agi-usa-cina-altriorienti" %} Su fonti cinesi, una gazzetta governativa e un documento dell'Università Tsinghua, si chiede se fra Stati Uniti e Cina sia davvero in corso una corsa verso l'intelligenza artificiale generale, e risponde che parlare di gara presuppone un traguardo che i due paesi non condividono. L'idea di che cosa debba diventare l'AI dipende dalla cultura che la costruisce, e la sua dimensione politica ne è una conseguenza. Anche il fine della macchina, oltre al suo hardware, ha un luogo.
 
 <aside class="catena-apparato" aria-label="Cinque scarsità">
 <p class="catena-apparato-label">Apparato · Cinque scarsità</p>

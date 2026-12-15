@@ -2,8 +2,8 @@
 layout: layouts/catena.njk
 title: "Quando la misura diventa bersaglio"
 date: 2026-09-29T15:30:00Z
-updated: 2026-10-27
-description: "A New York per anni non si sono somministrate le verifiche di lettura, perché l'esito si dava per scontato; il PISA cinese viene da quattro sole aree ricche, e stimandone la distorsione la Cina resta quarta al mondo. Undici schede su che cosa succede quando un indicatore diventa l'obiettivo."
+updated: 2026-12-15
+description: "A New York per anni non si sono somministrate le verifiche di lettura, perché l'esito si dava per scontato; il PISA cinese viene da quattro sole aree ricche, e stimandone la distorsione la Cina resta quarta al mondo. Quattordici schede su che cosa succede quando un indicatore diventa l'obiettivo."
 tesi: "Una misura trasformata in obiettivo smette di misurare, e a volte fabbrica la prova di ciò che si aspettava; il rimedio è misurare dichiarando la distorsione, perché una distorsione misurata è un'informazione e una distorsione soltanto invocata è un pretesto."
 category: ["Epistemologia", "Formazione", "Decisioni"]
 series: "La misura e il bersaglio, II"
@@ -24,6 +24,9 @@ fonti:
   - 2026-05-21-frey-liberal-arts-ai-nyt
   - 2026-09-24-economist-pisa-cina-campione-bsjz
   - 2026-10-20-economist-universita-cinesi
+  - 2026-12-10-oster-punteggi-new-york-parentdata
+  - 2026-09-08-economist-pisa-inghilterra-scozia-vie-opposte
+  - 2026-12-06-fabiani-passeron-inflazione-diplomi-grandcontinent
 controtesi: 2026-09-24-economist-pisa-cina-campione-bsjz
 ---
 
@@ -44,6 +47,12 @@ L'*Economist* trova la legge applicata a un intero sistema accademico.{% rif "20
 La risposta al problema non è rinunciare a contare. Donata Columbro, con un titolo volutamente provocatorio, spiega che il femminicidio «non esiste» nello stesso senso in cui non esistono la disoccupazione o il PIL: sono categorie statistiche costruite, che richiedono definizioni negoziate e metodi dichiarati, e le scelte su che cosa includere cambiano i numeri senza invalidarli.{% rif "2026-05-06-columbro-femminicidio-non-esiste" %} L'*Economist*, quando ha misurato quanta parte dei dibattiti di Westminster sia scritta da un modello, ha dichiarato il tasso di errore dello strumento, un falso positivo su ventiquattromila, e ha usato i discorsi precedenti a ChatGPT come controllo negativo.{% rif "2026-09-23-economist-discorsi-scritti-ai-politica" %} Azeem Azhar ha costruito la prima stima della domanda di intelligenza artificiale eliminando i doppi conteggi fra consumatori, imprese e fornitori di infrastruttura, e dichiarando l'assunzione da cui dipende il risultato, una vita utile delle GPU di sei anni.{% rif "2026-06-25-azhar-state-ai-economy-exponentialview" %} In tutti e tre i casi il numero arriva insieme alle istruzioni per contestarlo.
 
 {% scheda "2026-05-06-columbro-femminicidio-non-esiste" %}
+
+Tre schede arrivate dopo mostrano quanto poco basti a fabbricare un risultato, e quanto conti chi decide che cosa misurare. Emily Oster ha ottenuto con una richiesta di accesso agli atti i documenti tecnici delle prove di inglese dello stato di New York, dove nel 2025 la quota di alunni competenti era salita di 7-13 punti per tornare indietro l'anno dopo.{% rif "2026-12-10-oster-punteggi-new-york-parentdata" %} Le domande di ancoraggio, che servono a riportare le prove sulla stessa scala, erano state spostate dal terzo brano della prima giornata, quando i bambini sono stanchi, all'inizio: gli alunni vi hanno risposto meglio, e la procedura statistica ha letto il miglioramento come apprendimento. L'errore stava nella posizione di poche domande, e bastava a fabbricare un anno di apprendimento che non c'era.
+
+{% scheda "2026-12-10-oster-punteggi-new-york-parentdata" %}
+
+L'*Economist*, sui PISA del 2026, trova invece una differenza che le misure registrano bene: da quindici anni i punteggi inglesi salgono e quelli scozzesi scendono, con la stessa pandemia, gli stessi smartphone e più spesa per studente in Scozia, e la divergenza coincide con scelte di politica scolastica opposte.{% rif "2026-09-08-economist-pisa-inghilterra-scozia-vie-opposte" %} Jean-Louis Fabiani, ripubblicando su *Le Grand Continent* il saggio di Jean-Claude Passeron sull'inflazione dei diplomi, ricorda il limite dall'altra parte: chi rilascia un titolo di studio non ne controlla il valore, che dipende dal mercato del lavoro, dall'organizzazione del lavoro e dal capitale sociale di chi lo presenta.{% rif "2026-12-06-fabiani-passeron-inflazione-diplomi-grandcontinent" %} La misura può essere esatta e il suo significato deciso altrove.
 
 ## Le humanities e la misura
 

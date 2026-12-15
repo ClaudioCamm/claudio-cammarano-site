@@ -2,7 +2,8 @@
 layout: layouts/catena.njk
 title: "Mostrare il lavoro"
 date: 2026-12-07T15:00:00Z
-description: "Il giornalismo che si lascia copiare, l'accento di Boston, gli editoriali contro Waymo, gli studenti che tengono in piedi le notizie locali, l'AI sovvenzionata che toglie l'indipendenza, la BBC vista da chi non la usa, il link che conferma una sintesi già scritta, le testate zombie, gli agenti nelle redazioni e trenta testate scritte dalle macchine: dieci schede su che cosa deve mostrare un giornale quando i feed si riempiono di testi sintetici."
+updated: 2026-12-15
+description: "Il giornalismo che si lascia copiare, l'accento di Boston, gli editoriali contro Waymo, gli studenti che tengono in piedi le notizie locali, l'AI sovvenzionata che toglie l'indipendenza, la BBC vista da chi non la usa, il link che conferma una sintesi già scritta, le testate zombie, gli agenti nelle redazioni e trenta testate scritte dalle macchine, uno sciame di agenti che verificano e un rilevatore che nessuno usa: dodici schede su che cosa deve mostrare un giornale quando i feed si riempiono di testi sintetici."
 tesi: "Quando i feed si riempiono di contenuti sintetici, una testata vale per ciò che rende visibile: chi ha raccolto la notizia, da dove parla, chi la paga, chi ne risponde. Il lavoro umano è un argomento solo se si vede, e il lettore può fidarsi di ciò che è in grado di controllare."
 category: ["Giornalismo", "Media", "AI"]
 lang: "🇮🇹 Italiano"
@@ -20,10 +21,12 @@ fonti:
   - 2026-11-11-billypenn-siti-zombie-notizie-locali
   - 2026-11-25-adami-agenti-ai-redazioni-reuters
   - 2026-12-01-kahn-redazioni-ai-native-reuters
+  - 2026-12-08-ottaviani-sciame-agenti-atlante-reuters
+  - 2026-12-06-tani-alpert-pangram-semafor
 controtesi: 2026-12-01-kahn-redazioni-ai-native-reuters
 ---
 
-[Chi sta in mezzo](/writings/2026-11-27-chi-sta-in-mezzo/) guardava al passaggio fra il lettore e la fonte dal lato dell'intermediario, il motore che risponde e la piattaforma che decide chi entra. Le dieci schede di questa catena lo guardano dal lato della redazione, e chiedono che cosa possa fare un giornale quando un modello scrive gratis testi che gli somigliano. Le risposte convergono su un verbo: mostrare. Due schede citano Anthropic, i cui agenti lavorano in una delle redazioni descritte e i cui modelli sono stati per settimane irraggiungibili, e questa catena è scritta con un modello di Anthropic.
+[Chi sta in mezzo](/writings/2026-11-27-chi-sta-in-mezzo/) guardava al passaggio fra il lettore e la fonte dal lato dell'intermediario, il motore che risponde e la piattaforma che decide chi entra. Le dodici schede di questa catena lo guardano dal lato della redazione, e chiedono che cosa possa fare un giornale quando un modello scrive gratis testi che gli somigliano. Le risposte convergono su un verbo: mostrare. Due schede citano Anthropic, i cui agenti lavorano in una delle redazioni descritte e i cui modelli sono stati per settimane irraggiungibili, e questa catena è scritta con un modello di Anthropic.
 
 ## Il lavoro che si vede
 
@@ -56,6 +59,12 @@ Google, nella documentazione per chi pubblica, descrive il contatto opposto.{% r
 Il lavoro mostrato si può anche simulare. Julia Binswanger e Violet Comber-Wilen, per *Billy Penn*, hanno trovato sui siti di testate locali storiche di Filadelfia e del New Jersey articoli firmati da giornalisti che non ci lavoravano da anni, foto di profilo di altre persone, testi copiati parola per parola.{% rif "2026-11-11-billypenn-siti-zombie-notizie-locali" %} Domini e archivi erano stati venduti a una società di marketing digitale, e quando la redazione ha chiesto spiegazioni quei profili sono spariti in ventiquattro ore. Una firma senza una persona dietro è il falso esatto di ciò che questa catena chiede di mostrare, e per smascherarla è servita una redazione che ha lavorato per mesi.
 
 Marina Adami, per il Reuters Institute, indica che cosa resta da mostrare quando a leggere sono gli agenti.{% rif "2026-11-25-adami-agenti-ai-redazioni-reuters" %} Gina Chua divide il lavoro di una testata in tre strati, il consumo, la sintesi e la creazione dei fatti originali, e osserva che gli agenti si prendono i primi due. Alla redazione resta il terzo, cioè proprio il lavoro che un lettore non vede se nessuno glielo mostra.
+
+Il lavoro mostrato vale anche per le macchine che lavorano in redazione. Jacopo Ottaviani, per il Reuters Institute, racconta l'Atlante della Sicurezza, un sito gratuito costruito su fonti ufficiali per i 7.896 comuni italiani, fatto da uno sciame di agenti in 35 sessioni di Claude Code sotto la sua direzione.{% rif "2026-12-08-ottaviani-sciame-agenti-atlante-reuters" %} Ciò che si può portare altrove è l'architettura della verifica: l'agente che controlla è separato da quello che produce, ogni errore sfuggito diventa un test, e niente si pubblica senza l'approvazione del giornalista. La verifica, qui, è dichiarata e strutturata, ed è essa stessa la cosa da mostrare.
+
+{% scheda "2026-12-08-ottaviani-sciame-agenti-atlante-reuters" %}
+
+Max Tani, su *Semafor*, racconta il caso opposto.{% rif "2026-12-06-tani-alpert-pangram-semafor" %} Decine di articoli d'opinione dello psicoterapeuta Jonathan Alpert, usciti su *Fox News*, *Wall Street Journal*, *Los Angeles Times* e *New York Times*, ottengono da Pangram punteggi di testo generato fra il 70 e il 100 per cento; Alpert lo nega, e osserva che una percentuale non dice come un testo è stato scritto. Le testate hanno regole che vietano i testi generati, e nessuna si è mostrata turbata. Il punto debole sta nella verifica: le redazioni hanno uno strumento che segnala con buona affidabilità il testo generato, e scelgono di credere alla parola dell'autore. Il lavoro che non si controlla, nemmeno in casa, non si può mostrare a nessuno.
 
 <aside class="catena-apparato" aria-label="Che cosa si mostra">
 <p class="catena-apparato-label">Apparato · Che cosa si mostra</p>

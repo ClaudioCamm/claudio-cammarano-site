@@ -2,8 +2,8 @@
 layout: layouts/catena.njk
 title: "Marketing per le macchine"
 date: 2026-09-28T21:05:00Z
-updated: 2026-12-01
-description: "Un italiano su tre sceglie cosa comprare chiedendolo a un assistente, e molti marchi bloccano senza saperlo i programmi che dovrebbero leggerli. Undici schede su un marketing che deve farsi capire dalle macchine e farsi amare dalle persone, mentre il mezzo sparisce."
+updated: 2026-12-15
+description: "Un italiano su tre sceglie cosa comprare chiedendolo a un assistente, e molti marchi bloccano senza saperlo i programmi che dovrebbero leggerli. Quattordici schede su un marketing che deve farsi capire dalle macchine e farsi amare dalle persone, mentre il mezzo sparisce."
 tesi: "Un marchio deve ormai parlare a due lettori, le macchine che scelgono per conto dei clienti e le persone che scelgono di appartenergli; la fascia intermedia, fatta di contenuti e strategie medie, sparisce perché le macchine la producono gratis."
 category: ["Marketing", "AI", "Editoria"]
 series: "La misura e il bersaglio, I"
@@ -24,6 +24,9 @@ fonti:
   - 2026-10-15-stratechery-ari-emanuel-entertainment-ai
   - 2026-11-18-petrovic-ai-mode-memoria-dejan
   - 2026-11-21-birkett-dinardi-traffico-di-marca-omniscient
+  - 2026-12-09-madhavan-geo-2026-microsoft
+  - 2026-12-09-moaiandin-marche-lingue-ai-sej
+  - 2026-12-10-squires-clic-ai-google-amsive
 controtesi: 2026-07-18-stapleton-voice-of-google-newyorker
 ---
 
@@ -52,6 +55,8 @@ Resta la persona, e con lei una forma di valore che la macchina non produce. Fra
 Ben Thompson, in conversazione con Ari Emanuel, porta il ragionamento sulla spesa pubblicitaria.{% rif "2026-10-15-stratechery-ari-emanuel-entertainment-ai" %} La minaccia per i modelli costruiti sulla ricerca non viene dai chatbot, che lasciano l'umano nel ciclo, ma dagli agenti: quando a cercare e a comprare è una macchina, la pubblicità legata alla ricerca perde valore, e se la spesa resta una quota stabile del PIL si sposta dove l'umano resta, i social e il dal vivo. Il primo lettore non si persuade, si informa; il secondo è l'unico a cui abbia ancora senso vendere un desiderio. Emanuel, che ha appena fondato una società di eventi dal vivo, ha un interesse diretto nella tesi.
 
 Due misure recenti dicono che cosa il lettore-macchina legga davvero. Dan Petrovic, che guida un'agenzia australiana di visibilità nelle ricerche con l'AI, ha interrogato tre modelli Gemini sulla propria azienda.{% rif "2026-11-18-petrovic-ai-mode-memoria-dejan" %} Con la ricerca spenta, il modello predefinito di AI Mode indovina il mestiere dell'azienda dal nome del dominio e non ne nomina un prodotto; con la ricerca accesa tutti e tre la descrivono correttamente. Ciò che la macchina dice di un marchio viene da ciò che la ricerca le passa, e per farsi raccontare bene conta l'indice più della memoria del modello. Alex Birkett e Gaetano DiNardi, sui dati di 34 siti B2B, mostrano il rovescio dal lato del traffico.{% rif "2026-11-21-birkett-dinardi-traffico-di-marca-omniscient" %} La quota dei clic sulle ricerche di marca sale perché i clic di marca calano più piano degli altri, e in 24 siti su 34 calano anche loro; il campione è piccolo e gli autori non attribuiscono il calo alle risposte AI. Il marchio che si fa leggere dalle macchine resta un nome che qualcuno cerca, e anche quella ricerca si assottiglia.
+
+Tre misure di dicembre precisano che cosa voglia dire farsi capire dalle macchine. Krishna Madhavan, di Microsoft Advertising, aggiorna la guida all'ottimizzazione per la ricerca con AI: la domanda è passata da se un sistema selezionerà un contenuto a se un agente potrà usarlo per decidere.{% rif "2026-12-09-madhavan-geo-2026-microsoft" %} Per una macchina che legge a pezzi, un'affermazione separata dalle sue condizioni diventa falsa: il giocattolo per gatti «silenzioso sulla moquette» è rumoroso sulle piastrelle, e le qualificazioni vanno tenute vicino alle affermazioni. Reza Moaiandin ha posto a Claude Sonnet 5, un modello di Anthropic come quello con cui questa catena è scritta, le stesse domande d'acquisto in cinque lingue.{% rif "2026-12-09-moaiandin-marche-lingue-ai-sej" %} Per volare da Londra a Tenerife British Airways è la prima scelta nel 12,5 per cento delle risposte in inglese, in nessuna in russo e nel 57,5 per cento in persiano: i fatti restano gli stessi, cambia il peso dato ai criteri, e una marca può essere citata senza essere scelta. Josh Squires, su 270 domini americani, mostra infine che la quota di clic arrivata dalle risposte AI di Google sale dall'11,6 al 14,4 per cento mentre i clic totali dalla ricerca calano del 18.{% rif "2026-12-10-squires-clic-ai-google-amsive" %} Una fetta più grande di una torta più piccola non è crescita. Il lettore-macchina non è uno solo, legge per frammenti e lingue, e porta sempre meno lettori umani.
 
 {% controtesi "2026-07-18-stapleton-voice-of-google-newyorker" %}
 L'amore, però, non si progetta. Claire Stapleton racconta sul *New Yorker* di aver costruito la voce di Google, le mail settimanali diventate folklore aziendale, metà liturgia e metà parodia, e di aver visto il divario fra retorica e realtà diventare intollerabile, fino alla chiusura di Google Reader, l'unica cosa davvero sociale che l'azienda avesse costruito.{% rif "2026-07-18-stapleton-voice-of-google-newyorker" %} A YouTube scopre che l'algoritmo ha già preso il posto della cura editoriale, e che il suo ruolo di responsabile della curatela è in gran parte ornamentale. La voce di un marchio si incrina appena smette di corrispondere a ciò che il marchio fa, e intanto il lettore-macchina ha già deciso.
