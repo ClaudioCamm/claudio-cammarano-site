@@ -975,3 +975,7 @@ body.profilo .profilo-role p{font-size:17px;line-height:1.65;max-width:64ch}
 .tv-lab--en .article-tag,.tv-lab--en .article-meta,.tv-lab--en .home-lab-stage{opacity:1}
 html[lang="en"] main p:not(.mix-leg) a:not([class]),html[lang="en"] main dd a:not([class]){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em;text-decoration-color:color-mix(in srgb,currentColor 55%,transparent)}
 html[lang="en"] main p a:not([class]):hover{text-decoration-color:currentColor}
+
+/* Home, tavola II: PDF ed ePub accanto alla durata (15/12/2026) */
+.tv-min span .tv-eb,.tv-barra span .tv-eb{font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;border-bottom:1px solid currentColor;text-decoration:none}
+.tv-min span .tv-eb{color:var(--color-primary)}

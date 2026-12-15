@@ -142,7 +142,7 @@ bodyClass: home
     {% if featured.data.description %}<p class="tv-tesi">{{ featured.data.description | mdInline | safe }}</p>{% endif %}
     <div class="tv-saggio-corpo">
       <p class="article-excerpt">{{ featured.templateContent | excerpt(520) }}</p>
-      <p class="tv-min"><b>{{ featured.templateContent | minuti }}′</b><span>di lettura</span><a href="{{ featured.url }}">Continua a leggere &#8594;</a></p>
+      {% set ebF = featured.inputPath | ebook %}<p class="tv-min"><b>{{ featured.templateContent | minuti }}′</b><span>di lettura{% if ebF %} · <a class="tv-eb" href="{{ ebF.pdf }}" download>PDF</a> · <a class="tv-eb" href="{{ ebF.epub }}" download>ePub</a>{% endif %}</span><a href="{{ featured.url }}">Continua a leggere &#8594;</a></p>
     </div>
   </article>
   {% set listaSaggi = writingsSaggi | escludiUrl([featured.url]) | limit(5) %}
@@ -153,7 +153,7 @@ bodyClass: home
       <p class="tv-serie-lbl">{% if post.data.series %}<a href="/serie/{{ post.data.series | seriesBaseName | slugify }}/">{{ post.data.series }}</a>{% else %}Saggio{% endif %}</p>
       <div><h3><a href="{{ post.url }}">{{ post.data.title }}</a></h3>{% if post.data.description %}<p>{{ post.data.description | mdInline | safe }}</p>{% endif %}</div>
       {% set m = post.templateContent | minuti %}
-      <p class="tv-barra"><i style="width: {{ (m / maxMin * 100) if m < maxMin else 100 }}%"></i><b>{{ m }}′</b><span>{{ post.date | formatDate }}</span></p>
+      <p class="tv-barra"><i style="width: {{ (m / maxMin * 100) if m < maxMin else 100 }}%"></i><b>{{ m }}′</b>{% set ebP = post.inputPath | ebook %}<span>{{ post.date | formatDate }}{% if ebP %} · <a class="tv-eb" href="{{ ebP.pdf }}" download>PDF</a> · <a class="tv-eb" href="{{ ebP.epub }}" download>ePub</a>{% endif %}</span></p>
     </li>
     {% endif %}{% endfor %}
   </ol>
