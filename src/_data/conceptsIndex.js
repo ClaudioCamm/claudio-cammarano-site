@@ -1172,7 +1172,8 @@ module.exports = [
       { title: "Effective altruism is this century’s biggest idea", url: "/curated/2026-10-01-economist-un-obiettivo-solo-e-sbagliato/", _source: "curated" },
       { title: "Could AIs become conscious?", url: "/curated/2026-08-20-economist-anche-se-non-lo-fossero/", _source: "curated" },
       { title: "The search for consciousness inside AI", url: "/curated/2026-08-20-economist-rilevatore-prima-delloggetto/", _source: "curated" },
-      { title: "Is ‘Attention’ the Essence of Intelligence?", url: "/curated/2026-10-12-wolchover-attention-intelligenza-quanta/", _source: "curated" }
+      { title: "Is ‘Attention’ the Essence of Intelligence?", url: "/curated/2026-10-12-wolchover-attention-intelligenza-quanta/", _source: "curated" },
+      { title: "GEO in 2026: What's changed, what still works", url: "/curated/2026-12-09-madhavan-geo-2026-microsoft/", _source: "curated" }
     ]
   },
   {
@@ -1626,7 +1627,10 @@ module.exports = [
       { title: "An Interview With Eric Seufert About Agentic Commerce", url: "/curated/2026-11-19-thompson-seufert-commercio-agentico-stratechery/", _source: "curated" },
       { title: "Google's AI Mode model knows little on its own and answers from what organic search supplies", url: "/curated/2026-11-18-petrovic-ai-mode-memoria-dejan/", _source: "curated" },
       { title: "Non-Branded Traffic Is Declining. Branded Traffic Is Coming Down With It.", url: "/curated/2026-11-21-birkett-dinardi-traffico-di-marca-omniscient/", _source: "curated" },
-      { title: "Attribution and factuality in Search generative AI features", url: "/curated/2026-11-24-google-attribuzione-fattualita-ai-search/", _source: "curated" }
+      { title: "Attribution and factuality in Search generative AI features", url: "/curated/2026-11-24-google-attribuzione-fattualita-ai-search/", _source: "curated" },
+      { title: "GEO in 2026: What's changed, what still works", url: "/curated/2026-12-09-madhavan-geo-2026-microsoft/", _source: "curated" },
+      { title: "Why Does AI Recommend Different Brands In Different Languages?", url: "/curated/2026-12-09-moaiandin-marche-lingue-ai-sej/", _source: "curated" },
+      { title: "Google's Generative AI Report: A 270 Domain Review", url: "/curated/2026-12-10-squires-clic-ai-google-amsive/", _source: "curated" }
     ]
   },
   {
@@ -1923,7 +1927,8 @@ module.exports = [
     articles: [
       { title: "Cosa intende la Cina per «intelligenza artificiale»", url: "/curated/2026-06-25-pieranni-cina-intelligenza-artificiale-altriorienti/", _source: "curated" },
       { title: "One China, one world", url: "/curated/2026-03-26-perdue-tianxia-unita-cina-aeon/", _source: "curated" },
-      { title: "Effective altruism is this century’s biggest idea", url: "/curated/2026-10-01-economist-un-obiettivo-solo-e-sbagliato/", _source: "curated" }
+      { title: "Effective altruism is this century’s biggest idea", url: "/curated/2026-10-01-economist-un-obiettivo-solo-e-sbagliato/", _source: "curated" },
+      { title: "Ep.89: Sull'AGI Usa e Cina la pensano in modo diverso", url: "/curated/2026-12-14-pieranni-agi-usa-cina-altriorienti/", _source: "curated" }
     ]
   },
   {
@@ -2188,7 +2193,9 @@ module.exports = [
       { title: "You have to be disagreeable to use AI well", url: "/curated/2026-12-01-goedecke-disaccordo-ai/", _source: "curated" },
       { title: "The Pulse: Is Amazon’s writing culture collapsing because of AI?", url: "/curated/2026-12-03-orosz-cultura-scrittura-amazon/", _source: "curated" },
       { title: "Delegated by default? Privately owned technology in the family justice system – opportunities and challenges for access to justice", url: "/curated/2026-11-02-byrom-giustizia-familiare-ai-nuffield/", _source: "curated" },
-      { title: "How I used a swarm of AI agents to create a site contextualising Italy’s crime numbers", url: "/curated/2026-12-08-ottaviani-sciame-agenti-atlante-reuters/", _source: "curated" }
+      { title: "How I used a swarm of AI agents to create a site contextualising Italy’s crime numbers", url: "/curated/2026-12-08-ottaviani-sciame-agenti-atlante-reuters/", _source: "curated" },
+      { title: "GEO in 2026: What's changed, what still works", url: "/curated/2026-12-09-madhavan-geo-2026-microsoft/", _source: "curated" },
+      { title: "Why Does AI Recommend Different Brands In Different Languages?", url: "/curated/2026-12-09-moaiandin-marche-lingue-ai-sej/", _source: "curated" }
     ]
   },
   {
@@ -2793,7 +2800,8 @@ module.exports = [
       { title: "AI Proved the Quasi-Riemann Hypothesis. What Happens Now?", url: "/curated/2026-10-19-kakaes-quasi-riemann-quanta/", _source: "curated" },
       { title: "Big tech may finally face legal consequences for AI’s actions", url: "/curated/2026-11-19-aron-responsabilita-agenti-ai-newscientist/", _source: "curated" },
       { title: "The Wall Street Journal joins a growing list of publishers disallowing bots by default", url: "/curated/2026-11-24-deck-tameez-wsj-bot-niemanlab/", _source: "curated" },
-      { title: "What OpenAI Did When ChatGPT Users Lost Touch With Reality", url: "/curated/2025-11-23-hill-valentino-devries-openai-sycophancy-nyt/", _source: "curated" }
+      { title: "What OpenAI Did When ChatGPT Users Lost Touch With Reality", url: "/curated/2025-11-23-hill-valentino-devries-openai-sycophancy-nyt/", _source: "curated" },
+      { title: "Meet the New Movie Supervillain. His Power Is Money, and His Lair Is Silicon Valley.", url: "/curated/2026-12-11-harris-supercattivo-tech-nyt/", _source: "curated" }
     ]
   },
   {
@@ -3277,7 +3285,8 @@ module.exports = [
       { title: "En Asie centrale, les sanctions contre la Russie transforment l’économie", url: "/curated/2026-12-02-grandcontinent-kirghizistan-sanzioni-russia/", _source: "curated" },
       { title: "The whole of capitalism", url: "/curated/2026-12-08-beckert-capitalismo-asia-aeon/", _source: "curated" },
       { title: "The Right Way to Wield American Power", url: "/curated/2026-12-08-khanna-buon-vicinato-trattato-ai-foreignaffairs/", _source: "curated" },
-      { title: "A surprising, welcome shift in China’s justice system", url: "/curated/2026-12-10-economist-giustizia-cina-tribunali/", _source: "curated" }
+      { title: "A surprising, welcome shift in China’s justice system", url: "/curated/2026-12-10-economist-giustizia-cina-tribunali/", _source: "curated" },
+      { title: "Ep.89: Sull'AGI Usa e Cina la pensano in modo diverso", url: "/curated/2026-12-14-pieranni-agi-usa-cina-altriorienti/", _source: "curated" }
     ]
   },
   {
@@ -3839,7 +3848,8 @@ module.exports = [
     articles: [
       { title: "L'ombra del passato", url: "/writings/2026-05-04-lombra-del-passato/" },
       { title: "Cosa intende la Cina per «intelligenza artificiale»", url: "/curated/2026-06-25-pieranni-cina-intelligenza-artificiale-altriorienti/", _source: "curated" },
-      { title: "IA, bulloni e umanesimo", url: "/curated/2026-06-28-pieranni-ia-bulloni-umanesimo-ilpartito/", _source: "curated" }
+      { title: "IA, bulloni e umanesimo", url: "/curated/2026-06-28-pieranni-ia-bulloni-umanesimo-ilpartito/", _source: "curated" },
+      { title: "Ep.89: Sull'AGI Usa e Cina la pensano in modo diverso", url: "/curated/2026-12-14-pieranni-agi-usa-cina-altriorienti/", _source: "curated" }
     ]
   },
   {
@@ -3951,7 +3961,8 @@ module.exports = [
       { title: "What It Took to Dismantle the Most Powerful Company in the World", url: "/curated/2026-08-28-dalrymple-compagnia-indie-big-tech-nyt/", _source: "curated" },
       { title: "I profeti del codice", url: "/curated/2026-10-20-garcia-carbajo-profeti-del-codice-sole24ore/", _source: "curated" },
       { title: "What the World’s Richest Man Did to the World’s Poorest Children", url: "/curated/2026-11-28-kristof-usaid-sud-sudan-nyt/", _source: "curated" },
-      { title: "How Trump Made Buying American Weapons a Bad Deal", url: "/curated/2026-12-02-weiss-armi-americane-europa-atlantic/", _source: "curated" }
+      { title: "How Trump Made Buying American Weapons a Bad Deal", url: "/curated/2026-12-02-weiss-armi-americane-europa-atlantic/", _source: "curated" },
+      { title: "Meet the New Movie Supervillain. His Power Is Money, and His Lair Is Silicon Valley.", url: "/curated/2026-12-11-harris-supercattivo-tech-nyt/", _source: "curated" }
     ]
   },
   {
@@ -4338,7 +4349,8 @@ module.exports = [
       { title: "America does not produce world-beating statistics. Who does?", url: "/curated/2026-11-16-economist-statistiche-ufficiali/", _source: "curated" },
       { title: "Data drunk", url: "/curated/2026-11-25-smith-ubriachi-di-dati-raremind/", _source: "curated" },
       { title: "What OpenAI Did When ChatGPT Users Lost Touch With Reality", url: "/curated/2025-11-23-hill-valentino-devries-openai-sycophancy-nyt/", _source: "curated" },
-      { title: "Some thoughts on AI and mathematics", url: "/curated/2026-12-01-maciver-ai-matematica/", _source: "curated" }
+      { title: "Some thoughts on AI and mathematics", url: "/curated/2026-12-01-maciver-ai-matematica/", _source: "curated" },
+      { title: "Why Does AI Recommend Different Brands In Different Languages?", url: "/curated/2026-12-09-moaiandin-marche-lingue-ai-sej/", _source: "curated" }
     ]
   },
   {
