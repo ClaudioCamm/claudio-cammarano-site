@@ -2,6 +2,8 @@
 layout: layouts/article.njk
 title: "Classificare per l’uso. Com’è fatta ENTIA"
 date: 2026-12-07
+series: "Classificare per l’uso, I"
+serie_totale_prevista: 2
 description: "Da Borges all’editoria americana, la storia di un’idea: classificare i testi per l’uso che ne fa chi li conserva. Com’è fatta ENTIA, la notazione con cui ordino questo sito, e che cosa servirebbe per smentirla."
 category: ["Epistemologia", "Editoria"]
 lang: "🇮🇹 Italiano"
