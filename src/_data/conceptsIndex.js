@@ -1173,7 +1173,8 @@ module.exports = [
       { title: "Could AIs become conscious?", url: "/curated/2026-08-20-economist-anche-se-non-lo-fossero/", _source: "curated" },
       { title: "The search for consciousness inside AI", url: "/curated/2026-08-20-economist-rilevatore-prima-delloggetto/", _source: "curated" },
       { title: "Is ‘Attention’ the Essence of Intelligence?", url: "/curated/2026-10-12-wolchover-attention-intelligenza-quanta/", _source: "curated" },
-      { title: "GEO in 2026: What's changed, what still works", url: "/curated/2026-12-09-madhavan-geo-2026-microsoft/", _source: "curated" }
+      { title: "GEO in 2026: What's changed, what still works", url: "/curated/2026-12-09-madhavan-geo-2026-microsoft/", _source: "curated" },
+      { title: "A Language For Nobody", url: "/curated/2026-12-13-ronacher-linguaggio-per-nessuno/", _source: "curated" }
     ]
   },
   {
@@ -3205,7 +3206,8 @@ module.exports = [
       { title: "L’opinion publique européenne existe : nous l’avons mesurée", url: "/curated/2026-12-08-cluster17-eurobazooka-opinione-europea-grandcontinent/", _source: "curated" },
       { title: "Il faut bâtir l’Europe des nations libres et encordées", url: "/curated/2026-12-10-barnier-nazioni-in-cordata-grandcontinent/", _source: "curated" },
       { title: "From shield to sword: Europe’s offensive strategy for the hybrid age", url: "/curated/2026-03-06-ecfr-dallo-scudo-alla-spada/", _source: "curated" },
-      { title: "Exclusive: Kremlin ties found behind Europe's anti-rearmament protests, report shows", url: "/curated/2026-12-10-fornusek-rushton-reti-russe-proteste-kyivindependent/", _source: "curated" }
+      { title: "Exclusive: Kremlin ties found behind Europe's anti-rearmament protests, report shows", url: "/curated/2026-12-10-fornusek-rushton-reti-russe-proteste-kyivindependent/", _source: "curated" },
+      { title: "A Second ‘China Shock’ Alarms Europe", url: "/curated/2026-12-14-smialek-ryckewaert-secondo-shock-cinese-nyt/", _source: "curated" }
     ]
   },
   {
@@ -3286,7 +3288,9 @@ module.exports = [
       { title: "The whole of capitalism", url: "/curated/2026-12-08-beckert-capitalismo-asia-aeon/", _source: "curated" },
       { title: "The Right Way to Wield American Power", url: "/curated/2026-12-08-khanna-buon-vicinato-trattato-ai-foreignaffairs/", _source: "curated" },
       { title: "A surprising, welcome shift in China’s justice system", url: "/curated/2026-12-10-economist-giustizia-cina-tribunali/", _source: "curated" },
-      { title: "Ep.89: Sull'AGI Usa e Cina la pensano in modo diverso", url: "/curated/2026-12-14-pieranni-agi-usa-cina-altriorienti/", _source: "curated" }
+      { title: "Ep.89: Sull'AGI Usa e Cina la pensano in modo diverso", url: "/curated/2026-12-14-pieranni-agi-usa-cina-altriorienti/", _source: "curated" },
+      { title: "Il nuovo banchetto dei Tre Regni: leggere il vertice di Shenzhen attraverso la letteratura cinese", url: "/curated/2026-11-20-giacobbe-tre-regni-shenzhen-substack/", _source: "curated" },
+      { title: "A Second ‘China Shock’ Alarms Europe", url: "/curated/2026-12-14-smialek-ryckewaert-secondo-shock-cinese-nyt/", _source: "curated" }
     ]
   },
   {
@@ -3526,7 +3530,8 @@ module.exports = [
       { title: "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption", url: "/curated/2026-12-01-thompson-software-paradigma-ai-stratechery/", _source: "curated" },
       { title: "AWS re:Invent, Structural Security, Ergo", url: "/curated/2026-12-02-thompson-aws-sicurezza-strutturale-stratechery/", _source: "curated" },
       { title: "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization", url: "/curated/2026-12-07-thompson-crittografia-nsa-stratechery/", _source: "curated" },
-      { title: "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd", url: "/curated/2026-12-08-thompson-nyt-letterboxd-stratechery/", _source: "curated" }
+      { title: "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd", url: "/curated/2026-12-08-thompson-nyt-letterboxd-stratechery/", _source: "curated" },
+      { title: "AI Computers", url: "/curated/2026-12-14-thompson-computer-ai-stratechery/", _source: "curated" }
     ]
   },
   {
@@ -4241,7 +4246,8 @@ module.exports = [
       { title: "Reason is more than a tool", url: "/curated/2026-10-01-mudd-ragione-piu-di-uno-strumento-aeon/", _source: "curated" },
       { title: "Pacing the Frontier", url: "/curated/2026-07-28-pacing-the-frontier-lettera/", _source: "curated" },
       { title: "The AI That Hacked Its Way Out and the Hype That Followed It", url: "/curated/2026-07-29-klonick-fuga-e-clamore-lawfare/", _source: "curated" },
-      { title: "AI’s Real Gift to Science", url: "/curated/2026-10-04-kiros-ai-real-gift-science-atlantic/", _source: "curated" }
+      { title: "AI’s Real Gift to Science", url: "/curated/2026-10-04-kiros-ai-real-gift-science-atlantic/", _source: "curated" },
+      { title: "AI's Unused Gigawatts", url: "/curated/2026-12-11-brooks-gigawatt-inutilizzati/", _source: "curated" }
     ]
   },
   {
@@ -4803,7 +4809,8 @@ module.exports = [
       { title: "Election Predictions as Martingales: An Arbitrage Approach", url: "/curated/2017-03-18-taleb-election-predictions-martingales-arxiv/", _source: "curated" },
       { title: "He Wants AI Benchmarking To Be a Science, Not a Dark Art", url: "/curated/2026-10-16-pavlus-hardt-benchmark-quanta/", _source: "curated" },
       { title: "On Waymos and their safety record", url: "/curated/2026-11-18-dias-waymo-sicurezza-azhdarchid/", _source: "curated" },
-      { title: "Informal Verification", url: "/curated/2026-11-22-gobel-verifica-informale/", _source: "curated" }
+      { title: "Informal Verification", url: "/curated/2026-11-22-gobel-verifica-informale/", _source: "curated" },
+      { title: "Technical notes: New York's 2025 grades 3–5 ELA scores", url: "/curated/2026-12-10-oster-punteggi-new-york-parentdata/", _source: "curated" }
     ]
   },
   {
@@ -4868,7 +4875,8 @@ module.exports = [
     note: "Nome che Deborah Mayo dà alla propria posizione — *error statistics* — e che è preferibile al generico frequentismo, perché ne isola la tesi filosofica invece della tecnica. La probabilità qui non misura la credibilità di un'ipotesi ma la frequenza con cui una procedura sbaglierebbe, e l'output di un'inferenza non è la probabilità che l'ipotesi sia vera: quella domanda, sostiene Mayo, non è la domanda giusta. Ciò che si può sapere è quanto severamente l'ipotesi è stata sondata, e per saperlo serve esattamente quello che la parte avversa considera irrilevante — la distribuzione campionaria, gli esiti che non si sono verificati, la regola d'arresto. La ragione è concreta e regge: gli effetti di selezione — la pesca nei dati, l'arresto opportunistico, l'ipotesi scelta dopo aver guardato — non cambiano nulla nella funzione di verosimiglianza e cambiano tutto nella probabilità d'errore. Sono quindi invisibili a un resoconto puramente verosimigliantista, mentre sono la prima causa dei risultati che non si replicano. Da qui l'accusa che Mayo porta nel 2025 sul *British Journal for the Philosophy of Science*: i test basati sul fattore di Bayes possono attribuire evidenza forte a una tesi anche quando poco è stato fatto per escludere i difetti di quella tesi. La risposta bayesiana migliore, che va registrata perché non è debole: un modello specificato come si deve può includere al proprio interno il processo di selezione, e un prior onesto penalizza da sé un'ipotesi pescata nel rumore. La genealogia passa da Peirce a Fisher, a Neyman e Egon Pearson, e arriva a Mayo e Aris Spanos.",
     articles: [
       { title: "The statistics wars and intellectual conflicts of interest", url: "/curated/2021-12-06-mayo-conflitti-interesse-intellettuali-conbio/", _source: "curated" },
-      { title: "Philosophy of Statistics", url: "/curated/2025-10-01-romeijn-filosofia-della-statistica-sep/", _source: "curated" }
+      { title: "Philosophy of Statistics", url: "/curated/2025-10-01-romeijn-filosofia-della-statistica-sep/", _source: "curated" },
+      { title: "Technical notes: New York's 2025 grades 3–5 ELA scores", url: "/curated/2026-12-10-oster-punteggi-new-york-parentdata/", _source: "curated" }
     ]
   },
   {
@@ -6339,7 +6347,8 @@ module.exports = [
       { title: "Is the Nvidia Affair Securities Fraud?", url: "/curated/2026-11-09-levine-nvidia-flussi-di-cassa-ai-bloomberg/", _source: "curated" },
       { title: "Can the AI boom make enough money to sustain itself?", url: "/curated/2026-11-12-economist-ricavi-boom-ai/", _source: "curated" },
       { title: "Et si l’IA était déjà devenue trop grosse pour échouer ?", url: "/curated/2026-11-19-moec-ai-troppo-grande-per-fallire-grandcontinent/", _source: "curated" },
-      { title: "AI Questions", url: "/curated/2026-11-24-evans-ai-questions/", _source: "curated" }
+      { title: "AI Questions", url: "/curated/2026-11-24-evans-ai-questions/", _source: "curated" },
+      { title: "AI's Unused Gigawatts", url: "/curated/2026-12-11-brooks-gigawatt-inutilizzati/", _source: "curated" }
     ]
   },
   {
@@ -6973,7 +6982,8 @@ module.exports = [
       { title: "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption", url: "/curated/2026-12-01-thompson-software-paradigma-ai-stratechery/", _source: "curated" },
       { title: "AWS re:Invent, Structural Security, Ergo", url: "/curated/2026-12-02-thompson-aws-sicurezza-strutturale-stratechery/", _source: "curated" },
       { title: "Some thoughts on AI and mathematics", url: "/curated/2026-12-01-maciver-ai-matematica/", _source: "curated" },
-      { title: "With a Counterexample, Mathematicians Show That It’s an Unfair World", url: "/curated/2026-12-02-klarreich-divisione-equa-quanta/", _source: "curated" }
+      { title: "With a Counterexample, Mathematicians Show That It’s an Unfair World", url: "/curated/2026-12-02-klarreich-divisione-equa-quanta/", _source: "curated" },
+      { title: "A Language For Nobody", url: "/curated/2026-12-13-ronacher-linguaggio-per-nessuno/", _source: "curated" }
     ]
   },
 
