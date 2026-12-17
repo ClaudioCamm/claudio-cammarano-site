@@ -2196,7 +2196,8 @@ module.exports = [
       { title: "Delegated by default? Privately owned technology in the family justice system – opportunities and challenges for access to justice", url: "/curated/2026-11-02-byrom-giustizia-familiare-ai-nuffield/", _source: "curated" },
       { title: "How I used a swarm of AI agents to create a site contextualising Italy’s crime numbers", url: "/curated/2026-12-08-ottaviani-sciame-agenti-atlante-reuters/", _source: "curated" },
       { title: "GEO in 2026: What's changed, what still works", url: "/curated/2026-12-09-madhavan-geo-2026-microsoft/", _source: "curated" },
-      { title: "Why Does AI Recommend Different Brands In Different Languages?", url: "/curated/2026-12-09-moaiandin-marche-lingue-ai-sej/", _source: "curated" }
+      { title: "Why Does AI Recommend Different Brands In Different Languages?", url: "/curated/2026-12-09-moaiandin-marche-lingue-ai-sej/", _source: "curated" },
+      { title: "Penser à la main: l'école à l'épreuve de l'IA", url: "/curated/2026-12-15-carenini-pensare-a-mano-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -2420,7 +2421,9 @@ module.exports = [
       { title: "Taking Taiwan's democracy hostage", url: "/curated/2026-08-11-economist-taiwan-democracy-hostage/", _source: "curated" },
       { title: "China's Not the Problem. We Are.", url: "/curated/2026-05-14-chan-china-ai-nyt/", _source: "curated" },
       { title: "Nessuna tecnologia è innocua", url: "/writings/2026-05-20-nessuna-tecnologia-e-innocua/" },
-      { title: "The Future of Ukraine's Drone Democracy", url: "/curated/2026-08-26-gumenyuk-ukraine-drone-democracy-foreignaffairs/", _source: "curated" }
+      { title: "The Future of Ukraine's Drone Democracy", url: "/curated/2026-08-26-gumenyuk-ukraine-drone-democracy-foreignaffairs/", _source: "curated" },
+      { title: "Xi Jinping’s New World Order", url: "/curated/2021-12-09-economy-nuovo-ordine-xi-foreignaffairs/", _source: "curated" },
+      { title: "China’s New World Order: How Global Rupture Supercharged Xi Jinping’s Ambition", url: "/curated/2026-12-15-rudd-nuovo-ordine-cinese-foreignaffairs/", _source: "curated" }
     ]
   },
 
@@ -3172,7 +3175,8 @@ module.exports = [
       { title: "Trump’s Plan for A.I. Supremacy Fuels Resistance in the Philippines", url: "/curated/2026-11-16-wee-balagtas-pax-silica-filippine-nyt/", _source: "curated" },
       { title: "America is snatching many of Europe’s best founders", url: "/curated/2026-11-29-economist-fondatori-europei-america/", _source: "curated" },
       { title: "America’s Bad Bargain in Venezuela", url: "/curated/2026-11-20-corrales-venezuela-rendita-foreignaffairs/", _source: "curated" },
-      { title: "The Right Way to Wield American Power", url: "/curated/2026-12-08-khanna-buon-vicinato-trattato-ai-foreignaffairs/", _source: "curated" }
+      { title: "The Right Way to Wield American Power", url: "/curated/2026-12-08-khanna-buon-vicinato-trattato-ai-foreignaffairs/", _source: "curated" },
+      { title: "China’s New World Order: How Global Rupture Supercharged Xi Jinping’s Ambition", url: "/curated/2026-12-15-rudd-nuovo-ordine-cinese-foreignaffairs/", _source: "curated" }
     ]
   },
   {
@@ -3207,7 +3211,8 @@ module.exports = [
       { title: "Il faut bâtir l’Europe des nations libres et encordées", url: "/curated/2026-12-10-barnier-nazioni-in-cordata-grandcontinent/", _source: "curated" },
       { title: "From shield to sword: Europe’s offensive strategy for the hybrid age", url: "/curated/2026-03-06-ecfr-dallo-scudo-alla-spada/", _source: "curated" },
       { title: "Exclusive: Kremlin ties found behind Europe's anti-rearmament protests, report shows", url: "/curated/2026-12-10-fornusek-rushton-reti-russe-proteste-kyivindependent/", _source: "curated" },
-      { title: "A Second ‘China Shock’ Alarms Europe", url: "/curated/2026-12-14-smialek-ryckewaert-secondo-shock-cinese-nyt/", _source: "curated" }
+      { title: "A Second ‘China Shock’ Alarms Europe", url: "/curated/2026-12-14-smialek-ryckewaert-secondo-shock-cinese-nyt/", _source: "curated" },
+      { title: "L’épargne des Européens finance de plus en plus l’IA américaine", url: "/curated/2026-12-15-risparmio-europeo-ia-americana-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -3290,7 +3295,9 @@ module.exports = [
       { title: "A surprising, welcome shift in China’s justice system", url: "/curated/2026-12-10-economist-giustizia-cina-tribunali/", _source: "curated" },
       { title: "Ep.89: Sull'AGI Usa e Cina la pensano in modo diverso", url: "/curated/2026-12-14-pieranni-agi-usa-cina-altriorienti/", _source: "curated" },
       { title: "Il nuovo banchetto dei Tre Regni: leggere il vertice di Shenzhen attraverso la letteratura cinese", url: "/curated/2026-11-20-giacobbe-tre-regni-shenzhen-substack/", _source: "curated" },
-      { title: "A Second ‘China Shock’ Alarms Europe", url: "/curated/2026-12-14-smialek-ryckewaert-secondo-shock-cinese-nyt/", _source: "curated" }
+      { title: "A Second ‘China Shock’ Alarms Europe", url: "/curated/2026-12-14-smialek-ryckewaert-secondo-shock-cinese-nyt/", _source: "curated" },
+      { title: "Xi Jinping’s New World Order", url: "/curated/2021-12-09-economy-nuovo-ordine-xi-foreignaffairs/", _source: "curated" },
+      { title: "China’s New World Order: How Global Rupture Supercharged Xi Jinping’s Ambition", url: "/curated/2026-12-15-rudd-nuovo-ordine-cinese-foreignaffairs/", _source: "curated" }
     ]
   },
   {
@@ -4810,7 +4817,8 @@ module.exports = [
       { title: "He Wants AI Benchmarking To Be a Science, Not a Dark Art", url: "/curated/2026-10-16-pavlus-hardt-benchmark-quanta/", _source: "curated" },
       { title: "On Waymos and their safety record", url: "/curated/2026-11-18-dias-waymo-sicurezza-azhdarchid/", _source: "curated" },
       { title: "Informal Verification", url: "/curated/2026-11-22-gobel-verifica-informale/", _source: "curated" },
-      { title: "Technical notes: New York's 2025 grades 3–5 ELA scores", url: "/curated/2026-12-10-oster-punteggi-new-york-parentdata/", _source: "curated" }
+      { title: "Technical notes: New York's 2025 grades 3–5 ELA scores", url: "/curated/2026-12-10-oster-punteggi-new-york-parentdata/", _source: "curated" },
+      { title: "One AI or Many?", url: "/curated/1988-01-01-papert-una-ai-o-molte-daedalus/", _source: "curated" }
     ]
   },
   {
@@ -4894,7 +4902,8 @@ module.exports = [
     note: "Filosofo della scienza nato a Vienna (1902–1994), poi cittadino britannico e docente alla London School of Economics, autore della *Logik der Forschung* (1934, in inglese *The Logic of Scientific Discovery*, 1959), di *Congetture e confutazioni* (1963) e della *Società aperta e i suoi nemici* (1945). La sua mossa fondativa è un criterio di demarcazione: una teoria è scientifica se vieta qualcosa, cioè se esiste un'osservazione che la confuterebbe. Nessuna quantità di cigni bianchi dimostra la generalizzazione, un cigno nero la abbatte; e una teoria che sopravvive alle prove non è dimostrata, è soltanto non ancora confutata — Popper chiama questo corroborazione e nega che sia sostegno induttivo. Ne segue una preferenza controintuitiva per le congetture audaci: meglio una teoria improbabile e ricca di contenuto, perché vieta di più e quindi si espone di più. I suoi bersagli dichiarati erano la psicoanalisi e il marxismo storicista, apparati che spiegano ogni esito e non ne proibiscono nessuno. Nel sito arriva tardi e per una strada obliqua, ed è giusto dire perché: tutta la famiglia di strumenti che l'archivio usa in ingresso — il *not even wrong*, il test severo, la lettura del criti-hype — poggia sulla falsificabilità, e mancava l'antenato. La lettura che il sito adotta non è però devota, ed è quella di Deborah Mayo: Popper aveva il criterio giusto e non aveva il modo di farlo mordere, perché non ha mai fornito un resoconto di che cosa renda un test un *buon* test. Senza una misura della severità, la falsificabilità resta una parola d'ordine, e in pratica qualunque teoria può dirsi corroborata da qualunque prova le sia sopravvissuta. C'è infine un'appendice che riguarda l'altra metà dell'archivio: nella Positivismusstreit aperta a Tubinga nel 1961 Popper si trovò contro la scuola di Francoforte, con Habermas dall'altro lato, e l'accusa che muoveva è la stessa che qui si muove altrove — una critica totale della ragione rinuncia per costruzione a poter essere corretta.",
     articles: [
       { title: "Karl Popper", url: "/curated/2026-07-31-thornton-karl-popper-sep/", _source: "curated" },
-      { title: "Formal Verification is Not Verifiable", url: "/curated/2026-11-13-keles-verifica-formale-non-verificabile/", _source: "curated" }
+      { title: "Formal Verification is Not Verifiable", url: "/curated/2026-11-13-keles-verifica-formale-non-verificabile/", _source: "curated" },
+      { title: "The meaning of Margaret Mead", url: "/curated/2020-01-21-dresser-significato-margaret-mead-aeon/", _source: "curated" }
     ]
   },
   {
@@ -6348,7 +6357,8 @@ module.exports = [
       { title: "Can the AI boom make enough money to sustain itself?", url: "/curated/2026-11-12-economist-ricavi-boom-ai/", _source: "curated" },
       { title: "Et si l’IA était déjà devenue trop grosse pour échouer ?", url: "/curated/2026-11-19-moec-ai-troppo-grande-per-fallire-grandcontinent/", _source: "curated" },
       { title: "AI Questions", url: "/curated/2026-11-24-evans-ai-questions/", _source: "curated" },
-      { title: "AI's Unused Gigawatts", url: "/curated/2026-12-11-brooks-gigawatt-inutilizzati/", _source: "curated" }
+      { title: "AI's Unused Gigawatts", url: "/curated/2026-12-11-brooks-gigawatt-inutilizzati/", _source: "curated" },
+      { title: "L’épargne des Européens finance de plus en plus l’IA américaine", url: "/curated/2026-12-15-risparmio-europeo-ia-americana-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -6476,7 +6486,8 @@ module.exports = [
     note: "Conflitti politici combattuti su temi morali e identitari, come aborto, religione, genere e immigrazione, più che su interessi economici; l'espressione si diffonde negli Stati Uniti all'inizio degli anni Novanta. **Nel sito interessa il loro rapporto con l'economia: secondo Mazzonis funzionano quando danno un nome a un disagio materiale, e perdono presa quando quel disagio trova parole proprie.**",
     articles: [
       { title: "Le crociate delle culture wars non tirano più", url: "/curated/2026-11-05-mazzonis-culture-wars-midterm/", _source: "curated" },
-      { title: "As Grand Theft Auto VI breaks records, games journalism reinvents itself to survive", url: "/curated/2026-11-17-leake-giornalismo-videogiochi-gta-reuters/", _source: "curated" }
+      { title: "As Grand Theft Auto VI breaks records, games journalism reinvents itself to survive", url: "/curated/2026-11-17-leake-giornalismo-videogiochi-gta-reuters/", _source: "curated" },
+      { title: "The meaning of Margaret Mead", url: "/curated/2020-01-21-dresser-significato-margaret-mead-aeon/", _source: "curated" }
     ]
   },
   {
@@ -6983,7 +6994,8 @@ module.exports = [
       { title: "AWS re:Invent, Structural Security, Ergo", url: "/curated/2026-12-02-thompson-aws-sicurezza-strutturale-stratechery/", _source: "curated" },
       { title: "Some thoughts on AI and mathematics", url: "/curated/2026-12-01-maciver-ai-matematica/", _source: "curated" },
       { title: "With a Counterexample, Mathematicians Show That It’s an Unfair World", url: "/curated/2026-12-02-klarreich-divisione-equa-quanta/", _source: "curated" },
-      { title: "A Language For Nobody", url: "/curated/2026-12-13-ronacher-linguaggio-per-nessuno/", _source: "curated" }
+      { title: "A Language For Nobody", url: "/curated/2026-12-13-ronacher-linguaggio-per-nessuno/", _source: "curated" },
+      { title: "Penser à la main: l'école à l'épreuve de l'IA", url: "/curated/2026-12-15-carenini-pensare-a-mano-grandcontinent/", _source: "curated" }
     ]
   },
 
