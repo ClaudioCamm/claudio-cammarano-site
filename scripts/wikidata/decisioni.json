@@ -268,7 +268,8 @@
     "diluizione del mercato": "Nessun elemento del concetto; affine Q131562 (fair use), più largo (16/11/2026)",
     "AI come tecnologia normale": "Nessun elemento per «AI as Normal Technology» (cerca.sh, 22/11/2026); nessun affine annotato",
     "notizia sintetica": "Termine coniato da Adam Mendelsohn (Fortune, 2026); nessun elemento Wikidata.",
-    "reader-interest classification": "Nessun elemento: i risultati vicini sono reader-response criticism (Q1479773), che è teoria della ricezione letteraria."
+    "reader-interest classification": "Nessun elemento: i risultati vicini sono reader-response criticism (Q1479773), che è teoria della ricezione letteraria.",
+    "neo-sansimonismo": "Nessun elemento Wikidata; Q632032 è il sansimonismo storico, non il termine di Charbonnier (2025)."
   },
   "da_verificare": {},
   "geo": {
@@ -1135,6 +1136,13 @@
       "modo": "diretta",
       "paesi": [
         "Stati Uniti"
+      ]
+    },
+    "neo-sansimonismo": {
+      "modo": "diretta",
+      "paesi": [
+        "Stati Uniti",
+        "Francia"
       ]
     }
   },

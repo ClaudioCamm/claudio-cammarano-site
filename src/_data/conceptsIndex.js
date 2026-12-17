@@ -867,7 +867,8 @@ module.exports = [
       { title: "Reason is more than a tool", url: "/curated/2026-10-01-mudd-ragione-piu-di-uno-strumento-aeon/", _source: "curated" },
       { title: "Selon Mario Draghi l’Europe ne peut plus vivre sans croissance", url: "/curated/2026-10-01-draghi-tassi-li-decide-qualcun-altro-grandcontinent/", _source: "curated" },
       { title: "Le piège italien de la politique française", url: "/curated/2026-10-20-castellani-piege-italien-grandcontinent/", _source: "curated" },
-      { title: "On Waymos and their safety record", url: "/curated/2026-11-18-dias-waymo-sicurezza-azhdarchid/", _source: "curated" }
+      { title: "On Waymos and their safety record", url: "/curated/2026-11-18-dias-waymo-sicurezza-azhdarchid/", _source: "curated" },
+      { title: "La nouvelle technocratie: 2025, année du néo-saint-simonisme", url: "/curated/2025-12-18-charbonnier-neo-sansimonismo-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -2661,7 +2662,8 @@ module.exports = [
       { title: "The End of the Future", url: "/curated/2026-06-15-fp-end-of-the-future/", _source: "curated" },
       { title: "Ranks of Humanity", url: "/curated/2026-09-24-meaney-varouxakis-idea-occidente-lrb/", _source: "curated" },
       { title: "An Interview with Palantir CTO Shyam Sankar About the AI Religious War", url: "/curated/2026-10-29-thompson-sankar-palantir-stratechery/", _source: "curated" },
-      { title: "What It Took to Dismantle the Most Powerful Company in the World", url: "/curated/2026-08-28-dalrymple-compagnia-indie-big-tech-nyt/", _source: "curated" }
+      { title: "What It Took to Dismantle the Most Powerful Company in the World", url: "/curated/2026-08-28-dalrymple-compagnia-indie-big-tech-nyt/", _source: "curated" },
+      { title: "La nouvelle technocratie: 2025, année du néo-saint-simonisme", url: "/curated/2025-12-18-charbonnier-neo-sansimonismo-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -3493,7 +3495,8 @@ module.exports = [
       { title: "Nessuna tecnologia è innocua", url: "/writings/2026-05-20-nessuna-tecnologia-e-innocua/" },
       { title: "La colonizzazione del giudizio", url: "/curated/2026-06-12-corriere-colonizzazione-giudizio/", _source: "curated" },
       { title: "The End of the Future", url: "/curated/2026-06-15-fp-end-of-the-future/", _source: "curated" },
-      { title: "Ranks of Humanity", url: "/curated/2026-09-24-meaney-varouxakis-idea-occidente-lrb/", _source: "curated" }
+      { title: "Ranks of Humanity", url: "/curated/2026-09-24-meaney-varouxakis-idea-occidente-lrb/", _source: "curated" },
+      { title: "La nouvelle technocratie: 2025, année du néo-saint-simonisme", url: "/curated/2025-12-18-charbonnier-neo-sansimonismo-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -4254,7 +4257,8 @@ module.exports = [
       { title: "Pacing the Frontier", url: "/curated/2026-07-28-pacing-the-frontier-lettera/", _source: "curated" },
       { title: "The AI That Hacked Its Way Out and the Hype That Followed It", url: "/curated/2026-07-29-klonick-fuga-e-clamore-lawfare/", _source: "curated" },
       { title: "AI’s Real Gift to Science", url: "/curated/2026-10-04-kiros-ai-real-gift-science-atlantic/", _source: "curated" },
-      { title: "AI's Unused Gigawatts", url: "/curated/2026-12-11-brooks-gigawatt-inutilizzati/", _source: "curated" }
+      { title: "AI's Unused Gigawatts", url: "/curated/2026-12-11-brooks-gigawatt-inutilizzati/", _source: "curated" },
+      { title: "Think the unthinkable and nationalise AI", url: "/curated/2026-12-17-roach-nazionalizzare-ai-ft/", _source: "curated" }
     ]
   },
   {
@@ -6358,7 +6362,8 @@ module.exports = [
       { title: "Et si l’IA était déjà devenue trop grosse pour échouer ?", url: "/curated/2026-11-19-moec-ai-troppo-grande-per-fallire-grandcontinent/", _source: "curated" },
       { title: "AI Questions", url: "/curated/2026-11-24-evans-ai-questions/", _source: "curated" },
       { title: "AI's Unused Gigawatts", url: "/curated/2026-12-11-brooks-gigawatt-inutilizzati/", _source: "curated" },
-      { title: "L’épargne des Européens finance de plus en plus l’IA américaine", url: "/curated/2026-12-15-risparmio-europeo-ia-americana-grandcontinent/", _source: "curated" }
+      { title: "L’épargne des Européens finance de plus en plus l’IA américaine", url: "/curated/2026-12-15-risparmio-europeo-ia-americana-grandcontinent/", _source: "curated" },
+      { title: "Think the unthinkable and nationalise AI", url: "/curated/2026-12-17-roach-nazionalizzare-ai-ft/", _source: "curated" }
     ]
   },
   {
@@ -7410,6 +7415,21 @@ module.exports = [
     articles: [
       { title: "Success in books: a big data approach to bestsellers", url: "/curated/2018-04-06-yucesoy-barabasi-bestseller-epjds/", _source: "curated" },
       { title: "Success in books: predicting book sales before publication", url: "/curated/2019-10-17-wang-barabasi-previsione-vendite-epjds/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "neo-sansimonismo",
+    type: "teoria",
+    geo: { modo: "diretta", paesi: ["Stati Uniti", "Francia"] },
+    note: "Termine proposto dal filosofo Pierre Charbonnier sul Grand Continent nel dicembre 2025 per tre libri americani di quell'anno: The Technological Republic di Alex Karp, Abundance di Ezra Klein e Derek Thompson, Breakneck di Dan Wang. Riprende la parabola con cui Henri de Saint-Simon, nel 1819, separava le élite produttive da quelle parassitarie. La variante che interessa è quella in cui l'efficacia tecnica diventa un argomento di legittimità politica: attraversa gli schieramenti e si presenta come rimedio a una democrazia giudicata lenta. La domanda che la voce tiene aperta è chi stabilisca il contenuto di quell'efficacia, che può essere la sicurezza nazionale, le abitazioni, i data center o il clima.",
+    revisione: { data: "2026-12-17", pezzi: 1, writings: 0, catene: 0 },
+    related: [
+      { name: "paradigma tecnocratico", why: "È la stessa fiducia nella tecnica come criterio di governo, qui letta come ideologia politica trasversale." },
+      { name: "Karp, Alexander", why: "È l'autore di The Technological Republic, uno dei tre libri da cui Charbonnier ricava il termine." }
+    ],
+    articles: [
+      { title: "La nouvelle technocratie: 2025, année du néo-saint-simonisme", url: "/curated/2025-12-18-charbonnier-neo-sansimonismo-grandcontinent/", _source: "curated" }
     ]
   }
 
