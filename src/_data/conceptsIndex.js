@@ -1203,7 +1203,8 @@ module.exports = [
       { title: "Don't let AI kill the author", url: "/curated/2026-09-24-economist-dont-let-ai-kill-the-author/", _source: "curated" },
       { title: "Kids outlearn AI—and we still don't know why", url: "/curated/2026-08-24-cutts-divario-efficienza-dati-mit-techreview/", _source: "curated" },
       { title: "In Fighting for Every Black Child, Did I Betray My Own?", url: "/curated/2026-09-20-hannah-jones-segregazione-scolastica-nyt/", _source: "curated" },
-      { title: "Attribution and factuality in Search generative AI features", url: "/curated/2026-11-24-google-attribuzione-fattualita-ai-search/", _source: "curated" }
+      { title: "Attribution and factuality in Search generative AI features", url: "/curated/2026-11-24-google-attribuzione-fattualita-ai-search/", _source: "curated" },
+      { title: "Claude Conjectures", url: "/curated/2026-12-17-anthropic-claude-conjectures/", _source: "curated" }
     ]
   },
   {
@@ -1444,7 +1445,8 @@ module.exports = [
       { title: "Generative AI floods and dilutes the market for books", url: "/curated/2026-08-03-chakrabarty-ginsburg-diluizione-mercato-libri-arxiv/", _source: "curated" },
       { title: "The Part About the Machines", url: "/curated/2026-11-17-tipismana-urbano-romanzo-ai-pointmag/", _source: "curated" },
       { title: "How an Obscure Gothic Novel Made a Tiny Alabama Town Famous. In Europe.", url: "/curated/2026-11-28-gee-blackwater-mcdowell-europa-nyt/", _source: "curated" },
-      { title: "Vampires Are So Yesterday. Today’s Lust Object May Be a Doorknob.", url: "/curated/2026-12-02-wu-romance-oggetti-senzienti-nyt/", _source: "curated" }
+      { title: "Vampires Are So Yesterday. Today’s Lust Object May Be a Doorknob.", url: "/curated/2026-12-02-wu-romance-oggetti-senzienti-nyt/", _source: "curated" },
+      { title: "La fabrique du mythe Kissinger", url: "/curated/2026-12-17-keys-mito-kissinger-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -1454,7 +1456,8 @@ module.exports = [
     sameAs: ["https://www.wikidata.org/wiki/Q254217", "https://it.wikipedia.org/wiki/Memoria_collettiva"],
     note: "Nel sito è il terreno di scontro politico attivato dalla digitalizzazione delle schede di iscrizione al NSDAP da parte di Der Spiegel: la domanda aperta è se la sensibilizzazione di massa su un passato totalitario non avrebbe più valore se resa universale invece che dietro paywall, soprattutto mentre forze come l'AfD ne contestano la rilevanza.",
     articles: [
-      { title: "NSDAP-Archiv: Finden Sie heraus, was Ihre Familie unter Hitler getan hat", url: "/curated/2026-05-07-spiegel-nsdap-archiv/", _source: "curated" }
+      { title: "NSDAP-Archiv: Finden Sie heraus, was Ihre Familie unter Hitler getan hat", url: "/curated/2026-05-07-spiegel-nsdap-archiv/", _source: "curated" },
+      { title: "La fabrique du mythe Kissinger", url: "/curated/2026-12-17-keys-mito-kissinger-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -1493,7 +1496,8 @@ module.exports = [
       { title: "The Kremlin is shutting down Russia’s last free newspaper", url: "/curated/2026-10-29-economist-novaya-gazeta-chiude/", _source: "curated" },
       { title: "A New Kind of Foreign Agent", url: "/curated/2026-11-11-feldman-agenti-stranieri-ai-cinese-foreignaffairs/", _source: "curated" },
       { title: "From shield to sword: Europe’s offensive strategy for the hybrid age", url: "/curated/2026-03-06-ecfr-dallo-scudo-alla-spada/", _source: "curated" },
-      { title: "Exclusive: Kremlin ties found behind Europe's anti-rearmament protests, report shows", url: "/curated/2026-12-10-fornusek-rushton-reti-russe-proteste-kyivindependent/", _source: "curated" }
+      { title: "Exclusive: Kremlin ties found behind Europe's anti-rearmament protests, report shows", url: "/curated/2026-12-10-fornusek-rushton-reti-russe-proteste-kyivindependent/", _source: "curated" },
+      { title: "La fabrique du mythe Kissinger", url: "/curated/2026-12-17-keys-mito-kissinger-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -2198,7 +2202,9 @@ module.exports = [
       { title: "How I used a swarm of AI agents to create a site contextualising Italy’s crime numbers", url: "/curated/2026-12-08-ottaviani-sciame-agenti-atlante-reuters/", _source: "curated" },
       { title: "GEO in 2026: What's changed, what still works", url: "/curated/2026-12-09-madhavan-geo-2026-microsoft/", _source: "curated" },
       { title: "Why Does AI Recommend Different Brands In Different Languages?", url: "/curated/2026-12-09-moaiandin-marche-lingue-ai-sej/", _source: "curated" },
-      { title: "Penser à la main: l'école à l'épreuve de l'IA", url: "/curated/2026-12-15-carenini-pensare-a-mano-grandcontinent/", _source: "curated" }
+      { title: "Penser à la main: l'école à l'épreuve de l'IA", url: "/curated/2026-12-15-carenini-pensare-a-mano-grandcontinent/", _source: "curated" },
+      { title: "What the maths problems AI can’t solve reveal about the limits of knowledge", url: "/curated/2026-12-14-brooks-limiti-matematica-ai-newscientist/", _source: "curated" },
+      { title: "Claude Conjectures", url: "/curated/2026-12-17-anthropic-claude-conjectures/", _source: "curated" }
     ]
   },
   {
@@ -4200,7 +4206,8 @@ module.exports = [
       { title: "Jensen Huang's Affair, The Culper Report, Huang's Righteousness", url: "/curated/2026-11-09-thompson-huang-culper-presunzione-stratechery/", _source: "curated" },
       { title: "The Jensen Huang Story Gets Worse, Washington vs. New York, Silicon Valley", url: "/curated/2026-11-10-thompson-huang-tre-citta-stratechery/", _source: "curated" },
       { title: "I profeti del codice", url: "/curated/2026-10-20-garcia-carbajo-profeti-del-codice-sole24ore/", _source: "curated" },
-      { title: "Jensen Huang and the end of the 'lol nothing matters' era of American politics", url: "/curated/2026-11-12-newton-huang-culto-fondatore-platformer/", _source: "curated" }
+      { title: "Jensen Huang and the end of the 'lol nothing matters' era of American politics", url: "/curated/2026-11-12-newton-huang-culto-fondatore-platformer/", _source: "curated" },
+      { title: "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules", url: "/curated/2026-12-17-lipton-campagna-influenza-nvidia-nyt/", _source: "curated" }
     ]
   },
   {
@@ -4234,7 +4241,8 @@ module.exports = [
       { title: "AI Questions", url: "/curated/2026-11-24-evans-ai-questions/", _source: "curated" },
       { title: "La vraie idéologie de la Silicon Valley est l’impunité de ses rois", url: "/curated/2026-11-24-farrell-impunita-silicon-valley-grandcontinent/", _source: "curated" },
       { title: "The Real Nvidia Scandal", url: "/curated/2026-11-24-kilcrease-chilukuri-scandalo-nvidia-foreignaffairs/", _source: "curated" },
-      { title: "The Individual Exception", url: "/curated/2026-11-24-thompson-eccezione-individuale-stratechery/", _source: "curated" }
+      { title: "The Individual Exception", url: "/curated/2026-11-24-thompson-eccezione-individuale-stratechery/", _source: "curated" },
+      { title: "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules", url: "/curated/2026-12-17-lipton-campagna-influenza-nvidia-nyt/", _source: "curated" }
     ]
   },
   {
@@ -4281,7 +4289,8 @@ module.exports = [
       { title: "The End of the Foundation Model Era: Open-Weight Models, Sovereign AI, and Inference as Infrastructure", url: "/curated/2026-03-09-grogan-pesi-aperti-sovranita-ai/", _source: "curated" },
       { title: "The right balance: how to fix European Union artificial intelligence regulation", url: "/curated/2026-06-11-mariniello-ai-act-costi-conformita-bruegel/", _source: "curated" },
       { title: "Why open-weight models are crucial for American AI leadership", url: "/curated/2026-08-10-villasenor-pesi-aperti-leadership-brookings/", _source: "curated" },
-      { title: "Open Weights, Closed Ranks: The AI Manifesto War", url: "/curated/2026-08-12-zuniga-pesi-aperti-manifesti-icle/", _source: "curated" }
+      { title: "Open Weights, Closed Ranks: The AI Manifesto War", url: "/curated/2026-08-12-zuniga-pesi-aperti-manifesti-icle/", _source: "curated" },
+      { title: "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules", url: "/curated/2026-12-17-lipton-campagna-influenza-nvidia-nyt/", _source: "curated" }
     ]
   },
   {
@@ -5868,7 +5877,8 @@ module.exports = [
       { title: "La differenza fra Claude e le mie gatte", url: "/writings/2026-04-30-la-differenza-fra-claude-e-le-mie-gatte/" },
       { title: "What If We Can Never Trust A.I.?", url: "/curated/2026-08-01-rothman-trust-ai-newyorker/", _source: "curated" },
       { title: "The Climate Crisis Is Bigger Than Your Footprint", url: "/curated/2026-08-31-stokes-carbon-footprint-bp-mitpress/", _source: "curated" },
-      { title: "Is ‘Attention’ the Essence of Intelligence?", url: "/curated/2026-10-12-wolchover-attention-intelligenza-quanta/", _source: "curated" }
+      { title: "Is ‘Attention’ the Essence of Intelligence?", url: "/curated/2026-10-12-wolchover-attention-intelligenza-quanta/", _source: "curated" },
+      { title: "Claude Conjectures", url: "/curated/2026-12-17-anthropic-claude-conjectures/", _source: "curated" }
     ]
   },
   {
@@ -6569,7 +6579,8 @@ module.exports = [
       { title: "Giornali, dopo i nuovi editori la sfida dei ricavi", url: "/curated/2026-10-24-gambaro-quotidiani-ricavi-mediatrends/", _source: "curated" },
       { title: "The Kyiv Independent confronts journalism in times of war", url: "/curated/2026-11-15-ourdan-kyiv-independent-lemonde/", _source: "curated" },
       { title: "Meet the first-ever senior editor of talent partnerships at The Guardian U.S.", url: "/curated/2026-11-30-scire-guardian-talent-partnerships-niemanlab/", _source: "curated" },
-      { title: "Journalism escapes the AI subsidy trap", url: "/curated/2026-12-03-grut-trappola-sussidi-ai-niemanlab/", _source: "curated" }
+      { title: "Journalism escapes the AI subsidy trap", url: "/curated/2026-12-03-grut-trappola-sussidi-ai-niemanlab/", _source: "curated" },
+      { title: "La fabrique du mythe Kissinger", url: "/curated/2026-12-17-keys-mito-kissinger-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -7000,7 +7011,8 @@ module.exports = [
       { title: "Some thoughts on AI and mathematics", url: "/curated/2026-12-01-maciver-ai-matematica/", _source: "curated" },
       { title: "With a Counterexample, Mathematicians Show That It’s an Unfair World", url: "/curated/2026-12-02-klarreich-divisione-equa-quanta/", _source: "curated" },
       { title: "A Language For Nobody", url: "/curated/2026-12-13-ronacher-linguaggio-per-nessuno/", _source: "curated" },
-      { title: "Penser à la main: l'école à l'épreuve de l'IA", url: "/curated/2026-12-15-carenini-pensare-a-mano-grandcontinent/", _source: "curated" }
+      { title: "Penser à la main: l'école à l'épreuve de l'IA", url: "/curated/2026-12-15-carenini-pensare-a-mano-grandcontinent/", _source: "curated" },
+      { title: "What the maths problems AI can’t solve reveal about the limits of knowledge", url: "/curated/2026-12-14-brooks-limiti-matematica-ai-newscientist/", _source: "curated" }
     ]
   },
 
@@ -7154,7 +7166,8 @@ module.exports = [
     articles: [
       { title: "How much misinformation do people actually see?", url: "/curated/2026-11-24-altay-hitz-prevalenza-disinformazione/", _source: "curated" },
       { title: "The greatest threat to truth isn’t AI or fake news. It’s synthetic news", url: "/curated/2026-11-29-mendelsohn-notizie-sintetiche-fortune/", _source: "curated" },
-      { title: "From shield to sword: Europe’s offensive strategy for the hybrid age", url: "/curated/2026-03-06-ecfr-dallo-scudo-alla-spada/", _source: "curated" }
+      { title: "From shield to sword: Europe’s offensive strategy for the hybrid age", url: "/curated/2026-03-06-ecfr-dallo-scudo-alla-spada/", _source: "curated" },
+      { title: "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules", url: "/curated/2026-12-17-lipton-campagna-influenza-nvidia-nyt/", _source: "curated" }
     ]
   },
 
@@ -7371,7 +7384,8 @@ module.exports = [
     ],
     note: "Fenomeno descritto da Randall Collins nel 1979 in The Credential Society per gli Stati Uniti, e indicato da allora con questo nome: quando i titoli di studio si moltiplicano, il loro valore sul mercato del lavoro scende. Jean-Claude Passeron, nel 1982 sulla Revue française de sociologie, prese sul serio l'analogia economica e ne verificò la tenuta. **Il valore di un titolo lo fissano il mercato del lavoro e il capitale sociale di chi lo presenta, e chi lo rilascia non può controllarlo.** La domanda che la voce tiene aperta è che cosa resti di quel valore quando l'AI rende disponibili a basso costo molte delle competenze che i titoli certificano.",
     articles: [
-      { title: "Le vrai paradoxe des sociétés diplômées", url: "/curated/2026-12-06-fabiani-passeron-inflazione-diplomi-grandcontinent/", _source: "curated" }
+      { title: "Le vrai paradoxe des sociétés diplômées", url: "/curated/2026-12-06-fabiani-passeron-inflazione-diplomi-grandcontinent/", _source: "curated" },
+      { title: "They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’", url: "/curated/2026-12-15-gorelick-vibeschooling-nyt/", _source: "curated" }
     ]
   },
 
@@ -7430,6 +7444,45 @@ module.exports = [
     ],
     articles: [
       { title: "La nouvelle technocratie: 2025, année du néo-saint-simonisme", url: "/curated/2025-12-18-charbonnier-neo-sansimonismo-grandcontinent/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "metafora concettuale",
+    type: "teoria",
+    geo: { modo: "diretta", paesi: ["Stati Uniti"] },
+    sameAs: ["https://www.wikidata.org/wiki/Q2633818"],
+    note: "Teoria formulata dal linguista George Lakoff e dal filosofo Mark Johnson in Metaphors We Live By (1980; in italiano Metafora e vita quotidiana): la metafora è un modo di pensare prima che una figura retorica, e struttura un dominio di esperienza nei termini di un altro, come quando si dice che una discussione è una guerra. La variante che interessa è quella in cui la metafora serve da strumento di orientamento davanti a ciò che cambia troppo in fretta per avere già concetti propri. Ogni metafora mette in luce alcuni aspetti e ne nasconde altri: sbaglia per costruzione, eppure permette di muoversi. La domanda che la voce tiene aperta è quali metafore, fra quelle depositate nel capitale semantico di ciascuno, reggano davanti all'intelligenza artificiale e quali la deformino.",
+    revisione: { data: "2026-12-18", pezzi: 1, writings: 0, catene: 0 },
+    related: [
+      { name: "Metaphors We Live By", why: "È il libro del 1980 in cui Lakoff e Johnson formulano la teoria." },
+      { name: "capitale semantico", why: "Le metafore disponibili a ciascuno sono una parte del capitale semantico con cui si interpreta il nuovo." },
+      { name: "embodied mind", why: "Lakoff e Johnson radicano le metafore nell'esperienza corporea, in dialogo con la tesi della mente incarnata." }
+    ],
+    articles: [
+      { title: "Claude Conjectures", url: "/curated/2026-12-17-anthropic-claude-conjectures/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "Philosophy in the Flesh",
+    type: "testo",
+    geo: { modo: "diretta", paesi: ["Stati Uniti"] },
+    sameAs: ["https://www.wikidata.org/wiki/Q21490883"],
+    related: [
+      { name: "Metaphors We Live By", why: "Ne è il seguito, e porta la teoria della metafora concettuale dal linguaggio quotidiano alla filosofia." },
+      { name: "metafora concettuale", why: "È il libro in cui la teoria diventa un programma filosofico." },
+      { name: "embodied mind", why: "Dichiara nel sottotitolo la tesi della mente incarnata." }
+    ],
+    note: "Libro di George Lakoff e Mark Johnson (1999), sottotitolo The Embodied Mind and Its Challenge to Western Thought. Diciannove anni dopo Metaphors We Live By ne trae le conseguenze per la filosofia. La mente è incarnata, gran parte del pensiero è inconscio, e i concetti astratti sono in larga misura metaforici. Ne viene una revisione dei grandi temi della tradizione occidentale, dal tempo alla causalità, dalla mente alla morale, letti attraverso le metafore che li reggono. **La ragione non è disincarnata: nasce dal corpo e dal cervello, e con loro dalle metafore che li traducono in concetti.**",
+    citation: "LAKOFF, George e Mark Johnson, <em>Philosophy in the Flesh: The Embodied Mind and Its Challenge to Western Thought</em>, New York, Basic Books, 1999.",
+    articles: [
+      { title: "La differenza fra Claude e le mie gatte", url: "/writings/2026-04-30-la-differenza-fra-claude-e-le-mie-gatte/" },
+      { title: "The mind does not exist", url: "/curated/2021-08-30-gough-no-mind-aeon/", _source: "curated" },
+      { title: "Deskilling the body", url: "/curated/2026-10-13-challenger-deskilling-the-body-aeon/", _source: "curated" },
+      { title: "L’intelligence artificielle nous oblige-t-elle à repenser notre animalité ?", url: "/curated/2026-10-31-descola-ia-animalita-grandcontinent/", _source: "curated" },
+      { title: "Why AI and Consciousness May Never Meet", url: "/curated/2026-11-12-weinberger-coscienza-corpo-mitpress/", _source: "curated" },
+      { title: "Claude Conjectures", url: "/curated/2026-12-17-anthropic-claude-conjectures/", _source: "curated" }
     ]
   }
 

@@ -209,7 +209,9 @@
     "inflazione dei titoli di studio": "Q4671276",
     "Metzinger, Thomas": "Q67007",
     "attaccamento preferenziale": "Q7239828",
-    "Barabási, Albert-László": "Q725467"
+    "Barabási, Albert-László": "Q725467",
+    "metafora concettuale": "Q2633818",
+    "Philosophy in the Flesh": "Q21490883"
   },
   "nessun_qid": {
     "cosmotecnica": "Solo il libro di Yuk Hui ha un elemento: il concetto eredita la geografia dal teorico.",
@@ -1143,6 +1145,18 @@
       "paesi": [
         "Stati Uniti",
         "Francia"
+      ]
+    },
+    "metafora concettuale": {
+      "modo": "diretta",
+      "paesi": [
+        "Stati Uniti"
+      ]
+    },
+    "Philosophy in the Flesh": {
+      "modo": "diretta",
+      "paesi": [
+        "Stati Uniti"
       ]
     }
   },
