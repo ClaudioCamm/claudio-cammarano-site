@@ -8,28 +8,28 @@
       "catene": 27
     },
     "Geopolitica": {
-      "data": "2026-11-13",
-      "pezzi": 76,
+      "data": "2026-12-18",
+      "pezzi": 109,
       "writings": 7,
-      "catene": 10
+      "catene": 13
     },
     "Economia": {
-      "data": "2026-11-13",
-      "pezzi": 73,
+      "data": "2026-12-18",
+      "pezzi": 115,
       "writings": 0,
-      "catene": 5
+      "catene": 9
     },
     "Media": {
-      "data": "2026-11-13",
-      "pezzi": 69,
+      "data": "2026-12-18",
+      "pezzi": 96,
       "writings": 0,
-      "catene": 6
+      "catene": 9
     },
     "Politica": {
-      "data": "2026-11-13",
-      "pezzi": 68,
+      "data": "2026-12-18",
+      "pezzi": 90,
       "writings": 2,
-      "catene": 3
+      "catene": 5
     },
     "Cultura": {
       "data": "2026-11-13",
@@ -56,16 +56,16 @@
       "catene": 8
     },
     "Scienza": {
-      "data": "2026-11-13",
-      "pezzi": 41,
-      "writings": 0,
-      "catene": 4
-    },
-    "Tecnologia": {
-      "data": "2026-11-13",
+      "data": "2026-12-18",
       "pezzi": 65,
       "writings": 0,
-      "catene": 0
+      "catene": 5
+    },
+    "Tecnologia": {
+      "data": "2026-12-18",
+      "pezzi": 93,
+      "writings": 0,
+      "catene": 1
     },
     "Giornalismo": {
       "data": "2026-12-07",
@@ -98,8 +98,8 @@
       "catene": 1
     },
     "Sicurezza": {
-      "data": "2026-11-13",
-      "pezzi": 19,
+      "data": "2026-12-18",
+      "pezzi": 30,
       "writings": 0,
       "catene": 0
     },
@@ -194,8 +194,8 @@
       "catene": 0
     },
     "Statistica": {
-      "data": "2026-11-13",
-      "pezzi": 21,
+      "data": "2026-12-18",
+      "pezzi": 33,
       "writings": 0,
       "catene": 1
     },
@@ -238,7 +238,7 @@
   },
   "temi": {
     "Epistemologia & AI": {
-      "data": "2026-11-13"
+      "data": "2026-12-18"
     },
     "Geopolitica & potere": {
       "data": "2026-11-13"
