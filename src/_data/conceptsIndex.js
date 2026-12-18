@@ -869,7 +869,8 @@ module.exports = [
       { title: "Selon Mario Draghi l’Europe ne peut plus vivre sans croissance", url: "/curated/2026-10-01-draghi-tassi-li-decide-qualcun-altro-grandcontinent/", _source: "curated" },
       { title: "Le piège italien de la politique française", url: "/curated/2026-10-20-castellani-piege-italien-grandcontinent/", _source: "curated" },
       { title: "On Waymos and their safety record", url: "/curated/2026-11-18-dias-waymo-sicurezza-azhdarchid/", _source: "curated" },
-      { title: "La nouvelle technocratie: 2025, année du néo-saint-simonisme", url: "/curated/2025-12-18-charbonnier-neo-sansimonismo-grandcontinent/", _source: "curated" }
+      { title: "La nouvelle technocratie: 2025, année du néo-saint-simonisme", url: "/curated/2025-12-18-charbonnier-neo-sansimonismo-grandcontinent/", _source: "curated" },
+      { title: "What St. Ignatius would say about A.I. in the classroom: Friction is not a bug", url: "/curated/2026-12-16-monteiro-attrito-formativo-america/", _source: "curated" }
     ]
   },
   {
@@ -1447,7 +1448,8 @@ module.exports = [
       { title: "The Part About the Machines", url: "/curated/2026-11-17-tipismana-urbano-romanzo-ai-pointmag/", _source: "curated" },
       { title: "How an Obscure Gothic Novel Made a Tiny Alabama Town Famous. In Europe.", url: "/curated/2026-11-28-gee-blackwater-mcdowell-europa-nyt/", _source: "curated" },
       { title: "Vampires Are So Yesterday. Today’s Lust Object May Be a Doorknob.", url: "/curated/2026-12-02-wu-romance-oggetti-senzienti-nyt/", _source: "curated" },
-      { title: "La fabrique du mythe Kissinger", url: "/curated/2026-12-17-keys-mito-kissinger-grandcontinent/", _source: "curated" }
+      { title: "La fabrique du mythe Kissinger", url: "/curated/2026-12-17-keys-mito-kissinger-grandcontinent/", _source: "curated" },
+      { title: "Publishing boss Joanna Prior: books are ‘ridiculously resilient’", url: "/curated/2026-12-18-jacobs-prior-pan-macmillan-ft/", _source: "curated" }
     ]
   },
   {
@@ -2035,7 +2037,8 @@ module.exports = [
       { title: "Hugo Duminil-Copin, de l'autre côté de la machine", url: "/curated/2026-11-14-duminil-copin-matematica-macchina-grandcontinent/", _source: "curated" },
       { title: "What does it mean to understand what we built?", url: "/curated/2026-11-16-brooker-capire-cosa-abbiamo-costruito/", _source: "curated" },
       { title: "AI may have solved math’s greatest mystery. Can humans understand the answer?", url: "/curated/2026-11-20-savitsky-riemann-claude-science/", _source: "curated" },
-      { title: "Comment penser dans un monde qui pense pour nous ?", url: "/curated/2026-12-05-magnin-changeux-pensare-macchina-grandcontinent/", _source: "curated" }
+      { title: "Comment penser dans un monde qui pense pour nous ?", url: "/curated/2026-12-05-magnin-changeux-pensare-macchina-grandcontinent/", _source: "curated" },
+      { title: "What St. Ignatius would say about A.I. in the classroom: Friction is not a bug", url: "/curated/2026-12-16-monteiro-attrito-formativo-america/", _source: "curated" }
     ]
   },
   {
@@ -3185,7 +3188,8 @@ module.exports = [
       { title: "America is snatching many of Europe’s best founders", url: "/curated/2026-11-29-economist-fondatori-europei-america/", _source: "curated" },
       { title: "America’s Bad Bargain in Venezuela", url: "/curated/2026-11-20-corrales-venezuela-rendita-foreignaffairs/", _source: "curated" },
       { title: "The Right Way to Wield American Power", url: "/curated/2026-12-08-khanna-buon-vicinato-trattato-ai-foreignaffairs/", _source: "curated" },
-      { title: "China’s New World Order: How Global Rupture Supercharged Xi Jinping’s Ambition", url: "/curated/2026-12-15-rudd-nuovo-ordine-cinese-foreignaffairs/", _source: "curated" }
+      { title: "China’s New World Order: How Global Rupture Supercharged Xi Jinping’s Ambition", url: "/curated/2026-12-15-rudd-nuovo-ordine-cinese-foreignaffairs/", _source: "curated" },
+      { title: "Caught in the Corridor: Angola, Europe and America", url: "/curated/2025-12-18-vines-corridoio-lobito-ecfr/", _source: "curated" }
     ]
   },
   {
@@ -3221,7 +3225,8 @@ module.exports = [
       { title: "From shield to sword: Europe’s offensive strategy for the hybrid age", url: "/curated/2026-03-06-ecfr-dallo-scudo-alla-spada/", _source: "curated" },
       { title: "Exclusive: Kremlin ties found behind Europe's anti-rearmament protests, report shows", url: "/curated/2026-12-10-fornusek-rushton-reti-russe-proteste-kyivindependent/", _source: "curated" },
       { title: "A Second ‘China Shock’ Alarms Europe", url: "/curated/2026-12-14-smialek-ryckewaert-secondo-shock-cinese-nyt/", _source: "curated" },
-      { title: "L’épargne des Européens finance de plus en plus l’IA américaine", url: "/curated/2026-12-15-risparmio-europeo-ia-americana-grandcontinent/", _source: "curated" }
+      { title: "L’épargne des Européens finance de plus en plus l’IA américaine", url: "/curated/2026-12-15-risparmio-europeo-ia-americana-grandcontinent/", _source: "curated" },
+      { title: "Caught in the Corridor: Angola, Europe and America", url: "/curated/2025-12-18-vines-corridoio-lobito-ecfr/", _source: "curated" }
     ]
   },
   {
@@ -3306,7 +3311,8 @@ module.exports = [
       { title: "Il nuovo banchetto dei Tre Regni: leggere il vertice di Shenzhen attraverso la letteratura cinese", url: "/curated/2026-11-20-giacobbe-tre-regni-shenzhen-substack/", _source: "curated" },
       { title: "A Second ‘China Shock’ Alarms Europe", url: "/curated/2026-12-14-smialek-ryckewaert-secondo-shock-cinese-nyt/", _source: "curated" },
       { title: "Xi Jinping’s New World Order", url: "/curated/2021-12-09-economy-nuovo-ordine-xi-foreignaffairs/", _source: "curated" },
-      { title: "China’s New World Order: How Global Rupture Supercharged Xi Jinping’s Ambition", url: "/curated/2026-12-15-rudd-nuovo-ordine-cinese-foreignaffairs/", _source: "curated" }
+      { title: "China’s New World Order: How Global Rupture Supercharged Xi Jinping’s Ambition", url: "/curated/2026-12-15-rudd-nuovo-ordine-cinese-foreignaffairs/", _source: "curated" },
+      { title: "Caught in the Corridor: Angola, Europe and America", url: "/curated/2025-12-18-vines-corridoio-lobito-ecfr/", _source: "curated" }
     ]
   },
   {
@@ -6097,7 +6103,8 @@ module.exports = [
     sameAs: ["https://www.wikidata.org/wiki/Q258"],
     note: "Stato dell'Africa australe uscito dall'apartheid nel 1994. **Nel sito entra con una musica un tempo di lotta, da Miriam Makeba a Hugh Masekela, oggi associata alla nuova borghesia nera e all'amapiano.**",
     articles: [
-      { title: "To understand African politics, just listen to the music", url: "/curated/2026-10-29-economist-musica-politica-africa/", _source: "curated" }
+      { title: "To understand African politics, just listen to the music", url: "/curated/2026-10-29-economist-musica-politica-africa/", _source: "curated" },
+      { title: "Caught in the Corridor: Angola, Europe and America", url: "/curated/2025-12-18-vines-corridoio-lobito-ecfr/", _source: "curated" }
     ]
   },
   {
@@ -6148,7 +6155,8 @@ module.exports = [
     note: "Stato dell'Africa australe, fra i maggiori produttori di rame. **Nel sito entra con il rapper Pilato, che nel 2017 guidò una marcia contro la corruzione davanti al parlamento, e fra i pochi paesi che incassano dalla corsa americana e cinese ai minerali critici.**",
     articles: [
       { title: "The countries making a fortune from the US-China rivalry", url: "/curated/2026-10-29-economist-minerali-critici-rivalita/", _source: "curated" },
-      { title: "To understand African politics, just listen to the music", url: "/curated/2026-10-29-economist-musica-politica-africa/", _source: "curated" }
+      { title: "To understand African politics, just listen to the music", url: "/curated/2026-10-29-economist-musica-politica-africa/", _source: "curated" },
+      { title: "Caught in the Corridor: Angola, Europe and America", url: "/curated/2025-12-18-vines-corridoio-lobito-ecfr/", _source: "curated" }
     ]
   },
   {
@@ -6178,7 +6186,8 @@ module.exports = [
     sameAs: ["https://www.wikidata.org/wiki/Q916"],
     note: "Stato dell'Africa australe, il cui PIL quasi raddoppiò con il petrolio fra il 2002 e il 2008. **Nel sito entra con il rapper Luaty Beirão, incarcerato nel 2016 con l'accusa di preparare una ribellione.**",
     articles: [
-      { title: "To understand African politics, just listen to the music", url: "/curated/2026-10-29-economist-musica-politica-africa/", _source: "curated" }
+      { title: "To understand African politics, just listen to the music", url: "/curated/2026-10-29-economist-musica-politica-africa/", _source: "curated" },
+      { title: "Caught in the Corridor: Angola, Europe and America", url: "/curated/2025-12-18-vines-corridoio-lobito-ecfr/", _source: "curated" }
     ]
   },
   {
@@ -6968,7 +6977,8 @@ module.exports = [
     related: [],
     note: "Eccezione del diritto d'autore statunitense, codificata nel 1976, che consente di usare opere protette senza permesso a certe condizioni, valutate su quattro fattori, fra cui l'effetto sul mercato dell'opera originale. Il fattore che l'archivio segue è proprio l'ultimo: con l'addestramento dei modelli il danno di mercato non è più una copia che sostituisce l'originale, ma una massa di opere nuove che lo affollano. **La domanda che la voce tiene aperta è se una regola pensata per le copie possa misurare un danno prodotto dall'abbondanza.**",
     articles: [
-      { title: "Generative AI floods and dilutes the market for books", url: "/curated/2026-08-03-chakrabarty-ginsburg-diluizione-mercato-libri-arxiv/", _source: "curated" }
+      { title: "Generative AI floods and dilutes the market for books", url: "/curated/2026-08-03-chakrabarty-ginsburg-diluizione-mercato-libri-arxiv/", _source: "curated" },
+      { title: "Publishing boss Joanna Prior: books are ‘ridiculously resilient’", url: "/curated/2026-12-18-jacobs-prior-pan-macmillan-ft/", _source: "curated" }
     ]
   },
 
@@ -7389,7 +7399,8 @@ module.exports = [
     note: "Fenomeno descritto da Randall Collins nel 1979 in The Credential Society per gli Stati Uniti, e indicato da allora con questo nome: quando i titoli di studio si moltiplicano, il loro valore sul mercato del lavoro scende. Jean-Claude Passeron, nel 1982 sulla Revue française de sociologie, prese sul serio l'analogia economica e ne verificò la tenuta. **Il valore di un titolo lo fissano il mercato del lavoro e il capitale sociale di chi lo presenta, e chi lo rilascia non può controllarlo.** La domanda che la voce tiene aperta è che cosa resti di quel valore quando l'AI rende disponibili a basso costo molte delle competenze che i titoli certificano.",
     articles: [
       { title: "Le vrai paradoxe des sociétés diplômées", url: "/curated/2026-12-06-fabiani-passeron-inflazione-diplomi-grandcontinent/", _source: "curated" },
-      { title: "They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’", url: "/curated/2026-12-15-gorelick-vibeschooling-nyt/", _source: "curated" }
+      { title: "They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’", url: "/curated/2026-12-15-gorelick-vibeschooling-nyt/", _source: "curated" },
+      { title: "How Philosophy at Harvard Saved Itself", url: "/curated/2026-10-08-velasco-filosofia-harvard-harvardmagazine/", _source: "curated" }
     ]
   },
 
@@ -7487,6 +7498,17 @@ module.exports = [
       { title: "L’intelligence artificielle nous oblige-t-elle à repenser notre animalité ?", url: "/curated/2026-10-31-descola-ia-animalita-grandcontinent/", _source: "curated" },
       { title: "Why AI and Consciousness May Never Meet", url: "/curated/2026-11-12-weinberger-coscienza-corpo-mitpress/", _source: "curated" },
       { title: "Claude Conjectures", url: "/curated/2026-12-17-anthropic-claude-conjectures/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "Repubblica democratica del Congo",
+    type: "luogo",
+    geo: { modo: "diretta", paesi: ["Repubblica democratica del Congo"] },
+    sameAs: ["https://www.wikidata.org/wiki/Q974"],
+    note: "Stato dell'Africa centrale, con capitale Kinshasa, primo produttore mondiale di cobalto e fra i maggiori di rame, concentrati nella provincia del Katanga. **Nel sito entra con il corridoio di Lobito, che lega le sue miniere al porto angolano e fa del paese uno dei terreni della contesa fra Stati Uniti e Cina sui minerali critici.**",
+    articles: [
+      { title: "Caught in the Corridor: Angola, Europe and America", url: "/curated/2025-12-18-vines-corridoio-lobito-ecfr/", _source: "curated" }
     ]
   }
 

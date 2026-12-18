@@ -68,7 +68,8 @@
     "Lesotho": "426",
     "Mali": "466",
     "Sudan": "729",
-    "Eritrea": "232"
+    "Eritrea": "232",
+    "Repubblica democratica del Congo": "180"
   },
   "regioni": {
     "UE": {
@@ -227,6 +228,7 @@
     "Lesotho": "Lesotho",
     "Mali": "Mali",
     "Sudan": "Sudan",
-    "Eritrea": "Eritrea"
+    "Eritrea": "Eritrea",
+    "Repubblica democratica del Congo": "Democratic Republic of the Congo"
   }
 }

@@ -211,7 +211,8 @@
     "attaccamento preferenziale": "Q7239828",
     "Barabási, Albert-László": "Q725467",
     "metafora concettuale": "Q2633818",
-    "Philosophy in the Flesh": "Q21490883"
+    "Philosophy in the Flesh": "Q21490883",
+    "Repubblica democratica del Congo": "Q974"
   },
   "nessun_qid": {
     "cosmotecnica": "Solo il libro di Yuk Hui ha un elemento: il concetto eredita la geografia dal teorico.",
@@ -1157,6 +1158,12 @@
       "modo": "diretta",
       "paesi": [
         "Stati Uniti"
+      ]
+    },
+    "Repubblica democratica del Congo": {
+      "modo": "diretta",
+      "paesi": [
+        "Repubblica democratica del Congo"
       ]
     }
   },
