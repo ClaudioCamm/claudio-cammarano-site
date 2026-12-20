@@ -1,6 +1,6 @@
 ---
 title: "Can Claude Work in a Lab?"
-external_url: "https://algoroxyolo.github.io/blog/2026/can-claude-work-in-a-lab/"
+external_url: "https://web.archive.org/web/20261130132240/https://algoroxyolo.github.io/blog/2026/can-claude-work-in-a-lab/"
 source: "Yunze Xiao"
 date: 2026-11-28
 ai_prose: WR

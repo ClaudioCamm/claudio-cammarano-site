@@ -1,6 +1,6 @@
 ---
 title: "NSDAP-Archiv: Finden Sie heraus, was Ihre Familie unter Hitler getan hat"
-external_url: https://www.spiegel.de/geschichte/nsdap-archiv-finden-sie-heraus-was-ihre-familie-unter-hitler-getan-hat-a-4b37a614-a790-4798-92e2-be6a921da384
+external_url: https://www.spiegel.de/geschichte/nsdap-mitgliederkartei-finden-sie-heraus-was-ihre-familie-unter-hitler-getan-hat-a-4b37a614-a790-4798-92e2-be6a921da384
 source: "Der Spiegel"
 date: 2026-05-07
 ai_prose: WR

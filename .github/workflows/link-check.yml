@@ -1,0 +1,86 @@
+# Link rotti, controllo mensile (20/12/2026). Il 1° di ogni mese compila il
+# sito e lancia scripts/link-check/check.py, che controlla i link interni e
+# quelli esterni. Le correzioni sicure (redirect permanenti sullo stesso sito,
+# indirizzi interni reindirizzati in netlify.toml) vanno in una pull request
+# sul ramo "link-check": niente entra in main senza che Claudio la accetti.
+# Il resto (link morti con la copia su archive.org, link interni rotti, siti
+# trasferiti su un altro dominio) resta come proposta: e' nel testo della PR,
+# nel riepilogo dell'esecuzione e sul ramo "link-report", che la routine di
+# Claude legge la mattina del 1° per cercare dove sono finiti gli articoli.
+# Si puo' lanciare anche a mano (Actions > Link rotti > Run workflow), o dal
+# Mac per i soli curated, senza scaricare nulla (lo script e' nel repo):
+#   cd ~/Documents/PROJECTS/claudio-cammarano-site && python3 scripts/link-check/check.py \
+#     --curated --src src --out ~/Documents/Backup/"Report Link Rotti"/$(date +%F)
+# I rapporti mensili li archivia la routine di Claude in
+# Documenti/Backup/Report Link Rotti/AAAA-MM-GG sul Mac.
+# Richiede, come i Readings, "Allow GitHub Actions to create and approve pull
+# requests" in Settings > Actions > General.
+name: Link rotti
+
+on:
+  schedule:
+    - cron: "17 3 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: link-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "22"
+      - name: Compila il sito
+        run: |
+          npm ci --no-audit --no-fund
+          npx eleventy --quiet
+      - name: Controlla i link e applica le correzioni sicure
+        run: python3 scripts/link-check/check.py --site _site --src src --out link-report --apply
+      - name: Rapporto nel riepilogo dell'esecuzione
+        run: cat link-report/report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Rapporto sul ramo link-report (lo legge la routine di Claude)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir /tmp/rep
+          cp link-report/report.json link-report/report.md /tmp/rep/
+          printf '[build]\n  ignore = "exit 0"\n' > /tmp/rep/netlify.toml
+          cd /tmp/rep
+          git init -q -b link-report
+          git config user.name "link-check"
+          git config user.email "link-check@users.noreply.github.com"
+          git add .
+          git commit -qm "Rapporto dei link del $(date -u +%F)"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" link-report
+      - name: Apri, aggiorna o chiudi la pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          OPEN=$(gh pr view link-check --json state -q .state 2>/dev/null || true)
+          if git diff --quiet -- src; then
+            if [ "$OPEN" = "OPEN" ]; then
+              gh pr close link-check --comment "Superata dal controllo del $(date -u +%F): nessuna correzione automatica da fare."
+            fi
+            exit 0
+          fi
+          git config user.name "link-check"
+          git config user.email "link-check@users.noreply.github.com"
+          git checkout -B link-check
+          git add -u src
+          git commit -m "Link: correzioni automatiche del $(date -u +%F)"
+          git push --force origin link-check
+          head -c 60000 link-report/report.md > body.md
+          if [ "$OPEN" = "OPEN" ]; then
+            gh pr edit link-check --body-file body.md
+          else
+            gh pr create --head link-check --base main --title "Link: correzioni del controllo mensile" --body-file body.md
+          fi

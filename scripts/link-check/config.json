@@ -1,0 +1,13 @@
+{
+  "_nota": "Configurazione del controllo mensile dei link (scripts/link-check/check.py). Si puo' modificare a mano.",
+  "site_hosts": ["claudiocammarano.com", "www.claudiocammarano.com", "claudio-cammarano.netlify.app"],
+  "skip_hosts": ["schema.org", "www.w3.org", "w3.org", "localhost", "127.0.0.1", "example.com", "www.example.com", "fonts.googleapis.com", "fonts.gstatic.com"],
+  "skip_url_prefixes": ["https://web.archive.org/save/", "https://x.com/intent/", "https://twitter.com/intent/", "https://www.threads.net/intent/", "https://www.linkedin.com/sharing/", "https://wa.me/", "https://bsky.app/intent/", "https://t.me/share", "https://www.facebook.com/sharer", "https://www.reddit.com/submit"],
+  "skip_paths": ["/pagefind/", "/vendor/", "/.netlify/"],
+  "identifier_hosts": ["doi.org", "dx.doi.org", "hdl.handle.net", "orcid.org", "www.wikidata.org", "wikidata.org", "arxiv.org", "purl.org", "n2t.net", "ror.org", "zenodo.org", "web.archive.org", "archive.org", "creativecommons.org", "bit.ly", "t.co", "lnkd.in"],
+  "wikimedia_hosts_suffix": ["wikipedia.org", "wikidata.org", "wikimedia.org", "wikisource.org", "wiktionary.org"],
+  "generated_sources": ["src/_data/readingsZotero.json"],
+  "max_workers": 16,
+  "per_host": 2,
+  "timeout": 20
+}
