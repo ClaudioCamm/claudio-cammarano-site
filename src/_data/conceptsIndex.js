@@ -2213,7 +2213,9 @@ module.exports = [
       { title: "Penser à la main: l'école à l'épreuve de l'IA", url: "/curated/2026-12-15-carenini-pensare-a-mano-grandcontinent/", _source: "curated" },
       { title: "What the maths problems AI can’t solve reveal about the limits of knowledge", url: "/curated/2026-12-14-brooks-limiti-matematica-ai-newscientist/", _source: "curated" },
       { title: "Claude Conjectures", url: "/curated/2026-12-17-anthropic-claude-conjectures/", _source: "curated" },
-      { title: "Conoscere è riconoscere", url: "/curated/2026-12-18-meotto-conoscere-riconoscere-doppiozero/", _source: "curated" }
+      { title: "Conoscere è riconoscere", url: "/curated/2026-12-18-meotto-conoscere-riconoscere-doppiozero/", _source: "curated" },
+      { title: "How First Contact With Whale Civilization Could Unfold", url: "/curated/2024-02-24-andersen-parlare-balene-atlantic/", _source: "curated" },
+      { title: "A Protein-Folding Expert Would Like a Word With Mathematicians", url: "/curated/2026-12-14-alquraishi-proteine-matematici-quanta/", _source: "curated" }
     ]
   },
   {
@@ -7045,7 +7047,8 @@ module.exports = [
       { title: "With a Counterexample, Mathematicians Show That It’s an Unfair World", url: "/curated/2026-12-02-klarreich-divisione-equa-quanta/", _source: "curated" },
       { title: "A Language For Nobody", url: "/curated/2026-12-13-ronacher-linguaggio-per-nessuno/", _source: "curated" },
       { title: "Penser à la main: l'école à l'épreuve de l'IA", url: "/curated/2026-12-15-carenini-pensare-a-mano-grandcontinent/", _source: "curated" },
-      { title: "What the maths problems AI can’t solve reveal about the limits of knowledge", url: "/curated/2026-12-14-brooks-limiti-matematica-ai-newscientist/", _source: "curated" }
+      { title: "What the maths problems AI can’t solve reveal about the limits of knowledge", url: "/curated/2026-12-14-brooks-limiti-matematica-ai-newscientist/", _source: "curated" },
+      { title: "A Protein-Folding Expert Would Like a Word With Mathematicians", url: "/curated/2026-12-14-alquraishi-proteine-matematici-quanta/", _source: "curated" }
     ]
   },
 
@@ -7550,6 +7553,29 @@ module.exports = [
       { title: "Management consulting is not a thin wrapper on intelligence", url: "/curated/2026-11-23-kapoor-moshtagi-consulenza-normaltech/", _source: "curated" },
       { title: "The future of marketing: Unlocking enterprise growth with AI", url: "/curated/2026-12-01-mckinsey-futuro-marketing-ai/", _source: "curated" },
       { title: "Hg invests in new AI venture alongside Anthropic", url: "/curated/2026-11-03-hg-anthropic-societa-trasformazione-ai/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "altre menti",
+    type: "teoria",
+    geo: { modo: "nessuna", paesi: [] },
+    sameAs: ["https://www.wikidata.org/wiki/Q677734"],
+    note: "Il problema delle altre menti è la domanda su come si possa sapere che altri esseri hanno una mente, quando si ha accesso diretto soltanto alla propria. Nella filosofia moderna la risposta classica è l'argomento per analogia di John Stuart Mill: gli altri si comportano come me, dunque provano ciò che provo io. Nel 1974 Thomas Nagel lo spinse al limite chiedendo che cosa si provi a essere un pipistrello. La variante che interessa è quella in cui le altre menti si moltiplicano. Ci sono gli animali, di cui oggi si prova a tradurre la comunicazione con l'intelligenza artificiale, e ci sono i modelli linguistici, che parlano come noi senza che si sappia se dietro ci sia qualcuno. Il corpo diventa il criterio conteso: per alcuni la coscienza richiede un organismo che abbia qualcosa da perdere, per altri basta la funzione. Il saggio «La differenza fra Claude e le mie gatte» (2026) mette a confronto un modello che parla e animali che non parlano ma hanno un corpo. **La domanda che la voce tiene aperta è se si possa riconoscere una mente diversa senza misurarla sulla propria.**",
+    revisione: { data: "2026-12-20", pezzi: 6, writings: 1, catene: 0 },
+    related: [
+      { name: "Nagel, Thomas", why: "Con il pipistrello ha dato al problema la forma che domina ancora il dibattito sulla coscienza delle macchine." },
+      { name: "coscienza fenomenica", why: "È ciò che non si riesce a osservare dall'esterno, e che il problema delle altre menti riguarda." },
+      { name: "embodied mind", why: "Il corpo è il criterio con cui molti distinguono una mente da una simulazione." },
+      { name: "Descola, Philippe", why: "Ogni società traccia a modo suo il confine fra umani e altri esseri dotati di interiorità." }
+    ],
+    articles: [
+      { title: "La differenza fra Claude e le mie gatte", url: "/writings/2026-04-30-la-differenza-fra-claude-e-le-mie-gatte/" },
+      { title: "How First Contact With Whale Civilization Could Unfold", url: "/curated/2024-02-24-andersen-parlare-balene-atlantic/", _source: "curated" },
+      { title: "What if 'consciousness' isn't real?", url: "/curated/2026-09-15-bayne-coscienza-non-reale-sciam/", _source: "curated" },
+      { title: "L’intelligence artificielle nous oblige-t-elle à repenser notre animalité ?", url: "/curated/2026-10-31-descola-ia-animalita-grandcontinent/", _source: "curated" },
+      { title: "Why AI and Consciousness May Never Meet", url: "/curated/2026-11-12-weinberger-coscienza-corpo-mitpress/", _source: "curated" },
+      { title: "‘Just Ridiculous’: A Famed Philosopher Takes on AI Consciousness", url: "/curated/2026-11-18-levy-nagel-coscienza-ai-wired/", _source: "curated" }
     ]
   }
 

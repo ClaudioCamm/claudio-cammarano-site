@@ -213,7 +213,8 @@
     "metafora concettuale": "Q2633818",
     "Philosophy in the Flesh": "Q21490883",
     "Repubblica democratica del Congo": "Q974",
-    "consulenza aziendale": "Q130286"
+    "consulenza aziendale": "Q130286",
+    "altre menti": "Q677734"
   },
   "nessun_qid": {
     "cosmotecnica": "Solo il libro di Yuk Hui ha un elemento: il concetto eredita la geografia dal teorico.",
@@ -1168,6 +1169,10 @@
       ]
     },
     "consulenza aziendale": {
+      "modo": "nessuna",
+      "paesi": []
+    },
+    "altre menti": {
       "modo": "nessuna",
       "paesi": []
     }
