@@ -71,9 +71,10 @@ bodyClass: home
   </div>
   {% if carta.legenda.length %}
   <div class="tv-hero-carta home-carta">
-    <figure class="carta-figura">
-      {{ carta.svg | safe }}
-      <figcaption class="carta-didascalia"><b>Dove guarda questo sito.</b> Proiezione azimutale equivalente, centrata su dove scrivo: ogni 30° di arco sono circa 3.300 km.</figcaption>
+    {% set rotte = catenePubblicate | rotteHome(catenaHome) %}
+    <figure class="carta-figura{% if rotte %} has-rotte{% endif %}">
+      {% if rotte %}{{ carta.svg | replace("</svg>", rotte.svg + "</svg>") | safe }}{% else %}{{ carta.svg | safe }}{% endif %}
+      <figcaption class="carta-didascalia"><b>Dove guarda questo sito.</b> Proiezione azimutale equivalente, centrata su dove scrivo: ogni 30° di arco sono circa 3.300 km.{% if rotte %} <span class="rh-didascalia">Le linee sono le {{ rotte.n }} catene: ognuna va da una fonte all’altra nell’ordine di lettura, e più è recente più è marcata. In evidenza l’ultima, <a href="{{ rotte.ultima.url }}">{{ rotte.ultima.titolo }}</a>.</span>{% endif %}</figcaption>
     </figure>
     <ol class="tv-carta-voci">
       {% for v in carta.legenda | limit(8) %}<li><span class="carta-sw carta-c{{ v.classe }}" aria-hidden="true"></span><a href="{{ v.url }}">{{ v.nome }}</a> <b>{{ v.peso }}</b></li>{% endfor %}

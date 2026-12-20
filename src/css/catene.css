@@ -472,3 +472,29 @@ body.catena .series-nav-label { color: var(--color-catena); }
 .rotta-paese-c{fill:var(--rotta-testo-c)}.rotta-paese-s{fill:var(--rotta-testo-s)}
 @media (max-width:700px){.rotta-figura.has-europa .rotta-carte{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:700px){.rotta-globo .rotta-num{font-size:15px}.rotta-globo .rotta-titolo{font-size:15px}}
+
+/* === Rotte in home: le catene sul globo (20/12/2026) ===
+   Accese di default; l'interruttore (aggiunto da globo.js) le spegne e la
+   scelta resta nel browser. Durante la rotazione linee sottili e niente alone. */
+.rotte-home{pointer-events:visibleStroke}
+.rh-linea{fill:none;stroke-linecap:round;stroke:color-mix(in srgb,var(--rotta-c1) calc((.25 + .75 * var(--t)) * 100%),var(--rotta-c0));stroke-width:calc(2px + 1.6px * var(--t));stroke-opacity:calc(.18 + .3 * var(--t))}
+.rh-linea.is-lunga{stroke-opacity:calc(.09 + .15 * var(--t))}
+.rh-catena.is-ultima .rh-linea{stroke:color-mix(in srgb,var(--rotta-c1) calc(var(--t) * 100%),var(--rotta-c0));stroke-width:3.8px;stroke-opacity:1}
+.rh-catena.is-ultima .rh-linea{}
+.rh-alone{fill:none;stroke:var(--rotta-c1);stroke-opacity:.3;stroke-width:10px;stroke-linecap:round;filter:url(#rotta-sfoca-h)}
+.rh-bordo{fill:none;stroke:var(--rotta-bordo);stroke-opacity:.9;stroke-width:6.2px;stroke-linecap:round}
+.rh-nodo{fill:var(--rotta-mare);stroke:var(--rotta-testo-c);stroke-width:1.1;pointer-events:none}
+.rh-catena{cursor:pointer}
+.rotte-home:hover .rh-catena:not(:hover) .rh-linea{stroke-opacity:.07}
+.rh-catena:hover .rh-linea,.rh-catena.is-puntato .rh-linea{stroke:var(--rotta-c1);stroke-opacity:1;stroke-width:3.6px}
+.is-ruotato .rh-linea{stroke-width:1.2px}
+.is-ruotato .rh-alone,.is-ruotato .rh-bordo{display:none}
+.carta-figura.rotte-spente .rotte-home,.carta-figura.rotte-spente .rh-didascalia{display:none}
+.rotte-interruttore{position:absolute;top:4px;right:4px;z-index:2;display:inline-flex;align-items:center;gap:8px;font-family:var(--font-sans);font-stretch:74%;font-weight:600;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--color-text);background:var(--color-bg);border:1px solid var(--color-text);border-radius:999px;padding:5px 11px 5px 6px;cursor:pointer}
+.rotte-interruttore i{width:26px;height:14px;border-radius:7px;background:var(--color-border);position:relative;transition:background .15s}
+.rotte-interruttore i:after{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--color-bg);top:2px;left:2px;transition:left .15s}
+.rotte-interruttore[aria-pressed="true"] i{background:var(--rotta-c1)}
+.rotte-interruttore[aria-pressed="true"] i:after{left:14px}
+@media (prefers-reduced-motion:reduce){.rotte-interruttore i,.rotte-interruttore i:after{transition:none}}
+/* con le catene accese i paesi passano in secondo piano */
+.carta-figura.has-rotte:not(.rotte-spente) .carta-p,.carta-figura.has-rotte:not(.rotte-spente) .carta-punto{opacity:.42}

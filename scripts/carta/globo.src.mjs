@@ -23,6 +23,7 @@
 // convertito negli angoli di d3: niente torsioni vicino ai poli.
 // Con prefers-reduced-motion niente giri: il globo resta su Bergamo.
 //
+// Rotte delle catene: vedi lib/rotte.js (rotteHome).
 // Bundle: npx esbuild scripts/carta/globo.src.mjs --bundle --minify --format=iife --outfile=src/js/globo.js
 import { geoAzimuthalEqualArea, geoPath, geoGraticule, geoCircle, geoCentroid } from "d3-geo";
 import { feature } from "topojson-client";
@@ -89,6 +90,10 @@ function init(svg) {
   const ret = svg.querySelector(".carta-reticolo");
   const ring = svg.querySelector(".carta-anello");
   const centro = svg.querySelector(".carta-centro");
+  // Rotte delle catene (20/12/2026): tratti e nodi portano le coordinate in
+  // data-ll e si ridisegnano come cerchi massimi a ogni passo del giro.
+  const rLinee = Array.from(svg.querySelectorAll(".rotte-home path[data-ll]")).map(el => { const v = el.dataset.ll.split(",").map(Number); return [el, { type: "LineString", coordinates: [[v[0], v[1]], [v[2], v[3]]] }]; });
+  const rNodi = Array.from(svg.querySelectorAll(".rotte-home circle[data-ll]")).map(el => [el, el.dataset.ll.split(",").map(Number)]);
   const grat = geoGraticule().step([30, 30])();
   const anelli = [30, 60, 90, 120, 150].map(r => geoCircle().center(BG).radius(r)());
 
@@ -110,6 +115,8 @@ function init(svg) {
     });
     if (ret) ret.setAttribute("d", path(grat));
     if (ring) ring.setAttribute("d", anelli.map(a => path(a)).join(""));
+    rLinee.forEach(([el, g]) => el.setAttribute("d", path(g) || ""));
+    rNodi.forEach(([el, ll]) => { const xy = proj(ll); el.style.display = xy ? "" : "none"; if (xy) { el.setAttribute("cx", xy[0].toFixed(1)); el.setAttribute("cy", xy[1].toFixed(1)); } });
     if (centro) { const xy = proj(BG); centro.setAttribute("cx", xy[0].toFixed(1)); centro.setAttribute("cy", xy[1].toFixed(1)); }
   }
   // Etichetta del paese puntato, sopra la carta (fuori dall'SVG, cosi' il
@@ -129,7 +136,7 @@ function init(svg) {
     const r = svg.getBoundingClientRect(), f = fig.getBoundingClientRect();
     et.style.left = (r.left - f.left + r.width / 2) + "px";
     et.style.top = (r.top - f.top + r.height / 2) + "px";
-    puntati = Array.from(svg.querySelectorAll('[data-iso="' + info.iso + '"]'));
+    puntati = Array.from(svg.querySelectorAll(info.sel || '[data-iso="' + info.iso + '"]'));
     puntati.forEach(el => el.classList.add("is-puntato"));
     et.classList.add("is-visibile");
   }
@@ -139,6 +146,11 @@ function init(svg) {
   }
   // Dati del paese sotto il dito: nome e peso dal <title>, pagina dal link.
   function paese(target) {
+    const rc = target && target.closest && target.closest("[data-catena]");
+    if (rc && !fig.classList.contains("rotte-spente")) {
+      const t = rc.querySelector("title"), u = rc.getAttribute("data-catena");
+      return { sel: '[data-catena="' + u + '"]', nome: t ? t.textContent : "", peso: "catena", href: u };
+    }
     const el = target && target.closest && target.closest("[data-iso]");
     if (!el) return null;
     const t = el.querySelector("title"), a = el.closest("a");
@@ -263,6 +275,19 @@ function init(svg) {
     rientro = setTimeout(() => back(900), 1500);
   });
 
+  // Interruttore delle catene: accese di default, la scelta resta nel browser.
+  if (svg.querySelector(".rotte-home")) {
+    const bt = document.createElement("button");
+    bt.type = "button";
+    bt.className = "rotte-interruttore";
+    bt.innerHTML = "<i aria-hidden=\"true\"></i>Catene";
+    let spente = false;
+    try { spente = localStorage.getItem("globo-catene") === "spente"; } catch (e) {}
+    const imposta = s => { spente = s; fig.classList.toggle("rotte-spente", s); bt.setAttribute("aria-pressed", s ? "false" : "true"); nascondi(); };
+    imposta(spente);
+    bt.addEventListener("click", () => { imposta(!spente); try { localStorage.setItem("globo-catene", spente ? "spente" : "accese"); } catch (e) {} });
+    fig.appendChild(bt);
+  }
   fig.classList.add("is-roteabile");
   // Per la verifica: window.globoGiro([lon, lat]) simula un tocco su quel punto.
   window.globoGiro = P => load().then(() => giro(P, Math.acos(dot(B, cart(P))) * DEG));
