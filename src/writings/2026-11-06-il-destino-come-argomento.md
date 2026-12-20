@@ -3,6 +3,8 @@ layout: layouts/catena.njk
 title: "Il destino come argomento"
 date: 2026-11-06T08:00:00Z
 updated: 2026-12-01
+series: "Il destino come argomento, I"
+serie_totale_prevista: 2
 description: "Il Mar Rosso, i minerali critici, la Cina di Xi, i chip di Nvidia, il tianxia, l'Occidente di Comte e di Rubio, Tucidide, i video da tre minuti, gli esperti con le stellette e la Croce Rossa: diciotto schede su che cosa copre la parola «geopolitica»."
 tesi: "Con la parola «geopolitica» si indicano due cose che hanno in comune solo il nome: un'analisi condizionale, attenta ai casi, ai tempi e alle scelte, e un racconto di forze ineluttabili, la geografia, la civiltà, il blocco, che circola nei media più che negli studi. La seconda ha un'epistemologia debole, perché non dice mai che cosa la smentirebbe, e un effetto politico preciso: toglie spazio alla volontà, individuale e istituzionale, e finisce per giustificare lo status quo o per dare credito ai miti di destino."
 category: ["Geopolitica", "Epistemologia", "Media"]
