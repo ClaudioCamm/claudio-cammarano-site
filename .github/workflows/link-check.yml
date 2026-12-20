@@ -10,9 +10,9 @@
 # Si puo' lanciare anche a mano (Actions > Link rotti > Run workflow), o dal
 # Mac per i soli curated, senza scaricare nulla (lo script e' nel repo):
 #   cd ~/Documents/PROJECTS/claudio-cammarano-site && python3 scripts/link-check/check.py \
-#     --curated --src src --out ~/Documents/Backup/"Report Link Rotti"/$(date +%F)
+#     --curated --src src --out ~/Documents/PROJECTS/"BACKUP SITO"/"Report Link Rotti"/$(date +%F)
 # I rapporti mensili li archivia la routine di Claude in
-# Documenti/Backup/Report Link Rotti/AAAA-MM-GG sul Mac.
+# Documenti/PROJECTS/BACKUP SITO/Report Link Rotti/AAAA-MM-GG sul Mac.
 # Richiede, come i Readings, "Allow GitHub Actions to create and approve pull
 # requests" in Settings > Actions > General.
 name: Link rotti
