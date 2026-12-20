@@ -173,7 +173,8 @@ module.exports = [
     sameAs: ["https://www.wikidata.org/wiki/Q76357", "https://it.wikipedia.org/wiki/J%C3%BCrgen_Habermas"],
     note: "Filosofo tedesco (1929). Nel sito è l'ancoraggio dell'universalismo minimo: ogni volta che argomentiamo presupponiamo già norme condivise — la struttura pragmatica dell'argomentazione richiede che la migliore argomentazione possa prevalere sulla forza. Questo è l'universale che il relativismo non può abolire senza autocontraddirsi.",
     articles: [
-      { title: "La dialettica dell'antilluminismo", url: "/writings/2026-06-16-la-dialettica-dell-antilluminismo/" }
+      { title: "La dialettica dell'antilluminismo", url: "/writings/2026-06-16-la-dialettica-dell-antilluminismo/" },
+      { title: "Xu Jilin on the Privatization of Public Discourse", url: "/curated/2026-12-10-liu-xu-jilin-discorso-pubblico-chinabooksreview/", _source: "curated" }
     ]
   },
   {
@@ -1500,7 +1501,8 @@ module.exports = [
       { title: "A New Kind of Foreign Agent", url: "/curated/2026-11-11-feldman-agenti-stranieri-ai-cinese-foreignaffairs/", _source: "curated" },
       { title: "From shield to sword: Europe’s offensive strategy for the hybrid age", url: "/curated/2026-03-06-ecfr-dallo-scudo-alla-spada/", _source: "curated" },
       { title: "Exclusive: Kremlin ties found behind Europe's anti-rearmament protests, report shows", url: "/curated/2026-12-10-fornusek-rushton-reti-russe-proteste-kyivindependent/", _source: "curated" },
-      { title: "La fabrique du mythe Kissinger", url: "/curated/2026-12-17-keys-mito-kissinger-grandcontinent/", _source: "curated" }
+      { title: "La fabrique du mythe Kissinger", url: "/curated/2026-12-17-keys-mito-kissinger-grandcontinent/", _source: "curated" },
+      { title: "Trump’s All-American, Super-Intelligent Branding Strategy", url: "/curated/2026-12-18-allsop-trump-strategia-dei-nomi-newyorker/", _source: "curated" }
     ]
   },
   {
@@ -1571,7 +1573,8 @@ module.exports = [
       { title: "GS1 Web Vocabulary: il dizionario universale che dà voce ai prodotti nel web 3.0", url: "/curated/2026-02-05-giulieri-gs1-web-vocabulary/", _source: "curated" },
       { title: "The 'Manosphere' Isn't a Movement. It's a Multibillion-Dollar Grievance Industry", url: "/curated/2026-08-07-klee-manosphere-grift-economy-wired/", _source: "curated" },
       { title: "The Voice of Google", url: "/curated/2026-07-18-stapleton-voice-of-google-newyorker/", _source: "curated" },
-      { title: "Large Language Models and Creative Content Design: a case study of email marketing at Wine Access", url: "/curated/2026-01-01-dube-xu-email-marketing-llm-qme/", _source: "curated" }
+      { title: "Large Language Models and Creative Content Design: a case study of email marketing at Wine Access", url: "/curated/2026-01-01-dube-xu-email-marketing-llm-qme/", _source: "curated" },
+      { title: "The future of marketing: Unlocking enterprise growth with AI", url: "/curated/2026-12-01-mckinsey-futuro-marketing-ai/", _source: "curated" }
     ]
   },
   {
@@ -2038,7 +2041,8 @@ module.exports = [
       { title: "What does it mean to understand what we built?", url: "/curated/2026-11-16-brooker-capire-cosa-abbiamo-costruito/", _source: "curated" },
       { title: "AI may have solved math’s greatest mystery. Can humans understand the answer?", url: "/curated/2026-11-20-savitsky-riemann-claude-science/", _source: "curated" },
       { title: "Comment penser dans un monde qui pense pour nous ?", url: "/curated/2026-12-05-magnin-changeux-pensare-macchina-grandcontinent/", _source: "curated" },
-      { title: "What St. Ignatius would say about A.I. in the classroom: Friction is not a bug", url: "/curated/2026-12-16-monteiro-attrito-formativo-america/", _source: "curated" }
+      { title: "What St. Ignatius would say about A.I. in the classroom: Friction is not a bug", url: "/curated/2026-12-16-monteiro-attrito-formativo-america/", _source: "curated" },
+      { title: "Conoscere è riconoscere", url: "/curated/2026-12-18-meotto-conoscere-riconoscere-doppiozero/", _source: "curated" }
     ]
   },
   {
@@ -2208,7 +2212,8 @@ module.exports = [
       { title: "Why Does AI Recommend Different Brands In Different Languages?", url: "/curated/2026-12-09-moaiandin-marche-lingue-ai-sej/", _source: "curated" },
       { title: "Penser à la main: l'école à l'épreuve de l'IA", url: "/curated/2026-12-15-carenini-pensare-a-mano-grandcontinent/", _source: "curated" },
       { title: "What the maths problems AI can’t solve reveal about the limits of knowledge", url: "/curated/2026-12-14-brooks-limiti-matematica-ai-newscientist/", _source: "curated" },
-      { title: "Claude Conjectures", url: "/curated/2026-12-17-anthropic-claude-conjectures/", _source: "curated" }
+      { title: "Claude Conjectures", url: "/curated/2026-12-17-anthropic-claude-conjectures/", _source: "curated" },
+      { title: "Conoscere è riconoscere", url: "/curated/2026-12-18-meotto-conoscere-riconoscere-doppiozero/", _source: "curated" }
     ]
   },
   {
@@ -2434,7 +2439,8 @@ module.exports = [
       { title: "Nessuna tecnologia è innocua", url: "/writings/2026-05-20-nessuna-tecnologia-e-innocua/" },
       { title: "The Future of Ukraine's Drone Democracy", url: "/curated/2026-08-26-gumenyuk-ukraine-drone-democracy-foreignaffairs/", _source: "curated" },
       { title: "Xi Jinping’s New World Order", url: "/curated/2021-12-09-economy-nuovo-ordine-xi-foreignaffairs/", _source: "curated" },
-      { title: "China’s New World Order: How Global Rupture Supercharged Xi Jinping’s Ambition", url: "/curated/2026-12-15-rudd-nuovo-ordine-cinese-foreignaffairs/", _source: "curated" }
+      { title: "China’s New World Order: How Global Rupture Supercharged Xi Jinping’s Ambition", url: "/curated/2026-12-15-rudd-nuovo-ordine-cinese-foreignaffairs/", _source: "curated" },
+      { title: "China still doesn’t know what to do about Taiwan", url: "/curated/2026-11-17-page-cina-taiwan-economist/", _source: "curated" }
     ]
   },
 
@@ -2640,7 +2646,8 @@ module.exports = [
       { title: "History’s warning lesson for Anthropic", url: "/curated/2026-11-26-economist-compagnia-indie-anthropic/", _source: "curated" },
       { title: "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption", url: "/curated/2026-12-01-thompson-software-paradigma-ai-stratechery/", _source: "curated" },
       { title: "How I used a swarm of AI agents to create a site contextualising Italy’s crime numbers", url: "/curated/2026-12-08-ottaviani-sciame-agenti-atlante-reuters/", _source: "curated" },
-      { title: "Harry Potter publisher gets initial €8.6m payout from Anthropic in record copyright settlement", url: "/curated/2026-12-07-bloomsbury-anthropic-prima-rata-euronews/", _source: "curated" }
+      { title: "Harry Potter publisher gets initial €8.6m payout from Anthropic in record copyright settlement", url: "/curated/2026-12-07-bloomsbury-anthropic-prima-rata-euronews/", _source: "curated" },
+      { title: "Large-scale online deanonymization with LLMs", url: "/curated/2026-02-25-lermen-deanonimizzazione-llm-arxiv/", _source: "curated" }
     ]
   },
   {
@@ -3189,7 +3196,10 @@ module.exports = [
       { title: "America’s Bad Bargain in Venezuela", url: "/curated/2026-11-20-corrales-venezuela-rendita-foreignaffairs/", _source: "curated" },
       { title: "The Right Way to Wield American Power", url: "/curated/2026-12-08-khanna-buon-vicinato-trattato-ai-foreignaffairs/", _source: "curated" },
       { title: "China’s New World Order: How Global Rupture Supercharged Xi Jinping’s Ambition", url: "/curated/2026-12-15-rudd-nuovo-ordine-cinese-foreignaffairs/", _source: "curated" },
-      { title: "Caught in the Corridor: Angola, Europe and America", url: "/curated/2025-12-18-vines-corridoio-lobito-ecfr/", _source: "curated" }
+      { title: "Caught in the Corridor: Angola, Europe and America", url: "/curated/2025-12-18-vines-corridoio-lobito-ecfr/", _source: "curated" },
+      { title: "Science Under Siege", url: "/curated/2026-10-31-nyt-scienza-sotto-assedio/", _source: "curated" },
+      { title: "China still doesn’t know what to do about Taiwan", url: "/curated/2026-11-17-page-cina-taiwan-economist/", _source: "curated" },
+      { title: "A hidden summit is taking place without Trump", url: "/curated/2026-12-18-zakaria-vertice-nascosto-washingtonpost/", _source: "curated" }
     ]
   },
   {
@@ -3226,7 +3236,8 @@ module.exports = [
       { title: "Exclusive: Kremlin ties found behind Europe's anti-rearmament protests, report shows", url: "/curated/2026-12-10-fornusek-rushton-reti-russe-proteste-kyivindependent/", _source: "curated" },
       { title: "A Second ‘China Shock’ Alarms Europe", url: "/curated/2026-12-14-smialek-ryckewaert-secondo-shock-cinese-nyt/", _source: "curated" },
       { title: "L’épargne des Européens finance de plus en plus l’IA américaine", url: "/curated/2026-12-15-risparmio-europeo-ia-americana-grandcontinent/", _source: "curated" },
-      { title: "Caught in the Corridor: Angola, Europe and America", url: "/curated/2025-12-18-vines-corridoio-lobito-ecfr/", _source: "curated" }
+      { title: "Caught in the Corridor: Angola, Europe and America", url: "/curated/2025-12-18-vines-corridoio-lobito-ecfr/", _source: "curated" },
+      { title: "La Chine a industrialisé l'écologie. Est-ce la bonne stratégie ?", url: "/curated/2026-12-18-myllyvirta-cina-industrializza-ecologia-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -3312,7 +3323,11 @@ module.exports = [
       { title: "A Second ‘China Shock’ Alarms Europe", url: "/curated/2026-12-14-smialek-ryckewaert-secondo-shock-cinese-nyt/", _source: "curated" },
       { title: "Xi Jinping’s New World Order", url: "/curated/2021-12-09-economy-nuovo-ordine-xi-foreignaffairs/", _source: "curated" },
       { title: "China’s New World Order: How Global Rupture Supercharged Xi Jinping’s Ambition", url: "/curated/2026-12-15-rudd-nuovo-ordine-cinese-foreignaffairs/", _source: "curated" },
-      { title: "Caught in the Corridor: Angola, Europe and America", url: "/curated/2025-12-18-vines-corridoio-lobito-ecfr/", _source: "curated" }
+      { title: "Caught in the Corridor: Angola, Europe and America", url: "/curated/2025-12-18-vines-corridoio-lobito-ecfr/", _source: "curated" },
+      { title: "China still doesn’t know what to do about Taiwan", url: "/curated/2026-11-17-page-cina-taiwan-economist/", _source: "curated" },
+      { title: "Xu Jilin on the Privatization of Public Discourse", url: "/curated/2026-12-10-liu-xu-jilin-discorso-pubblico-chinabooksreview/", _source: "curated" },
+      { title: "La Chine a industrialisé l'écologie. Est-ce la bonne stratégie ?", url: "/curated/2026-12-18-myllyvirta-cina-industrializza-ecologia-grandcontinent/", _source: "curated" },
+      { title: "A hidden summit is taking place without Trump", url: "/curated/2026-12-18-zakaria-vertice-nascosto-washingtonpost/", _source: "curated" }
     ]
   },
   {
@@ -3776,7 +3791,8 @@ module.exports = [
     sameAs: ["https://www.wikidata.org/wiki/Q333425", "https://it.wikipedia.org/wiki/Fareed_Zakaria"],
     note: "Giornalista e commentatore politico indiano-americano (1964), conduttore di «Fareed Zakaria GPS» su CNN e columnist del Washington Post. Autore di *The Post-American World* (2008) e *Age of Revolutions* (2024). Nel sito è citato per l'analisi della guerra iraniana come caso empirico del predatory hegemon: un sistema cooperativo globale costruito su beni pubblici e shadow of the future distrutto da un attore con fattore di sconto δ vicino a zero.",
     articles: [
-      { title: "Fareed Zakaria on the Moral Cost of Trump's War", url: "/curated/2026-04-10-zakaria-trump-iran-war-nyt/", _source: "curated" }
+      { title: "Fareed Zakaria on the Moral Cost of Trump's War", url: "/curated/2026-04-10-zakaria-trump-iran-war-nyt/", _source: "curated" },
+      { title: "A hidden summit is taking place without Trump", url: "/curated/2026-12-18-zakaria-vertice-nascosto-washingtonpost/", _source: "curated" }
     ]
   },
   {
@@ -6546,7 +6562,9 @@ module.exports = [
       { title: "The EU has fired the starting gun in the fightback against Big Tech", url: "/curated/2022-05-02-zuboff-dsa-ft/", _source: "curated" },
       { title: "The Original Evil Corporation", url: "/curated/2019-09-04-dalrymple-compagnia-indie-prototipo-nyt/", _source: "curated" },
       { title: "Le populisme IA et la spirale hyperautoritaire", url: "/curated/2026-12-02-botvinick-populismo-ai-grandcontinent/", _source: "curated" },
-      { title: "Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?", url: "/curated/2026-12-04-chen-huang-memoria-indossabili-nyt/", _source: "curated" }
+      { title: "Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?", url: "/curated/2026-12-04-chen-huang-memoria-indossabili-nyt/", _source: "curated" },
+      { title: "Large-scale online deanonymization with LLMs", url: "/curated/2026-02-25-lermen-deanonimizzazione-llm-arxiv/", _source: "curated" },
+      { title: "The era of internet anonymity is over", url: "/curated/2026-12-14-economist-fine-anonimato-online/", _source: "curated" }
     ]
   },
   {
@@ -7108,7 +7126,8 @@ module.exports = [
     note: "Acquisto delegato a un agente AI, che cerca, confronta e talvolta paga al posto dell'utente. Nel 2026 l'analista Eric Seufert ne distingue tre gradi secondo quanto l'agente fa da solo: compra senza chiedere, compra dopo la scelta dell'utente, oppure consiglia e lascia l'acquisto all'utente. L'archivio lo segue dal lato di chi controlla l'agente. Quando i rivenditori aprono il catalogo, collegano l'agente esterno al proprio, e lo spazio della risposta torna a essere spazio pubblicitario. **Il marchio che vuole parlare alle macchine deve prima sapere di chi è la macchina che ascolta.**",
     articles: [
       { title: "An Interview With Eric Seufert About Agentic Commerce", url: "/curated/2026-11-19-thompson-seufert-commercio-agentico-stratechery/", _source: "curated" },
-      { title: "Agentic Commerce and Cart Construction", url: "/curated/2026-11-30-thompson-carrello-commercio-agentico-stratechery/", _source: "curated" }
+      { title: "Agentic Commerce and Cart Construction", url: "/curated/2026-11-30-thompson-carrello-commercio-agentico-stratechery/", _source: "curated" },
+      { title: "The future of marketing: Unlocking enterprise growth with AI", url: "/curated/2026-12-01-mckinsey-futuro-marketing-ai/", _source: "curated" }
     ]
   },
 
@@ -7509,6 +7528,26 @@ module.exports = [
     note: "Stato dell'Africa centrale, con capitale Kinshasa, primo produttore mondiale di cobalto e fra i maggiori di rame, concentrati nella provincia del Katanga. **Nel sito entra con il corridoio di Lobito, che lega le sue miniere al porto angolano e fa del paese uno dei terreni della contesa fra Stati Uniti e Cina sui minerali critici.**",
     articles: [
       { title: "Caught in the Corridor: Angola, Europe and America", url: "/curated/2025-12-18-vines-corridoio-lobito-ecfr/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "consulenza aziendale",
+    type: "teoria",
+    geo: { modo: "nessuna", paesi: [] },
+    sameAs: ["https://www.wikidata.org/wiki/Q130286"],
+    note: "La consulenza di direzione nasce negli Stati Uniti nel primo Novecento e trova il suo modello in McKinsey, fondata a Chicago nel 1926: società che vendono alle imprese analisi, metodo e un giudizio esterno. La variante che interessa è quella che l'intelligenza artificiale rende visibile. Negli investimenti tecnologici gli incentivi a investire precedono spesso di molto l'idea dell'uso, e la consulenza deve vendere subito una conoscenza che non possiede perché non la possiede ancora nessuno, con un vantaggio sui clienti di poche ore. Le previsioni sul lavoro pubblicate dalle società di consulenza cambiano segno da un'edizione all'altra senza misurarsi con le precedenti. Chi difende il mestiere ricorda che il cliente compra anche giudizio, coordinamento, credibilità e responsabilità, cose che un modello non fornisce. **La domanda che la voce tiene aperta è se una consulenza costruita sull'AI possa vendere qualcosa di diverso dalle previsioni: reticoli semantici, connessioni non ancora attualizzate, i germi presenti di un futuro possibile.**",
+    revisione: { data: "2026-12-20", pezzi: 5, writings: 1, catene: 0 },
+    related: [
+      { name: "marketing", why: "Il marketing agentico è uno dei terreni su cui la consulenza vende oggi previsioni sull'AI." },
+      { name: "test severo", why: "Le previsioni della consulenza raramente si espongono a una verifica che possa smentirle." }
+    ],
+    articles: [
+      { title: "Il gradino", url: "/writings/2026-11-27-il-gradino/" },
+      { title: "Not Even Wrong 1: AI and the Labour Market, From Frey–Osborne to ChatGPT, 2012–2026", url: "/curated/2026-06-10-floridi-not-even-wrong-1-lavoro-ssrn/", _source: "curated" },
+      { title: "What Are Companies Getting for All That A.I. Spending?", url: "/curated/2026-08-03-depillis-tokenomics-nyt/", _source: "curated" },
+      { title: "Management consulting is not a thin wrapper on intelligence", url: "/curated/2026-11-23-kapoor-moshtagi-consulenza-normaltech/", _source: "curated" },
+      { title: "The future of marketing: Unlocking enterprise growth with AI", url: "/curated/2026-12-01-mckinsey-futuro-marketing-ai/", _source: "curated" }
     ]
   }
 
