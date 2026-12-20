@@ -23,6 +23,13 @@ bodyClass: catena
 
 <section class="catena-indice" aria-labelledby="catena-indice-h">
   <h2 class="catena-indice-titolo" id="catena-indice-h">Nella catena</h2>
+  {% set rotta = fonti | rottaCatena %}
+  {% if rotta %}
+  <figure class="rotta-figura{% if rotta.europa %} has-europa{% endif %}">
+    <div class="rotta-carte">{{ rotta.globo | safe }}{% if rotta.europa %}<div class="rotta-ingrandita">{{ rotta.europa | safe }}<span>L’Europa, ingrandita</span></div>{% endif %}</div>
+    <figcaption class="rotta-didascalia"><b>Il percorso della catena.</b> Le fonti nell’ordine di lettura: ogni tappa è il paese di cui la scheda parla di più, e il colore si scurisce dalla prima all’ultima. I numeri sono quelli dell’elenco qui sotto{% if rotta.tappe < rotta.fonti %}; {{ rotta.fonti - rotta.tappe }} {% if rotta.fonti - rotta.tappe == 1 %}fonte non ha{% else %}fonti non hanno{% endif %} un luogo{% endif %}.</figcaption>
+  </figure>
+  {% endif %}
   <ol class="catena-indice-lista">
     {% for f in catenaLista %}
     <li id="catena-fonte-{{ f.n }}"{% if f.slug == controtesi %} class="is-controtesi"{% endif %}><span class="catena-num">{{ f.n }}</span><span><span class="catena-indice-fonte">{{ f.source }} — </span><a href="{{ f.url }}">{{ f.title }}</a>{% if f.slug == controtesi %} <span class="catena-indice-ct">controtesi</span>{% endif %}</span></li>

@@ -50,6 +50,13 @@ eleventyComputed:
     {% endif %}
   </header>
   {% set lineaNome = serie %}{% set lineaQui = "" %}{% include "components/linea.njk" %}
+  {% set rotta = seriePosts | rottaSerie %}
+  {% if rotta %}
+  <figure class="rotta-figura rotta-figura--serie">
+    <div class="rotta-carte">{{ rotta.globo | safe }}</div>
+    <figcaption class="rotta-didascalia"><b>Il percorso della serie.</b> Ogni parte è un punto: il baricentro dei paesi di cui parla, collegato ai paesi da raggi tenui. Il tratto verso un saggio è blu, verso una catena bordeaux{% if rotta.senzaLuogo.length %}; senza luogo: {{ rotta.senzaLuogo | join(", ") }}{% endif %}.</figcaption>
+  </figure>
+  {% endif %}
 
   <div class="tag-page-posts">
     {% for post in seriePosts %}

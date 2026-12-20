@@ -20,6 +20,7 @@ module.exports = function(eleventyConfig) {
 
   // Formato "Catena": shortcode, filtri e rimandi (vedi lib/catene.js)
   require("./lib/catene.js")(eleventyConfig, md, conceptsIndexData);
+  require("./lib/rotte.js")(eleventyConfig, conceptsIndexData);
   require("./lib/tavole.js")(eleventyConfig);
 
   eleventyConfig.addPassthroughCopy("src/css");

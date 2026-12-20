@@ -430,3 +430,45 @@ body.catena .series-nav-label { color: var(--color-catena); }
   .article-body .catena-apparato table { font-size: 13px; min-width: 560px; }
   .catena-apparato-lista { font-size: 15px; }
 }
+
+/* === Rotte: carta della catena e della serie (20/12/2026) ===
+   Stessa proiezione della home. Il colore della linea va da --rotta-*0 a
+   --rotta-*1 secondo --t (ordine delle fonti); di notte la scala si inverte,
+   l'ultima tappa e' la piu' luminosa. */
+:root{--rotta-c0:#E3A1B0;--rotta-c1:#800020;--rotta-s0:#A7A0DA;--rotta-s1:#1C0E80;--rotta-mare:#fbfaf7;--rotta-terra:#e4e2dc;--rotta-toccata:#cfcbe2;--rotta-bordo:#fff;--rotta-parte-s:#1C0E80;--rotta-testo-c:#800020;--rotta-testo-s:#1C0E80}
+@media (prefers-color-scheme: dark){:root{--rotta-c0:#6B2A3A;--rotta-c1:#E58AA0;--rotta-s0:#3D3880;--rotta-s1:#A79CFF;--rotta-mare:#141412;--rotta-terra:#272724;--rotta-toccata:#2e2c3d;--rotta-bordo:#141412;--rotta-parte-s:#4B3FC8;--rotta-testo-c:#E58AA0;--rotta-testo-s:#A79CFF}}
+.rotta-figura{margin:0 0 32px}
+.rotta-carte{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;align-items:start}
+.rotta-figura.has-europa .rotta-carte{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
+.rotta-svg{width:100%;height:auto;display:block}
+.rotta-ingrandita span{display:block;margin-top:6px;font-family:var(--font-sans);font-stretch:74%;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--rotta-testo-c)}
+.rotta-didascalia{font-family:var(--font-sans);font-size:13px;line-height:1.5;color:var(--color-text-light);margin-top:10px;max-width:640px}
+.rotta-didascalia b{color:var(--color-text)}
+.rotta-sfera,.rotta-mare{fill:var(--rotta-mare);stroke:var(--color-primary);stroke-opacity:.3;stroke-width:.8}
+.rotta-mare{stroke:none}
+.rotta-anelli{fill:none;stroke:var(--color-primary);stroke-opacity:.22;stroke-width:.5;stroke-dasharray:2 3}
+.rotta-terra{fill:var(--rotta-terra);stroke:var(--rotta-mare);stroke-width:.35}
+.rotta-terra.is-toccata{fill:var(--rotta-toccata)}
+.rotta-centro{fill:var(--color-lab-text,#0F6E56)}
+.rotta-cornice{fill:none;stroke:var(--rotta-testo-c);stroke-opacity:.6;stroke-width:1}
+.rotta-alone{fill:none;stroke-linecap:round;filter:url(#rotta-sfoca);stroke-opacity:.3}
+.rotta-alone-c{stroke:var(--rotta-c1)}.rotta-alone-s{stroke:var(--rotta-s1)}
+.rotta-bordo{fill:none;stroke:var(--rotta-bordo);stroke-opacity:.9;stroke-linecap:round}
+.rotta-linea{fill:none;stroke-linecap:round}
+.rotta-stop-c{stop-color:color-mix(in srgb,var(--rotta-c1) calc(var(--t) * 100%),var(--rotta-c0))}
+.rotta-stop-s{stop-color:color-mix(in srgb,var(--rotta-s1) calc(var(--t) * 100%),var(--rotta-s0))}
+.rotta-freccia{fill:none;stroke:var(--rotta-bordo);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.rotta-nodo{fill:var(--rotta-mare);stroke-width:1.8;stroke:color-mix(in srgb,var(--rotta-c1) calc(var(--t) * 100%),var(--rotta-c0))}
+.rotta-num,.rotta-titolo,.rotta-rom{font-family:var(--font-sans);font-stretch:74%;font-weight:600;paint-order:stroke;stroke:var(--rotta-mare);stroke-width:3px;stroke-linejoin:round}
+.rotta-num{fill:var(--rotta-testo-c)}
+.rotta-titolo{font-size:10px;font-weight:500}
+.rotta-titolo-c{fill:var(--rotta-testo-c)}.rotta-titolo-s{fill:var(--rotta-testo-s)}
+.rotta-rom{font-size:8px;font-weight:700;text-anchor:middle;fill:#fff;stroke:none}
+.rotta-parte{stroke:var(--rotta-mare);stroke-width:1.6}
+.rotta-parte-c{fill:#800020}.rotta-parte-s{fill:var(--rotta-parte-s)}
+.rotta-raggio{stroke-width:.9;stroke-dasharray:1.5 2.5;stroke-opacity:.45}
+.rotta-raggio-c{stroke:var(--rotta-testo-c)}.rotta-raggio-s{stroke:var(--rotta-testo-s)}
+.rotta-paese{fill-opacity:.5}
+.rotta-paese-c{fill:var(--rotta-testo-c)}.rotta-paese-s{fill:var(--rotta-testo-s)}
+@media (max-width:700px){.rotta-figura.has-europa .rotta-carte{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:700px){.rotta-globo .rotta-num{font-size:15px}.rotta-globo .rotta-titolo{font-size:15px}}
