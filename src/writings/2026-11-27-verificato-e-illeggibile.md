@@ -2,8 +2,8 @@
 layout: layouts/catena.njk
 title: "Verificato e illeggibile"
 date: 2026-11-27T14:00:00Z
-updated: 2026-12-07
-description: "La quasi-ipotesi di Riemann, Yang-Mills, una medaglia Fields davanti ai 722 articoli di OpenAI, Riemann certificata da Lean, la verifica che nessuno verifica, le biglie smistate per dimensione, la caverna della biologia e i modelli che cedono quando si insiste, una bottiglia di zinco sbagliata e i reticoli crittografici, le domande che restano da porre e un controesempio trovato da un risolutore: quattordici schede su che cosa garantisce una prova che nessuno ha capito."
+updated: 2026-12-20
+description: "La quasi-ipotesi di Riemann, Yang-Mills, una medaglia Fields davanti ai 722 articoli di OpenAI, Riemann certificata da Lean, la verifica che nessuno verifica, le biglie smistate per dimensione, la caverna della biologia e i modelli che cedono quando si insiste, una bottiglia di zinco sbagliata e i reticoli crittografici, le domande che restano da porre e un controesempio trovato da un risolutore: sedici schede su che cosa garantisce una prova che nessuno ha capito."
 tesi: "Quando una dimostrazione arriva verificata e illeggibile, la fiducia si sposta dalla comprensione alla catena dei verificatori; ma quella catena ha anelli che nessuno verifica, le definizioni, la traduzione dell'enunciato nel codice, il verificatore stesso, e il lavoro di capire ricade su una comunità che non ne riceve credito. La certificazione dice che una prova è corretta, e non dice che cosa abbiamo imparato."
 category: ["AI", "Epistemologia", "Scienza"]
 series: "Il risultato o la comprensione, II"
@@ -27,10 +27,12 @@ fonti:
   - 2026-11-30-hall-crittografia-reticoli-sciam
   - 2026-12-01-maciver-ai-matematica
   - 2026-12-02-klarreich-divisione-equa-quanta
+  - 2026-12-14-brooks-limiti-matematica-ai-newscientist
+  - 2026-12-17-anthropic-claude-conjectures
 controtesi: 2026-11-16-brooker-capire-cosa-abbiamo-costruito
 ---
 
-La prima parte di questa serie, il 27 ottobre, partiva da un caso solo, il controesempio alle equazioni di Navier-Stokes che OpenAI aveva trovato e che nessuno sapeva spiegare alla lavagna, e da lì si chiedeva se la ricerca cerchi il risultato o la comprensione. Un mese dopo i casi sono diventati una serie: centinaia di articoli in un giorno, la quasi-ipotesi di Riemann, la prima parte di Yang-Mills, e il 20 novembre l'ipotesi di Riemann stessa. Le quattordici schede che seguono danno per acquisito che le macchine sappiano dimostrare, e guardano a come si certifica una dimostrazione che nessuno ha capito, e a che cosa quella certificazione lascia scoperto. Una delle dimostrazioni è stata trovata da un matematico di Anthropic con Claude, e questa catena è scritta con un modello di Anthropic: va detto prima di cominciare.
+La prima parte di questa serie, il 27 ottobre, partiva da un caso solo, il controesempio alle equazioni di Navier-Stokes che OpenAI aveva trovato e che nessuno sapeva spiegare alla lavagna, e da lì si chiedeva se la ricerca cerchi il risultato o la comprensione. Un mese dopo i casi sono diventati una serie: centinaia di articoli in un giorno, la quasi-ipotesi di Riemann, la prima parte di Yang-Mills, e il 20 novembre l'ipotesi di Riemann stessa. Le sedici schede che seguono danno per acquisito che le macchine sappiano dimostrare, e guardano a come si certifica una dimostrazione che nessuno ha capito, e a che cosa quella certificazione lascia scoperto. Una delle dimostrazioni è stata trovata da un matematico di Anthropic con Claude, e questa catena è scritta con un modello di Anthropic: va detto prima di cominciare.
 
 ## Il risultato senza teoria
 
@@ -75,6 +77,10 @@ Anche un risultato confermato può dire meno di quanto sembri. Peter Hall, su *S
 Il mestiere, intanto, cambia unità di misura. David MacIver, sviluppatore con una formazione da matematico, racconta di aver sentito il terreno mancare quando Alpöge e Claude hanno dimostrato l'ipotesi di Riemann, e di averlo trovato anche entusiasmante.{% rif "2026-12-01-maciver-ai-matematica" %} Rispondere a domande matematiche è diventato molto più facile, porne di interessanti no: il mestiere misurava lo status sulle risposte, e ora si consuma in fretta la scorta di problemi aperti, finché qualcuno non avrà capito abbastanza da porne di nuovi. È la stessa preoccupazione di Duminil-Copin, detta da chi ne vede anche l'occasione.
 
 Erica Klarreich, su *Quanta*, racconta il caso opposto a quello di Riemann.{% rif "2026-12-02-klarreich-divisione-equa-quanta" %} Dal 2016 centinaia di articoli avevano dimostrato in casi particolari un criterio di divisione equa senza invidia, l'EFX, e quasi tutti credevano che valesse sempre. Un gruppo del Max Planck Institute ha tradotto il problema in una formula per un risolutore SAT, un programma che controlla casi, e in mezz'ora il risolutore ha trovato un insieme di preferenze per cui nessuna divisione EFX esiste. Il risultato era l'opposto di ciò che il campo, autori compresi, cercava di dimostrare. Qui la macchina non ha prodotto una prova illeggibile: ha prodotto un controesempio che chiunque può controllare, e che costringe a ripensare ciò che si credeva di aver capito.
+
+Michael Brooks, sul *New Scientist*, raccoglie i mesi in cui le aziende hanno annunciato un risultato dopo l'altro, da Erdős a Navier-Stokes a Riemann.{% rif "2026-12-14-brooks-limiti-matematica-ai-newscientist" %} Lance Fortnow, che a giugno scriveva che l'AI era lontana dai grandi problemi, ammette che quel post è invecchiato male, e ricorda che molte di queste dimostrazioni richiederanno anni di verifica. I matematici intervistati descrivono un modello che ha fatto della letteratura una mappa e vi trova collegamenti fra campi lontani: ci si possono permettere cento idee azzardate e novantanove fallimenti. Resta da vedere se saprà disegnare una mappa nuova e giustificare perché valga la pena esplorarla.
+
+Il 17 dicembre Anthropic ha presentato Claude Conjectures, un catalogo aperto di congetture in biologia prodotte da migliaia di agenti su dati genomici pubblici.{% rif "2026-12-17-anthropic-claude-conjectures" %} Ne sono uscite decine di migliaia di scoperte candidate; il catalogo ne raccoglie alcune centinaia, rifinite dagli scienziati dell'azienda, e per ciascuna offre una sovvenzione a chi voglia verificarla, con l'obbligo di pubblicare anche i risultati negativi. L'azienda avverte che alcune si riveleranno false. È un testo di Anthropic su un prodotto di Anthropic, letto qui con un modello di Anthropic. Quando le ipotesi diventano abbondanti, la competenza dello scienziato si sposta dal presidio di una singola connessione al governo della rete, e la verifica diventa il lavoro che le macchine affidano alle persone.
 
 <aside class="catena-apparato" aria-label="Tre fiducie">
 <p class="catena-apparato-label">Apparato · Tre fiducie</p>

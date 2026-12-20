@@ -2,7 +2,8 @@
 layout: layouts/catena.njk
 title: "Chi traccia la linea"
 date: 2026-12-15T14:20:00Z
-description: "Mach contro Planck, il femminicidio che «non esiste» come il PIL, gli ecosistemi che nessuno ha mappato, la disinformazione che vale l'1,7 o il 56,6 per cento, la crisi che dipendeva anche da come la si codificava, l'abitabilità che non è una soglia, l'AI Act che classifica per finalità dichiarata, il modello «critico» per il framework di chi lo vende, le etichette delle università cinesi, la Stanford Encyclopedia, il canone che dimentica di essere stato scelto, le mantidi ritoccate, i rilevatori che leggono lo stile e il codice a barre che parla: quattordici schede su chi traccia le categorie, e per che cosa."
+updated: 2026-12-20
+description: "Mach contro Planck, il femminicidio che «non esiste» come il PIL, gli ecosistemi che nessuno ha mappato, la disinformazione che vale l'1,7 o il 56,6 per cento, la crisi che dipendeva anche da come la si codificava, l'abitabilità che non è una soglia, l'AI Act che classifica per finalità dichiarata, il modello «critico» per il framework di chi lo vende, le etichette delle università cinesi, la Stanford Encyclopedia, il canone che dimentica di essere stato scelto, le mantidi ritoccate, i rilevatori che leggono lo stile e il codice a barre che parla: quindici schede su chi traccia le categorie, e per che cosa."
 tesi: "Le classificazioni possono essere ontologiche, quando pretendono di descrivere la cosa in sé, oppure soggettive in senso kantiano: non arbitrarie, ma legate all'uso che ne fa il soggetto che compie un'azione conoscitiva sulla materia. ENTIA appartiene esplicitamente alla seconda famiglia. Anche lì, però, un archivio è tanto più ricco quanto più è ricca la conoscenza del mondo di chi lo ordina, e questo reintroduce un controllo esterno, che venga dal referente o dall'intertestualità. I guai cominciano quando una classificazione d'uso si presenta come una proprietà della cosa, e nessuno dichiara chi l'ha tracciata e a che cosa serve."
 category: ["Epistemologia", "Editoria", "Filosofia"]
 series: "Classificare per l’uso, II"
@@ -26,10 +27,11 @@ fonti:
   - 2026-10-16-boodman-citizen-science-slop-nyt
   - 2023-07-10-liang-rilevatori-non-madrelingua-patterns
   - 2026-02-05-giulieri-gs1-web-vocabulary
+  - 2026-12-18-allsop-trump-strategia-dei-nomi-newyorker
 controtesi: 2026-02-05-giulieri-gs1-web-vocabulary
 ---
 
-[Classificare per l’uso](/writings/2026-12-07-classificare-per-luso-come-fatta-entia/), la prima parte di questa serie, racconta com'è fatta ENTIA, la notazione con cui è ordinato questo sito, e la distingue dalle classificazioni per soggetto: la funzione di un testo appartiene al rapporto fra il pezzo e la collezione che lo tiene. Questa catena porta la domanda fuori dall'archivio. Le quattordici schede che seguono sono quasi tutte già pubblicate, e qui vengono lette per una cosa sola: chi traccia la linea fra una categoria e l'altra, con quale pretesa, e a quale scopo. Una scheda cita un incidente documentato nella scheda tecnica di un modello di Anthropic, e questa catena è scritta con un modello di Anthropic.
+[Classificare per l’uso](/writings/2026-12-07-classificare-per-luso-come-fatta-entia/), la prima parte di questa serie, racconta com'è fatta ENTIA, la notazione con cui è ordinato questo sito, e la distingue dalle classificazioni per soggetto: la funzione di un testo appartiene al rapporto fra il pezzo e la collezione che lo tiene. Questa catena porta la domanda fuori dall'archivio. Le quindici schede che seguono sono quasi tutte già pubblicate, e qui vengono lette per una cosa sola: chi traccia la linea fra una categoria e l'altra, con quale pretesa, e a quale scopo. Una scheda cita un incidente documentato nella scheda tecnica di un modello di Anthropic, e questa catena è scritta con un modello di Anthropic.
 
 ## Due modi di classificare
 
@@ -62,6 +64,8 @@ Victor Storchan, su *Le Grand Continent*, racconta un'altra classificazione d'us
 Xia Xiaoyan, sul *China Science Daily*, mette in guardia da una classificazione d'uso imposta dall'alto.{% rif "2026-03-24-xia-valutazione-differenziata-universita-cina" %} La valutazione differenziata delle università cinesi sostituisce la graduatoria unica con scale diverse per tipi diversi di ateneo, e Shanghai ha collegato i risultati all'assegnazione dei fondi. Il rischio che indica è che la competizione sugli indicatori diventi una competizione attorno alle nuove etichette di classificazione: gli atenei inseguiranno la categoria più premiata. Una classificazione per funzione, quando decide i soldi, diventa un bersaglio come qualunque numero.
 
 {% scheda "2026-03-24-xia-valutazione-differenziata-universita-cina" %}
+
+Jon Allsop, sul *New Yorker*, mette in fila la stessa imposizione dall'alto applicata ai nomi.{% rif "2026-12-18-allsop-trump-strategia-dei-nomi-newyorker" %} Il Dipartimento della Difesa è tornato a chiamarsi Dipartimento della Guerra, il Golfo del Messico è diventato Golfo d'America e l'Associated Press è stata esclusa da alcuni incontri per non aver adottato il nuovo nome; a fine novembre Trump ha preteso che l'intelligenza artificiale si chiami «Super Intelligence». Allsop nota che alcune ridenominazioni hanno un merito, «Guerra» descrive il Pentagono meglio di «Difesa», e che il golfo su cui si affaccia Hormuz è persiano o arabico secondo chi parla. Dare un nome è un atto di potere, e la domanda su chi possa farlo, con quali ragioni e con quale capacità di imporlo, esisteva prima di Trump e gli sopravviverà. È la stessa domanda di questa catena, posta alla parola invece che alla categoria.
 
 ## Il controllo che rientra dalla finestra
 

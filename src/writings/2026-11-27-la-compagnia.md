@@ -2,8 +2,8 @@
 layout: layouts/catena.njk
 title: "La Compagnia"
 date: 2026-11-27T14:15:00Z
-updated: 2026-12-01
-description: "La Compagnia delle Indie letta due volte da William Dalrymple, le dimissioni e il reintegro di Jensen Huang, i chip di contrabbando verso la Cina, il prospetto di Anthropic, il trust che si muove piano, il culto apocalittico quotato, i dipendenti che vorrebbero rallentare e il paradiso di Etzler: dodici schede su che cosa un'impresa prende in prestito dallo Stato quando diventa troppo importante."
+updated: 2026-12-20
+description: "La Compagnia delle Indie letta due volte da William Dalrymple, le dimissioni e il reintegro di Jensen Huang, i chip di contrabbando verso la Cina, il prospetto di Anthropic, il trust che si muove piano, il culto apocalittico quotato, i dipendenti che vorrebbero rallentare e il paradiso di Etzler: quattordici schede su che cosa un'impresa prende in prestito dallo Stato quando diventa troppo importante."
 tesi: "Un'impresa che diventa indispensabile prende in prestito dallo Stato ciò che le serve, la protezione, il salvataggio, una politica estera, senza prenderne la responsabilità verso il pubblico. Che il potere si concentri in un fondatore o in una struttura disegnata per proteggere una missione, il rischio finisce su pochissime persone, e quando quelle persone vacillano a salvarle è lo Stato, come nel 1773."
 category: ["AI", "Storia", "Politica"]
 lang: "🇮🇹 Italiano"
@@ -23,10 +23,12 @@ fonti:
   - 2026-11-18-lepore-anthropic-paradiso-newyorker
   - 2026-11-24-thompson-eccezione-individuale-stratechery
   - 2026-11-26-economist-compagnia-indie-anthropic
+  - 2026-12-17-lipton-campagna-influenza-nvidia-nyt
+  - 2026-12-17-roach-nazionalizzare-ai-ft
 controtesi: 2026-11-24-thompson-eccezione-individuale-stratechery
 ---
 
-Nel mese di novembre due fatti hanno occupato le pagine economiche quasi negli stessi giorni: la caduta e il ritorno di Jensen Huang alla guida di Nvidia, e la quotazione di Anthropic. Le dodici schede che seguono li leggono insieme, e li leggono attraverso un precedente che William Dalrymple propone da anni, la Compagnia britannica delle Indie Orientali. Metà della catena riguarda Anthropic, e la catena è scritta con un modello di Anthropic: chi legge ne tenga conto, anche dove il giudizio sembra favorevole o severo.
+Nel mese di novembre due fatti hanno occupato le pagine economiche quasi negli stessi giorni: la caduta e il ritorno di Jensen Huang alla guida di Nvidia, e la quotazione di Anthropic. Le quattordici schede che seguono li leggono insieme, e li leggono attraverso un precedente che William Dalrymple propone da anni, la Compagnia britannica delle Indie Orientali. Metà della catena riguarda Anthropic, e la catena è scritta con un modello di Anthropic: chi legge ne tenga conto, anche dove il giudizio sembra favorevole o severo.
 
 ## Lo Stato travestito da mercante
 
@@ -48,6 +50,8 @@ La politica estera, intanto, segue il bilancio. Emily Kilcrease e Vivek Chilukur
 
 {% scheda "2026-11-24-kilcrease-chilukuri-scandalo-nvidia-foreignaffairs" %}
 
+Un'inchiesta del *New York Times* firmata da Eric Lipton e colleghi ricostruisce che cosa l'impresa abbia comprato a Washington prima della caduta.{% rif "2026-12-17-lipton-campagna-influenza-nvidia-nyt" %} Dopo che nell'aprile 2025 l'amministrazione aveva bloccato le vendite in Cina del chip H20, Nvidia è passata da cinque lobbisti a una trentina, ha incaricato società di Washington di colpire gli analisti favorevoli ai controlli, compilando liste di ricercatori legati alla RAND Corporation, e ha versato 25 milioni di dollari per la sala da ballo della Casa Bianca; oltre 250 account con ogni probabilità falsi hanno pubblicato migliaia di messaggi contro i controlli. In pochi mesi una dozzina di funzionari favorevoli ai controlli ha lasciato l'amministrazione. La campagna ha vinto nel breve periodo e si è rovesciata quando è diventata pubblica la relazione di Huang con una persona ritenuta legata all'intelligence cinese. È il Parlamento comprato con le azioni della Compagnia, nella versione del 2026.
+
 ## La missione
 
 Anthropic ha scelto la strada opposta al culto del fondatore, o almeno così si presenta. Il prospetto depositato presso la SEC il 2 novembre descrive una public benefit corporation con cinque classi di azioni.{% rif "2026-11-02-anthropic-prospetto-s1-sec" %} I ricavi passano da 41 milioni di dollari nel 2023 a 33,2 miliardi nei primi nove mesi del 2026, e le perdite crescono con loro, fino a 104 miliardi nello stesso periodo. Un'unica azione di classe F, intestata alla società dei sette cofondatori, porta il 50,1 per cento dei voti; un'unica azione di classe T permette al Long-Term Benefit Trust, cinque fiduciari senza interessi finanziari nella società, di eleggere la maggioranza del consiglio. È una struttura disegnata perché la missione sopravviva agli azionisti.
@@ -65,6 +69,8 @@ Jasmine Sun, che negli ultimi due anni ha parlato con decine di dipendenti di An
 Jill Lepore, sul *New Yorker*, mette il prospetto accanto a un altro invito a investire.{% rif "2026-11-18-lepore-anthropic-paradiso-newyorker" %} Nel 1833, a Pittsburgh, John Adolphus Etzler offriva azioni da venti dollari in un'associazione che con il sole, il vento e le macchine avrebbe portato il paradiso in dieci anni. Anthropic ha macchine che funzionano davvero, e Lepore la giudica, fra le grandi aziende dell'AI, di gran lunga la più responsabile sul piano etico. Ma a decidere che cosa sia il beneficio pubblico sono i sette cofondatori: il paradiso lo disegna un gruppo piccolissimo di persone. La struttura che doveva proteggere la missione dagli azionisti la consegna a chi l'ha scritta.
 
 L'*Economist* ha fatto lo stesso accostamento nei giorni della quotazione, partendo dall'altra parte.{% rif "2026-11-26-economist-compagnia-indie-anthropic" %} Anthropic, con meno di sei anni, ha fatto la più grande quotazione di sempre e vale più di mille miliardi di dollari, e il precedente più vicino, per il settimanale, è la Compagnia: nate entrambe da un imperativo geopolitico, allora superare olandesi e portoghesi, oggi superare la Cina, e protette entrambe da privilegi pubblici, allora il monopolio della corona, oggi i limiti all'esportazione dei chip. Il difetto comune che indica è il problema principale-agente: i direttori della Compagnia a Londra non controllavano che cosa facessero i loro agenti in India, e gli ingegneri di Anthropic non possono sapere che cosa faranno i loro. Dalrymple guardava a ciò che l'impresa prende dallo Stato; l'*Economist* aggiunge ciò che sfugge all'impresa stessa.
+
+Stephen Roach, che ha presieduto Morgan Stanley Asia e scrive di non aver mai sostenuto prima una nazionalizzazione, sul *Financial Times* chiede di nazionalizzare i laboratori americani di frontiera e la catena di fornitura costruita attorno a Nvidia, o almeno di darne il controllo allo Stato con azioni speciali.{% rif "2026-12-17-roach-nazionalizzare-ai-ft" %} Le ragioni sono quattro: un'infrastruttura che assorbirebbe il 3,6 per cento del PIL, più del triplo delle rivoluzioni tecnologiche precedenti, flussi di cassa che diventano negativi, il governo delle imprese e dei controlli sui chip, e il rischio esistenziale che gli stessi capi dell'industria evocano. Che un economista di mercato arrivi a questa proposta è il dato più rilevante: la critica della bolla e il discorso sull'estinzione si saldano in una sola richiesta. È il 1773 visto in anticipo: quando l'impresa diventa troppo importante, lo Stato non si limita a salvarla e chiede di governarla.
 
 <aside class="catena-apparato" aria-label="Che cosa prende in prestito dallo Stato">
 <p class="catena-apparato-label">Apparato · Che cosa prende in prestito dallo Stato</p>
