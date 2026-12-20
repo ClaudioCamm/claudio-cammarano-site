@@ -2647,7 +2647,8 @@ module.exports = [
       { title: "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption", url: "/curated/2026-12-01-thompson-software-paradigma-ai-stratechery/", _source: "curated" },
       { title: "How I used a swarm of AI agents to create a site contextualising Italy’s crime numbers", url: "/curated/2026-12-08-ottaviani-sciame-agenti-atlante-reuters/", _source: "curated" },
       { title: "Harry Potter publisher gets initial €8.6m payout from Anthropic in record copyright settlement", url: "/curated/2026-12-07-bloomsbury-anthropic-prima-rata-euronews/", _source: "curated" },
-      { title: "Large-scale online deanonymization with LLMs", url: "/curated/2026-02-25-lermen-deanonimizzazione-llm-arxiv/", _source: "curated" }
+      { title: "Large-scale online deanonymization with LLMs", url: "/curated/2026-02-25-lermen-deanonimizzazione-llm-arxiv/", _source: "curated" },
+      { title: "Hg invests in new AI venture alongside Anthropic", url: "/curated/2026-11-03-hg-anthropic-societa-trasformazione-ai/", _source: "curated" }
     ]
   },
   {
@@ -7547,7 +7548,8 @@ module.exports = [
       { title: "Not Even Wrong 1: AI and the Labour Market, From Frey–Osborne to ChatGPT, 2012–2026", url: "/curated/2026-06-10-floridi-not-even-wrong-1-lavoro-ssrn/", _source: "curated" },
       { title: "What Are Companies Getting for All That A.I. Spending?", url: "/curated/2026-08-03-depillis-tokenomics-nyt/", _source: "curated" },
       { title: "Management consulting is not a thin wrapper on intelligence", url: "/curated/2026-11-23-kapoor-moshtagi-consulenza-normaltech/", _source: "curated" },
-      { title: "The future of marketing: Unlocking enterprise growth with AI", url: "/curated/2026-12-01-mckinsey-futuro-marketing-ai/", _source: "curated" }
+      { title: "The future of marketing: Unlocking enterprise growth with AI", url: "/curated/2026-12-01-mckinsey-futuro-marketing-ai/", _source: "curated" },
+      { title: "Hg invests in new AI venture alongside Anthropic", url: "/curated/2026-11-03-hg-anthropic-societa-trasformazione-ai/", _source: "curated" }
     ]
   }
 
