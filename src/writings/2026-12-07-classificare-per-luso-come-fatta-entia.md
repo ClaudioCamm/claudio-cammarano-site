@@ -223,20 +223,20 @@ Nessuno dei due esperimenti è stato fatto, e il secondo lo può fare chiunque, 
 
 ## Bibliografia
 
-BORGES, Jorge Luis, «El idioma analítico de John Wilkins», *La Nación*, Buenos Aires, 8 febbraio 1942; poi in *Otras inquisiciones (1937-1952)*, Buenos Aires, Sur, 1952 (trad. it. *Altre inquisizioni*, Milano, Feltrinelli).
+BARTOC, [«Epistemic Notation for Texts In Archives»](https://bartoc.org/en/node/21175), scheda 21175, in *BARTOC. Basic Register of Thesauri, Ontologies & Classifications*, 2026.
+
+BORGES, Jorge Luis, «El idioma analítico de John Wilkins», *La Nación*, Buenos Aires, 8 febbraio 1942; poi in [*Otras inquisiciones (1937-1952)*](https://openlibrary.org/works/OL110917W), Buenos Aires, Sur, 1952 (trad. it. *Altre inquisizioni*, Milano, Feltrinelli).
 
 CAMMARANO, Claudio, [*ENTIA — Epistemic Notation for Texts In Archives*](https://doi.org/10.5281/zenodo.23303451), Zenodo, 2026 (DOI concettuale: risolve all'ultima versione).
 
-[*Epistemic Notation for Texts In Archives*](https://bartoc.org/en/node/21175), scheda 21175, in *BARTOC. Basic Register of Thesauri, Ontologies & Classifications*, 2026.
+DERRIDA, Jacques, [*Mal d’archive. Une impression freudienne*](https://openlibrary.org/works/OL15211163W), Parigi, Galilée, 1995.
 
-DERRIDA, Jacques, *Mal d’archive. Une impression freudienne*, Parigi, Galilée, 1995.
-
-FOUCAULT, Michel, *Les mots et les choses. Une archéologie des sciences humaines*, Parigi, Gallimard, 1966 (trad. it. *Le parole e le cose. Un’archeologia delle scienze umane*, Milano, Rizzoli, 1967).
+FOUCAULT, Michel, [*Les mots et les choses. Une archéologie des sciences humaines*](https://openlibrary.org/works/OL10477605W), Parigi, Gallimard, 1966 (trad. it. *Le parole e le cose. Un’archeologia delle scienze umane*, Milano, Rizzoli, 1967).
 
 GNOLI, Claudio, [*Integrative Levels Classification*](https://www.iskoi.org/ilc/), sito del progetto, ISKO Italia, dal 2004.
 
-GNOLI, Claudio, ["Integrative Levels Classification (ILC)"](https://isko.org/cyclo/ilc), in *ISKO Encyclopedia of Knowledge Organization*, a cura di Birger Hjørland e Claudio Gnoli, versione 1.4, 2024.
+GNOLI, Claudio, [«Integrative Levels Classification (ILC)»](https://isko.org/cyclo/ilc), in *ISKO Encyclopedia of Knowledge Organization*, a cura di Birger Hjørland e Claudio Gnoli, versione 1.4, 2024.
 
-MARTÍNEZ-ÁVILA, Daniel, ["BISAC Subject Headings List"](https://www.isko.org/cyclo/bisac), *Knowledge Organization*, vol. 43, n. 8, 2016, pp. 655-662; anche in *ISKO Encyclopedia of Knowledge Organization*, a cura di Birger Hjørland e Claudio Gnoli.
+MARTÍNEZ-ÁVILA, Daniel, [«BISAC: Book Industry Standards and Communications»](https://doi.org/10.5771/0943-7444-2016-8-655), *Knowledge Organization*, vol. 43, n. 8, 2016, pp. 655-662; anche come [«BISAC Subject Headings List»](https://www.isko.org/cyclo/bisac) in *ISKO Encyclopedia of Knowledge Organization*, a cura di Birger Hjørland e Claudio Gnoli.
 
-MARTÍNEZ-ÁVILA, Daniel, ["Reader-interest classifications"](https://www.isko.org/cyclo/ric), *Knowledge Organization*, vol. 44, n. 3, 2017, pp. 234-246; anche in *ISKO Encyclopedia of Knowledge Organization*, a cura di Birger Hjørland e Claudio Gnoli.
+MARTÍNEZ-ÁVILA, Daniel, [«Reader-interest Classifications: An Alternative Arrangement for Libraries»](https://doi.org/10.5771/0943-7444-2017-3-234), *Knowledge Organization*, vol. 44, n. 3, 2017, pp. 234-246; anche, come [«Reader-interest classifications»](https://www.isko.org/cyclo/ric), in *ISKO Encyclopedia of Knowledge Organization*, a cura di Birger Hjørland e Claudio Gnoli.

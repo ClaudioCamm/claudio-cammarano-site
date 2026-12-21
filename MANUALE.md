@@ -183,10 +183,24 @@ Tabella markdown:
 
 ---
 
-## Bibliografia essenziale
+## Bibliografia
 
-Cognome, N. (Anno). *Titolo*. Città: Editore.
+COGNOME, Nome, [*Titolo*](https://doi.org/…), Città, Editore, anno.
 ```
+
+### Bibliografia — la forma dei saggi (codificata il 21/12/2026)
+
+Una voce per paragrafo, in ordine alfabetico per cognome. Ogni voce rimanda a qualcosa di preciso: il link sta sul titolo.
+
+- **Autore**: COGNOME in maiuscolo, poi il nome per esteso. Due autori: «COGNOME, Nome e Nome COGNOME»; curatela: «(a cura di)».
+- **Libro**: `COGNOME, Nome, [*Titolo*](link), Città, Editore, anno.` La città in italiano (Parigi, Londra, Monaco).
+- **Articolo o capitolo**: `COGNOME, Nome, [«Titolo»](link), *Rivista*, vol. N, n. N, anno, pp. N-N.` Per i capitoli: `in Nome COGNOME (a cura di), *Volume*, Città, Editore, anno, pp. N-N.`
+- **Traduzione italiana** tra parentesi in coda: `(trad. it. *Titolo*, Città, Editore, anno)`.
+- **Voce senza autore** (registri, schede): l'ente al posto del cognome, in maiuscolo (BARTOC, …).
+- **Il link**, in quest'ordine di preferenza: DOI (`https://doi.org/…`); pagina dell'opera su Open Library (`https://openlibrary.org/works/OL…W`); URL stabile della fonte (pagina dell'editore, articolo del giornale, voce di enciclopedia). Niente link a librerie online. Titoli, volumi e pagine si verificano sulla fonte del link, non a memoria.
+- Il titolo della sezione è `## Bibliografia`.
+
+Il colore viene dal contesto: blu nei saggi, verde nel Lab (vedi §3).
 
 ### Shortcode disponibili
 
@@ -397,6 +411,10 @@ title: "Note title"
 date: 2026-07-03
 ---
 ```
+
+### Riferimenti — la forma dei saggi, in inglese e in verde
+
+Le note del Lab usano la stessa forma delle bibliografie dei saggi (vedi §1, «Bibliografia»), con il titolo di sezione `## References` e le convenzioni inglesi: città in inglese (Paris, Milan), «and» fra due autori, «(eds.)» per i curatori, titoli di articoli e capitoli fra virgolette alte ("…"), traduzioni come `(Eng. tr. *Title*, City, Publisher, year)`. Nessuna classe da aggiungere: nel corpo delle note del Lab link e grassetti sono verdi per regola di stile (`tavole.css`, `.article-full--lab`).
 
 ### Campi opzionali
 ```yaml

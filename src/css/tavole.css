@@ -979,3 +979,11 @@ html[lang="en"] main p a:not([class]):hover{text-decoration-color:currentColor}
 /* Home, tavola II: PDF ed ePub accanto alla durata (15/12/2026) */
 .tv-min span .tv-eb,.tv-barra span .tv-eb{font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;border-bottom:1px solid currentColor;text-decoration:none}
 .tv-min span .tv-eb{color:var(--color-primary)}
+
+/* Lab (21/12/2026): l'enfasi del Lab e' verde, non blu. Grassetti e link nel
+   corpo delle note prendono il verde della ricerca; le bibliografie seguono la
+   forma dei saggi (MANUALE.md, "Bibliografia") e quindi diventano verdi da sole. */
+.article-full--lab .article-body strong{color:var(--color-lab-text)}
+.article-full--lab .article-body a:not([class]){color:var(--color-lab-text)}
+.lab-figure{margin:var(--spacing-lg,2rem) 0}
+.lab-figure figcaption{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.78em;color:var(--color-text-hint);margin-top:.6em}
