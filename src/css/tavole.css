@@ -987,3 +987,16 @@ html[lang="en"] main p a:not([class]):hover{text-decoration-color:currentColor}
 .article-full--lab .article-body a:not([class]){color:var(--color-lab-text)}
 .lab-figure{margin:var(--spacing-lg,2rem) 0}
 .lab-figure figcaption{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.78em;color:var(--color-text-hint);margin-top:.6em}
+
+/* === Lab: colonna «In the programme» (21/12/2026) ===
+   La colonna dei saggi italiani, in verde ricerca: claim, Readings, concetti. */
+.curated-rail--ricerca .curated-rail-label,.rr-k,.rr-claim b{color:#0F6E56}
+.rr-k{font-family:var(--font-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin:18px 0 6px}
+.curated-rail--ricerca a.rr-claim,.curated-rail--ricerca a.rr-read{display:block;text-decoration:none;color:inherit;padding:8px 0;border-bottom:1px solid var(--color-border);font-size:14px;line-height:1.45}
+.rr-claim b{font-family:var(--font-mono);font-size:12px;font-weight:600;margin-right:2px}
+.curated-rail--ricerca a.rr-read{font-family:var(--font-display);font-size:16px;line-height:1.3}
+.rr-read span{display:block;font-family:var(--font-mono);font-size:11px;color:var(--color-text-light);margin-bottom:2px}
+.curated-rail--ricerca a.rr-claim:hover,.curated-rail--ricerca a.rr-read:hover{color:#0F6E56}
+.rr-conc{display:flex;flex-wrap:wrap;gap:6px;margin:0}
+.curated-rail--ricerca .rr-conc a{font-family:var(--font-mono);font-size:11.5px;border:1px solid #0F6E56;color:#0F6E56;border-radius:2px;padding:2px 7px;text-decoration:none}
+@media (prefers-color-scheme:dark){.curated-rail--ricerca .curated-rail-label,.rr-k,.rr-claim b,.curated-rail--ricerca a.rr-claim:hover,.curated-rail--ricerca a.rr-read:hover{color:#57B79E}.curated-rail--ricerca .rr-conc a{color:#57B79E;border-color:#57B79E}}

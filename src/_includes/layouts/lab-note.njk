@@ -3,6 +3,10 @@ layout: layouts/base.njk
 og_type: article
 lang: en
 ---
+<script>
+// la preferenza sulla colonna laterale vale anche qui (stessa chiave dei saggi)
+try { if (localStorage.getItem('curatedRailClosed') === '1') document.documentElement.classList.add('rail-closed'); } catch (e) {}
+</script>
 
 <script type="application/ld+json">
 {
@@ -52,6 +56,32 @@ lang: en
     {% set aiLangKey = "en" %}{% set aiMethodNote = true %}{% include "components/ai-notation.njk" %}
   </div>
 </article>
+
+{% set prog = page.url | inProgramma(content) %}
+{% if prog %}
+<aside class="curated-rail curated-rail--ricerca" data-pagefind-ignore aria-label="In the programme">
+  <div class="curated-rail-head">
+    <p class="curated-rail-label">In the programme</p>
+    <button class="curated-rail-close" id="curated-rail-close" aria-label="Close the column" title="More air">×</button>
+  </div>
+  {% if prog.claims.length %}<p class="rr-k">Claims</p>
+  {% for c in prog.claims %}<a class="rr-claim" href="{{ c.url }}"><b>{{ c.n }}</b> {{ c.gist }}</a>{% endfor %}{% endif %}
+  {% if prog.readings.length %}<p class="rr-k">Readings</p>
+  {% for r in prog.readings %}<a class="rr-read" href="{{ r.url }}"><span>{{ r.short }}{% if r.year %} {{ r.year }}{% endif %}</span>{{ r.display }}</a>{% endfor %}{% endif %}
+  {% if prog.concepts.length %}<p class="rr-k">Concepts</p>
+  <p class="rr-conc">{% for k in prog.concepts %}<a class="rr-c" href="{{ k.url }}">{{ k.en }}</a>{% endfor %}</p>{% endif %}
+</aside>
+<button class="curated-rail-reopen" id="curated-rail-reopen" data-pagefind-ignore aria-label="Reopen the column">In the programme</button>
+<script>
+(function() {
+  var c = document.getElementById('curated-rail-close'), r = document.getElementById('curated-rail-reopen');
+  if (!c || !r) return;
+  function set(x) { document.documentElement.classList.toggle('rail-closed', x); try { localStorage.setItem('curatedRailClosed', x ? '1' : '0'); } catch (e) {} }
+  c.addEventListener('click', function() { set(true); });
+  r.addEventListener('click', function() { set(false); });
+})();
+</script>
+{% endif %}
 
 {% set prevPost = collections.lab | getPrevPost(page.url) %}
 {% set nextPost = collections.lab | getNextPost(page.url) %}
