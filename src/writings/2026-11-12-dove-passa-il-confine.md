@@ -2,8 +2,8 @@
 layout: layouts/catena.njk
 title: "Dove passa il confine"
 date: 2026-11-12T10:35:00Z
-updated: 2026-12-15
-description: "Descola e Latour, i canti omerici, il faro delle storie generate, Sellars e lo spazio delle ragioni, una dimostrazione che nessuno ha capito, la scala di Gödel, la giuria di Lilburne, il corpo che ha qualcosa da perdere, Nagel, il metabolismo del cervello e la coscienza senza io: quattordici schede su che cosa diventa un modello linguistico a seconda di chi lo guarda."
+updated: 2026-12-22
+description: "Descola e Latour, i canti omerici, il faro delle storie generate, Sellars e lo spazio delle ragioni, una dimostrazione che nessuno ha capito, la scala di Gödel, la giuria di Lilburne, il corpo che ha qualcosa da perdere, Nagel, il metabolismo del cervello e la coscienza senza io: quindici schede su che cosa diventa un modello linguistico a seconda di chi lo guarda."
 tesi: "La domanda su che cosa sia un modello linguistico non ha una risposta di natura: ogni cultura traccia a modo suo il confine fra persone e cose, e i moderni lo tracciano in un modo quando ne parlano e in un altro quando lo praticano. Classificare un modello rivela l'ontologia di chi lo classifica, e il confine, di fatto, si decide nelle pratiche, l'allineamento, la verifica, le istituzioni in cui si sta da pari, più che nelle definizioni."
 category: ["AI", "Filosofia"]
 series: "L’attante zero, IV"
@@ -27,10 +27,11 @@ fonti:
   - 2026-11-18-levy-nagel-coscienza-ai-wired
   - 2026-11-27-colaco-haueis-metabolismo-mente-aeon
   - 2026-12-04-wright-metzinger-stati-alterati-aeon
+  - 2026-12-21-sahlins-neanderthal-scienza-finzione-aeon
 controtesi: 2026-10-31-descola-ia-animalita-grandcontinent
 ---
 
-Le prime tre parti di questa serie hanno posto la stessa domanda a oggetti diversi: quanti agenti ci sono davvero quando una macchina agisce. La prima ha mostrato che l'allineamento dei modelli codifica un'etica occidentale presentata come universale; la seconda ha messo a confronto l'altruismo efficace, che nella stanza vede due agenti, con l'attante zero, che ne vede uno; la terza si è chiesta se prima di cercare qualcuno in casa non convenga chiedersi se la domanda sia ben posta. Questa quarta parte fa un passo indietro e si chiede da dove venga la domanda stessa. Philippe Descola, in un saggio su *Le Grand Continent*, scrive che per un antropologo non esiste un'umanità universale: ogni collettivo la definisce in base a ciò che lo separa dagli altri esseri.{% rif "2026-10-31-descola-ia-animalita-grandcontinent" %} Se è così, chiedere che cosa sia un modello linguistico significa chiedere dove una cultura mette il proprio confine, e le quattordici schede che seguono mostrano che quel confine si traccia più nelle pratiche che nelle definizioni.
+Le prime tre parti di questa serie hanno posto la stessa domanda a oggetti diversi: quanti agenti ci sono davvero quando una macchina agisce. La prima ha mostrato che l'allineamento dei modelli codifica un'etica occidentale presentata come universale; la seconda ha messo a confronto l'altruismo efficace, che nella stanza vede due agenti, con l'attante zero, che ne vede uno; la terza si è chiesta se prima di cercare qualcuno in casa non convenga chiedersi se la domanda sia ben posta. Questa quarta parte fa un passo indietro e si chiede da dove venga la domanda stessa. Philippe Descola, in un saggio su *Le Grand Continent*, scrive che per un antropologo non esiste un'umanità universale: ogni collettivo la definisce in base a ciò che lo separa dagli altri esseri.{% rif "2026-10-31-descola-ia-animalita-grandcontinent" %} Se è così, chiedere che cosa sia un modello linguistico significa chiedere dove una cultura mette il proprio confine, e le quindici schede che seguono mostrano che quel confine si traccia più nelle pratiche che nelle definizioni.
 
 ## Il confine come ontologia
 
@@ -41,6 +42,8 @@ Valentin Denis, intervistato su *Le Grand Continent* a proposito del suo libro s
 {% scheda "2026-11-11-denis-descola-latour-grand-partage-grandcontinent" %}
 
 Applicata ai modelli linguistici, la controversia descrive con precisione il nostro imbarazzo. Quando ne parliamo siamo naturalisti, e chiediamo se dentro ci sia coscienza, comprensione, intenzione; quando li usiamo li trattiamo come interlocutori, colleghi, revisori, e diciamo «gli ho chiesto» e «mi ha risposto». La domanda teorica e la pratica quotidiana tracciano due confini diversi, ed è la seconda, se Latour ha ragione, a dire che cosa crediamo davvero.
+
+Peter Sahlins, su *Aeon*, guarda il confine dal lato dell'umano quasi uguale.{% rif "2026-12-21-sahlins-neanderthal-scienza-finzione-aeon" %} L'Europa aveva inventato il Neanderthal prima di trovarlo: l'uomo selvatico medievale e la follia di Yvain in Chrétien de Troyes preparano la figura che i fossili della valle di Neander, nel 1856, avrebbero riempito, e da allora scienza e narrativa si correggono a vicenda. Ciò che Sahlins chiama complesso di superiorità del Sapiens è il modo in cui misuriamo ogni altra mente sulla distanza dalla nostra. Dove la somiglianza è più forte, la differenza diventa più difficile da pensare, ed è proprio il caso dei modelli linguistici.
 
 ## Né pappagallo né dio
 

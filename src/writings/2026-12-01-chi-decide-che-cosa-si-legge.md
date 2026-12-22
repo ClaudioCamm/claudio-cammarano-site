@@ -2,8 +2,8 @@
 layout: layouts/catena.njk
 title: "Chi decide che cosa si legge"
 date: 2026-12-01T11:00:00Z
-updated: 2026-12-07
-description: "Gli adulti che leggono e giocano da bambini, i ragazzi che non trovano protagonisti, quattordicimila romanzi autopubblicati con l'AI, tre premi con la stessa storia, il primo giorno di GTA VI, i librai di Daunt, la Stanford Encyclopedia, Blackwater a puntate, il romance degli oggetti senzienti, la censura per proprietà e i quotidiani in inglese: undici schede su chi sceglie che cosa arriva al lettore quando l'offerta cresce per quantità."
+updated: 2026-12-22
+description: "Gli adulti che leggono e giocano da bambini, i ragazzi che non trovano protagonisti, quattordicimila romanzi autopubblicati con l'AI, tre premi con la stessa storia, il primo giorno di GTA VI, i librai di Daunt, la Stanford Encyclopedia, Blackwater a puntate, il romance degli oggetti senzienti, la censura per proprietà e i quotidiani in inglese: dodici schede su chi sceglie che cosa arriva al lettore quando l'offerta cresce per quantità."
 tesi: "Quando l'offerta cresce per quantità, con l'AI ma non solo, il valore si sposta su chi seleziona: il libraio, l'editore, la redazione che lascia fuori. La stessa selezione può però perdere i lettori che non cerca, e quando passa per la proprietà diventa censura senza che nessuno debba ordinarla. Conta chi sceglie, con quale criterio e per conto di chi."
 category: ["Editoria", "Cultura", "AI"]
 lang: "🇮🇹 Italiano"
@@ -22,10 +22,11 @@ fonti:
   - 2026-10-24-gambaro-quotidiani-ricavi-mediatrends
   - 2026-11-05-nguyen-ragazzi-lettura-protagonisti-atlantic
   - 2026-12-02-wu-romance-oggetti-senzienti-nyt
+  - 2026-12-20-semafor-media-gusto-critica-musicale
 controtesi: 2026-11-05-nguyen-ragazzi-lettura-protagonisti-atlantic
 ---
 
-Il mercato del libro discute da anni di quanto si legga. Le undici schede di questa catena spostano la domanda su chi decida che cosa arriva al lettore, in un momento in cui l'offerta cresce più in fretta dei lettori e una parte di quella crescita la scrive una macchina. Rispondono con una figura che il mestiere conosce bene e che il discorso pubblico tende a dimenticare: chi seleziona.
+Il mercato del libro discute da anni di quanto si legga. Le dodici schede di questa catena spostano la domanda su chi decida che cosa arriva al lettore, in un momento in cui l'offerta cresce più in fretta dei lettori e una parte di quella crescita la scrive una macchina. Rispondono con una figura che il mestiere conosce bene e che il discorso pubblico tende a dimenticare: chi seleziona.
 
 ## Il lettore che c'è
 
@@ -56,6 +57,8 @@ Che la selezione non riguardi solo il testo lo mostra Georgia Gee, sul *New York
 {% scheda "2026-11-28-gee-blackwater-mcdowell-europa-nyt" %}
 
 C'è anche una selezione che gli editori non fanno e i lettori sì. Ash Wu, sul *New York Times*, racconta il romance degli oggetti senzienti, racconti brevi e quasi tutti autopubblicati in cui porte, aerei e alberi di Natale diventano partner sentimentali.{% rif "2026-12-02-wu-romance-oggetti-senzienti-nyt" %} Vera Valentine dice di aver venduto circa 110.000 copie di un libro su una porta, e secondo Circana BookScan le vendite di romance sono più che raddoppiate dal 2021. Il mercato cresce dividendosi in nicchie che l'editoria tradizionale non vedeva e che i lettori trovano da soli. È il rovescio del catalogo diluito di Chakrabarty: la stessa autopubblicazione che moltiplica i titoli produce anche comunità di lettori che selezionano per conto proprio.
+
+La selezione, del resto, cambia forma. La newsletter di *Semafor* sui media mette in fila le mosse dell'anno nella musica: Warner verso accordi con Suno e Netflix, Pitchfork che cambia direzione, il critico Anthony Fantano, cresciuto su YouTube, preoccupato per la critica scritta, il *New York Times* che difende il suo podcast.{% rif "2026-12-20-semafor-media-gusto-critica-musicale" %} Il gusto, che le testate vendevano come giudizio, oggi si contende sul terreno del formato e della personalità. È una mappa di scenario, e i giudizi sui singoli casi restano da verificare. Chi seleziona deve ormai farsi riconoscere come persona, oltre che come istituzione.
 
 ## Per conto di chi
 
