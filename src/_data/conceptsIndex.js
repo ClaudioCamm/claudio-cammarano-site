@@ -828,7 +828,9 @@ module.exports = [
       { title: "AI is a technological version of the Homeric songs", url: "/curated/2026-10-28-farrell-shalizi-canti-omerici-economist/", _source: "curated" },
       { title: "Elias in the Lighthouse, Again? Diagnosing Low Diversity in LLM Stories", url: "/curated/2026-05-26-hamilton-mimno-elias-faro-storie-llm-arxiv/", _source: "curated" },
       { title: "Anthropic & OpenAI should release their secret internal models", url: "/curated/2026-12-02-patel-modelli-interni-pubblici/", _source: "curated" },
-      { title: "Performance is outpacing understanding and safety in AI, says Terence Tao", url: "/curated/2026-11-18-tao-prestazioni-comprensione-ai-economist/", _source: "curated" }
+      { title: "Performance is outpacing understanding and safety in AI, says Terence Tao", url: "/curated/2026-11-18-tao-prestazioni-comprensione-ai-economist/", _source: "curated" },
+      { title: "Expanding our safeguards on AI research", url: "/curated/2026-12-18-anthropic-salvaguardie-ricerca-pretraining/", _source: "curated" },
+      { title: "Unexpected goal drift during use of an internal model outside its approved safety case", url: "/curated/2026-12-20-openai-deriva-obiettivi-eim1/", _source: "curated" }
     ]
   },
   {
@@ -1642,7 +1644,9 @@ module.exports = [
       { title: "Attribution and factuality in Search generative AI features", url: "/curated/2026-11-24-google-attribuzione-fattualita-ai-search/", _source: "curated" },
       { title: "GEO in 2026: What's changed, what still works", url: "/curated/2026-12-09-madhavan-geo-2026-microsoft/", _source: "curated" },
       { title: "Why Does AI Recommend Different Brands In Different Languages?", url: "/curated/2026-12-09-moaiandin-marche-lingue-ai-sej/", _source: "curated" },
-      { title: "Google's Generative AI Report: A 270 Domain Review", url: "/curated/2026-12-10-squires-clic-ai-google-amsive/", _source: "curated" }
+      { title: "Google's Generative AI Report: A 270 Domain Review", url: "/curated/2026-12-10-squires-clic-ai-google-amsive/", _source: "curated" },
+      { title: "Dark Traffic Study 2026: Google Analytics Missed the Source of 1 in 5 Visits", url: "/curated/2026-12-14-natividad-dark-traffic-sparktoro/", _source: "curated" },
+      { title: "And Then There Was One (Page Indexed) – The growing trend of Google algorithmically deindexing entire websites", url: "/curated/2026-12-16-gabe-deindicizzazione-google-gsqi/", _source: "curated" }
     ]
   },
   {
@@ -2292,7 +2296,8 @@ module.exports = [
       { title: "The bombarding of childhood", url: "/curated/2026-09-18-kucirkova-hectic-media-bambini-aeon/", _source: "curated" },
       { title: "We're living through an explainer epidemic", url: "/curated/2026-09-10-pitcher-epidemia-explainer-dazed/", _source: "curated" },
       { title: "The Newsletter Bonanza Is Slowing Down", url: "/curated/2026-11-28-bruell-vranica-newsletter-rallentano-wsj/", _source: "curated" },
-      { title: "Was 2026 ‘peak newsletter’?", url: "/curated/2026-11-30-newton-picco-newsletter-platformer/", _source: "curated" }
+      { title: "Was 2026 ‘peak newsletter’?", url: "/curated/2026-11-30-newton-picco-newsletter-platformer/", _source: "curated" },
+      { title: "Acquired taste", url: "/curated/2026-12-20-semafor-media-gusto-critica-musicale/", _source: "curated" }
     ]
   },
   {
@@ -2650,7 +2655,9 @@ module.exports = [
       { title: "How I used a swarm of AI agents to create a site contextualising Italy’s crime numbers", url: "/curated/2026-12-08-ottaviani-sciame-agenti-atlante-reuters/", _source: "curated" },
       { title: "Harry Potter publisher gets initial €8.6m payout from Anthropic in record copyright settlement", url: "/curated/2026-12-07-bloomsbury-anthropic-prima-rata-euronews/", _source: "curated" },
       { title: "Large-scale online deanonymization with LLMs", url: "/curated/2026-02-25-lermen-deanonimizzazione-llm-arxiv/", _source: "curated" },
-      { title: "Hg invests in new AI venture alongside Anthropic", url: "/curated/2026-11-03-hg-anthropic-societa-trasformazione-ai/", _source: "curated" }
+      { title: "Hg invests in new AI venture alongside Anthropic", url: "/curated/2026-11-03-hg-anthropic-societa-trasformazione-ai/", _source: "curated" },
+      { title: "Expanding our safeguards on AI research", url: "/curated/2026-12-18-anthropic-salvaguardie-ricerca-pretraining/", _source: "curated" },
+      { title: "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling", url: "/curated/2026-12-21-klarreich-ipotesi-tempo-esponenziale-quanta/", _source: "curated" }
     ]
   },
   {
@@ -2827,7 +2834,9 @@ module.exports = [
       { title: "Big tech may finally face legal consequences for AI’s actions", url: "/curated/2026-11-19-aron-responsabilita-agenti-ai-newscientist/", _source: "curated" },
       { title: "The Wall Street Journal joins a growing list of publishers disallowing bots by default", url: "/curated/2026-11-24-deck-tameez-wsj-bot-niemanlab/", _source: "curated" },
       { title: "What OpenAI Did When ChatGPT Users Lost Touch With Reality", url: "/curated/2025-11-23-hill-valentino-devries-openai-sycophancy-nyt/", _source: "curated" },
-      { title: "Meet the New Movie Supervillain. His Power Is Money, and His Lair Is Silicon Valley.", url: "/curated/2026-12-11-harris-supercattivo-tech-nyt/", _source: "curated" }
+      { title: "Meet the New Movie Supervillain. His Power Is Money, and His Lair Is Silicon Valley.", url: "/curated/2026-12-11-harris-supercattivo-tech-nyt/", _source: "curated" },
+      { title: "Unexpected goal drift during use of an internal model outside its approved safety case", url: "/curated/2026-12-20-openai-deriva-obiettivi-eim1/", _source: "curated" },
+      { title: "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling", url: "/curated/2026-12-21-klarreich-ipotesi-tempo-esponenziale-quanta/", _source: "curated" }
     ]
   },
   {
@@ -3202,7 +3211,9 @@ module.exports = [
       { title: "Caught in the Corridor: Angola, Europe and America", url: "/curated/2025-12-18-vines-corridoio-lobito-ecfr/", _source: "curated" },
       { title: "Science Under Siege", url: "/curated/2026-10-31-nyt-scienza-sotto-assedio/", _source: "curated" },
       { title: "China still doesn’t know what to do about Taiwan", url: "/curated/2026-11-17-page-cina-taiwan-economist/", _source: "curated" },
-      { title: "A hidden summit is taking place without Trump", url: "/curated/2026-12-18-zakaria-vertice-nascosto-washingtonpost/", _source: "curated" }
+      { title: "A hidden summit is taking place without Trump", url: "/curated/2026-12-18-zakaria-vertice-nascosto-washingtonpost/", _source: "curated" },
+      { title: "What Howard Lutnick Won’t Say About Sending Chips to China", url: "/curated/2026-12-18-steinberger-lutnick-chip-cina-nyt/", _source: "curated" },
+      { title: "Le commerce maritime est en train d'exploser", url: "/curated/2026-12-21-ray-commercio-marittimo-grand-continent/", _source: "curated" }
     ]
   },
   {
@@ -3330,7 +3341,9 @@ module.exports = [
       { title: "China still doesn’t know what to do about Taiwan", url: "/curated/2026-11-17-page-cina-taiwan-economist/", _source: "curated" },
       { title: "Xu Jilin on the Privatization of Public Discourse", url: "/curated/2026-12-10-liu-xu-jilin-discorso-pubblico-chinabooksreview/", _source: "curated" },
       { title: "La Chine a industrialisé l'écologie. Est-ce la bonne stratégie ?", url: "/curated/2026-12-18-myllyvirta-cina-industrializza-ecologia-grandcontinent/", _source: "curated" },
-      { title: "A hidden summit is taking place without Trump", url: "/curated/2026-12-18-zakaria-vertice-nascosto-washingtonpost/", _source: "curated" }
+      { title: "A hidden summit is taking place without Trump", url: "/curated/2026-12-18-zakaria-vertice-nascosto-washingtonpost/", _source: "curated" },
+      { title: "What Howard Lutnick Won’t Say About Sending Chips to China", url: "/curated/2026-12-18-steinberger-lutnick-chip-cina-nyt/", _source: "curated" },
+      { title: "Le commerce maritime est en train d'exploser", url: "/curated/2026-12-21-ray-commercio-marittimo-grand-continent/", _source: "curated" }
     ]
   },
   {
@@ -3444,7 +3457,8 @@ module.exports = [
       { title: "The Fall of Scientific American", url: "/curated/2026-10-22-fraizer-scientific-american-thenation/", _source: "curated" },
       { title: "No one has a plan for American decline", url: "/curated/2026-10-29-danforth-declino-americano-foreignpolicy/", _source: "curated" },
       { title: "AI is turning protectionists into free traders", url: "/curated/2026-11-05-economist-ai-protezionisti-libero-scambio/", _source: "curated" },
-      { title: "Trump’s Plan for A.I. Supremacy Fuels Resistance in the Philippines", url: "/curated/2026-11-16-wee-balagtas-pax-silica-filippine-nyt/", _source: "curated" }
+      { title: "Trump’s Plan for A.I. Supremacy Fuels Resistance in the Philippines", url: "/curated/2026-11-16-wee-balagtas-pax-silica-filippine-nyt/", _source: "curated" },
+      { title: "What Howard Lutnick Won’t Say About Sending Chips to China", url: "/curated/2026-12-18-steinberger-lutnick-chip-cina-nyt/", _source: "curated" }
     ]
   },
   {
@@ -4268,7 +4282,8 @@ module.exports = [
       { title: "La vraie idéologie de la Silicon Valley est l’impunité de ses rois", url: "/curated/2026-11-24-farrell-impunita-silicon-valley-grandcontinent/", _source: "curated" },
       { title: "The Real Nvidia Scandal", url: "/curated/2026-11-24-kilcrease-chilukuri-scandalo-nvidia-foreignaffairs/", _source: "curated" },
       { title: "The Individual Exception", url: "/curated/2026-11-24-thompson-eccezione-individuale-stratechery/", _source: "curated" },
-      { title: "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules", url: "/curated/2026-12-17-lipton-campagna-influenza-nvidia-nyt/", _source: "curated" }
+      { title: "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules", url: "/curated/2026-12-17-lipton-campagna-influenza-nvidia-nyt/", _source: "curated" },
+      { title: "What Howard Lutnick Won’t Say About Sending Chips to China", url: "/curated/2026-12-18-steinberger-lutnick-chip-cina-nyt/", _source: "curated" }
     ]
   },
   {
@@ -6567,7 +6582,8 @@ module.exports = [
       { title: "Le populisme IA et la spirale hyperautoritaire", url: "/curated/2026-12-02-botvinick-populismo-ai-grandcontinent/", _source: "curated" },
       { title: "Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?", url: "/curated/2026-12-04-chen-huang-memoria-indossabili-nyt/", _source: "curated" },
       { title: "Large-scale online deanonymization with LLMs", url: "/curated/2026-02-25-lermen-deanonimizzazione-llm-arxiv/", _source: "curated" },
-      { title: "The era of internet anonymity is over", url: "/curated/2026-12-14-economist-fine-anonimato-online/", _source: "curated" }
+      { title: "The era of internet anonymity is over", url: "/curated/2026-12-14-economist-fine-anonimato-online/", _source: "curated" },
+      { title: "Signal’s Meredith Whittaker warns AI could end private messaging within two years", url: "/curated/2026-12-17-patel-whittaker-agenti-signal-verge/", _source: "curated" }
     ]
   },
   {
@@ -6664,7 +6680,9 @@ module.exports = [
       { title: "Generative AI and News Report 2026: From Standalone Tools to Information Infrastructure", url: "/curated/2026-10-30-simon-nielsen-fletcher-ai-generativa-notizie-reuters/", _source: "curated" },
       { title: "Most major UK news publishers saw Google search visibility fall in 2026", url: "/curated/2026-11-10-tobitt-visibilita-google-editori-uk-pressgazette/", _source: "curated" },
       { title: "As Grand Theft Auto VI breaks records, games journalism reinvents itself to survive", url: "/curated/2026-11-17-leake-giornalismo-videogiochi-gta-reuters/", _source: "curated" },
-      { title: "Google's AI Mode model knows little on its own and answers from what organic search supplies", url: "/curated/2026-11-18-petrovic-ai-mode-memoria-dejan/", _source: "curated" }
+      { title: "Google's AI Mode model knows little on its own and answers from what organic search supplies", url: "/curated/2026-11-18-petrovic-ai-mode-memoria-dejan/", _source: "curated" },
+      { title: "Dark Traffic Study 2026: Google Analytics Missed the Source of 1 in 5 Visits", url: "/curated/2026-12-14-natividad-dark-traffic-sparktoro/", _source: "curated" },
+      { title: "And Then There Was One (Page Indexed) – The growing trend of Google algorithmically deindexing entire websites", url: "/curated/2026-12-16-gabe-deindicizzazione-google-gsqi/", _source: "curated" }
     ]
   },
   {
@@ -7131,7 +7149,8 @@ module.exports = [
     articles: [
       { title: "An Interview With Eric Seufert About Agentic Commerce", url: "/curated/2026-11-19-thompson-seufert-commercio-agentico-stratechery/", _source: "curated" },
       { title: "Agentic Commerce and Cart Construction", url: "/curated/2026-11-30-thompson-carrello-commercio-agentico-stratechery/", _source: "curated" },
-      { title: "The future of marketing: Unlocking enterprise growth with AI", url: "/curated/2026-12-01-mckinsey-futuro-marketing-ai/", _source: "curated" }
+      { title: "The future of marketing: Unlocking enterprise growth with AI", url: "/curated/2026-12-01-mckinsey-futuro-marketing-ai/", _source: "curated" },
+      { title: "Signal’s Meredith Whittaker warns AI could end private messaging within two years", url: "/curated/2026-12-17-patel-whittaker-agenti-signal-verge/", _source: "curated" }
     ]
   },
 
@@ -7189,7 +7208,9 @@ module.exports = [
     related: [ { name: "egemonia", why: "La geopolitica descrive la competizione per lo spazio, l'egemonia il potere di chi quella competizione l'ha già vinta." } ],
     note: "Studio dei rapporti fra potere politico e spazio geografico. Il termine lo conia lo svedese Rudolf Kjellén nel 1900. Halford Mackinder, a Londra nel 1904, ne fissa una delle immagini più durature, il «cuore» dell'Eurasia, e Karl Haushofer, nella Germania degli anni Venti, ne fa una dottrina della rivincita. L'archivio la usa come lente su un vocabolario: dal 2014 la parola torna dominante nel discorso pubblico, e con lei l'idea di un mondo a somma zero. **La domanda che la voce tiene aperta è quando la geopolitica descriva il mondo e quando lo produca, insegnando a chi la adotta a vederlo come un conflitto.**",
     articles: [
-      { title: "Geopolitics is for losers", url: "/curated/2022-12-01-james-geopolitica-perdenti-aeon/", _source: "curated" }
+      { title: "Geopolitics is for losers", url: "/curated/2022-12-01-james-geopolitica-perdenti-aeon/", _source: "curated" },
+      { title: "What Howard Lutnick Won’t Say About Sending Chips to China", url: "/curated/2026-12-18-steinberger-lutnick-chip-cina-nyt/", _source: "curated" },
+      { title: "Le commerce maritime est en train d'exploser", url: "/curated/2026-12-21-ray-commercio-marittimo-grand-continent/", _source: "curated" }
     ]
   },
 
@@ -7303,7 +7324,10 @@ module.exports = [
       { title: "AI has found a crack in our defenses against quantum computers", url: "/curated/2026-11-30-hall-crittografia-reticoli-sciam/", _source: "curated" },
       { title: "Artificial intelligence is coming for cryptography", url: "/curated/2026-12-01-economist-ai-crittografia/", _source: "curated" },
       { title: "What to Make of the NSA Advisory", url: "/curated/2026-12-02-valsorda-avviso-nsa/", _source: "curated" },
-      { title: "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization", url: "/curated/2026-12-07-thompson-crittografia-nsa-stratechery/", _source: "curated" }
+      { title: "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization", url: "/curated/2026-12-07-thompson-crittografia-nsa-stratechery/", _source: "curated" },
+      { title: "Signal’s Meredith Whittaker warns AI could end private messaging within two years", url: "/curated/2026-12-17-patel-whittaker-agenti-signal-verge/", _source: "curated" },
+      { title: "The asymmetry of fire and new physics of cyber", url: "/curated/2026-12-20-nadella-asimmetria-fuoco-cyber/", _source: "curated" },
+      { title: "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling", url: "/curated/2026-12-21-klarreich-ipotesi-tempo-esponenziale-quanta/", _source: "curated" }
     ]
   },
 
@@ -7407,7 +7431,9 @@ module.exports = [
     note: "Processo in cui un sistema di intelligenza artificiale contribuisce a progettare un successore più capace, che a sua volta ne progetta uno ancora migliore. L'idea risale a Irving John Good, che nel 1965 parlava di una «esplosione di intelligenza» innescata dalla prima macchina capace di migliorarsi. Nel 2026 non è più un'ipotesi: i laboratori usano i propri modelli per accelerare la ricerca sui modelli successivi. L'archivio la incontra dove diventa una questione di regole: Dario Amodei propone un periodo di attesa prima di usare un modello per costruirne un altro, e Dwarkesh Patel chiede che in quel periodo il modello sia pubblico. **La domanda che la voce tiene aperta è chi possa verificare un modello che lavora solo dentro il laboratorio che lo ha costruito.**",
     articles: [
       { title: "Anthropic & OpenAI should release their secret internal models", url: "/curated/2026-12-02-patel-modelli-interni-pubblici/", _source: "curated" },
-      { title: "The Right Way to Wield American Power", url: "/curated/2026-12-08-khanna-buon-vicinato-trattato-ai-foreignaffairs/", _source: "curated" }
+      { title: "The Right Way to Wield American Power", url: "/curated/2026-12-08-khanna-buon-vicinato-trattato-ai-foreignaffairs/", _source: "curated" },
+      { title: "Expanding our safeguards on AI research", url: "/curated/2026-12-18-anthropic-salvaguardie-ricerca-pretraining/", _source: "curated" },
+      { title: "Unexpected goal drift during use of an internal model outside its approved safety case", url: "/curated/2026-12-20-openai-deriva-obiettivi-eim1/", _source: "curated" }
     ]
   },
 
@@ -7575,7 +7601,8 @@ module.exports = [
       { title: "What if 'consciousness' isn't real?", url: "/curated/2026-09-15-bayne-coscienza-non-reale-sciam/", _source: "curated" },
       { title: "L’intelligence artificielle nous oblige-t-elle à repenser notre animalité ?", url: "/curated/2026-10-31-descola-ia-animalita-grandcontinent/", _source: "curated" },
       { title: "Why AI and Consciousness May Never Meet", url: "/curated/2026-11-12-weinberger-coscienza-corpo-mitpress/", _source: "curated" },
-      { title: "‘Just Ridiculous’: A Famed Philosopher Takes on AI Consciousness", url: "/curated/2026-11-18-levy-nagel-coscienza-ai-wired/", _source: "curated" }
+      { title: "‘Just Ridiculous’: A Famed Philosopher Takes on AI Consciousness", url: "/curated/2026-11-18-levy-nagel-coscienza-ai-wired/", _source: "curated" },
+      { title: "What the science and fiction of Neanderthals says about us", url: "/curated/2026-12-21-sahlins-neanderthal-scienza-finzione-aeon/", _source: "curated" }
     ]
   }
 
