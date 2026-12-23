@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-23",
  "groups": [
   {
    "key": "reading-batch-1",
@@ -5270,34 +5270,735 @@
    ]
   },
   {
-   "key": "da-mendeley",
-   "en": "Da Mendeley",
+   "key": "on-textuality",
+   "en": "On Textuality",
    "blurb": "",
-   "works": []
-  },
-  {
-   "key": "economics",
-   "en": "Economics",
-   "blurb": "",
-   "works": []
-  },
-  {
-   "key": "ethics",
-   "en": "Ethics",
-   "blurb": "",
-   "works": []
-  },
-  {
-   "key": "humanities-media",
-   "en": "Humanities & Media",
-   "blurb": "",
-   "works": []
-  },
-  {
-   "key": "wushu",
-   "en": "Wushu",
-   "blurb": "",
-   "works": []
+   "works": [
+    {
+     "slug": "ankersmit-1983",
+     "key": "4WMQFZR8",
+     "title": "Narrative Logic: A Semantic Analysis of the Historian's Language",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Ankersmit",
+       "first": "F. R."
+      }
+     ],
+     "year": "1983",
+     "publisher": "Martinus Nijhoff",
+     "isbn": "",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "4WMQFZR8"
+     ]
+    },
+    {
+     "slug": "asher-2003",
+     "key": "XQDX5CMN",
+     "title": "Logics of Conversation",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Asher",
+       "first": "Nicholas"
+      },
+      {
+       "last": "Lascarides",
+       "first": "Alex"
+      }
+     ],
+     "year": "2003",
+     "publisher": "Cambridge University Press",
+     "isbn": "9780521659512",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "XQDX5CMN"
+     ]
+    },
+    {
+     "slug": "bhaskar-1975",
+     "key": "TCX5V4TK",
+     "title": "A Realist Theory of Science",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Bhaskar",
+       "first": "Roy"
+      }
+     ],
+     "year": "1975",
+     "publisher": "Leeds Books",
+     "isbn": "",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "TCX5V4TK",
+      "WKS8U3TX"
+     ]
+    },
+    {
+     "slug": "carr-1986",
+     "key": "AVFVV3VI",
+     "title": "Time, Narrative, and History",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Carr",
+       "first": "David"
+      }
+     ],
+     "year": "1986",
+     "publisher": "Indiana University Press",
+     "isbn": "",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "KCICHW55",
+      "AVFVV3VI"
+     ]
+    },
+    {
+     "slug": "chouliaraki-1999",
+     "key": "45URAD9S",
+     "title": "Discourse in Late Modernity: Rethinking Critical Discourse Analysis",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Chouliaraki",
+       "first": "Lilie"
+      },
+      {
+       "last": "Fairclough",
+       "first": "Norman"
+      }
+     ],
+     "year": "1999",
+     "publisher": "Edinburgh University Press",
+     "isbn": "",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "45URAD9S"
+     ]
+    },
+    {
+     "slug": "de-beaugrande-1981",
+     "key": "DS3FGSZV",
+     "title": "Introduction to Text Linguistics",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "de Beaugrande",
+       "first": "Robert"
+      },
+      {
+       "last": "Dressler",
+       "first": "Wolfgang"
+      }
+     ],
+     "year": "1981",
+     "publisher": "Longman",
+     "isbn": "",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "DS3FGSZV"
+     ]
+    },
+    {
+     "slug": "dolezel-1998",
+     "key": "J8M8VVGD",
+     "title": "Heterocosmica: Fiction and Possible Worlds",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Doležel",
+       "first": "Lubomír"
+      }
+     ],
+     "year": "1998",
+     "publisher": "Johns Hopkins University Press",
+     "isbn": "",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "J8M8VVGD"
+     ]
+    },
+    {
+     "slug": "eco-1990",
+     "key": "X63TX6F4",
+     "title": "I limiti dell'interpretazione",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Eco",
+       "first": "Umberto"
+      }
+     ],
+     "year": "1990",
+     "publisher": "Bompiani",
+     "isbn": "",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "X63TX6F4"
+     ]
+    },
+    {
+     "slug": "eco-1997",
+     "key": "8384HQCJ",
+     "title": "Kant e l'ornitorinco",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Eco",
+       "first": "Umberto"
+      }
+     ],
+     "year": "1997",
+     "publisher": "Bompiani",
+     "isbn": "",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "8384HQCJ"
+     ]
+    },
+    {
+     "slug": "ferraris-2009",
+     "key": "IA77FVU5",
+     "title": "Documentalità: Perché è necessario lasciar tracce",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Ferraris",
+       "first": "Maurizio"
+      }
+     ],
+     "year": "2009",
+     "publisher": "Laterza",
+     "isbn": "",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "IA77FVU5"
+     ]
+    },
+    {
+     "slug": "ferraris-2012",
+     "key": "Z55Z3X95",
+     "title": "Manifesto del nuovo realismo",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Ferraris",
+       "first": "Maurizio"
+      }
+     ],
+     "year": "2012",
+     "publisher": "Laterza",
+     "isbn": "",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "Z55Z3X95"
+     ]
+    },
+    {
+     "slug": "fine-2017",
+     "key": "CDAU7WH3",
+     "title": "Truthmaker Semantics",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Fine",
+       "first": "Kit"
+      }
+     ],
+     "year": "2017",
+     "publisher": "Wiley",
+     "isbn": "",
+     "doi": "10.1002/9781118972090.ch22",
+     "type": "bookSection",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "CDAU7WH3"
+     ]
+    },
+    {
+     "slug": "genette-1987",
+     "key": "URGXPKWT",
+     "title": "Seuils",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Genette",
+       "first": "Gérard"
+      }
+     ],
+     "year": "1987",
+     "publisher": "Seuil",
+     "isbn": "",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "URGXPKWT"
+     ]
+    },
+    {
+     "slug": "genette-1991",
+     "key": "WE5MJ5VN",
+     "title": "Fiction et diction",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Genette",
+       "first": "Gérard"
+      }
+     ],
+     "year": "1991",
+     "publisher": "Seuil",
+     "isbn": "",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "WE5MJ5VN"
+     ]
+    },
+    {
+     "slug": "halliday-1978",
+     "key": "UGNMD3C7",
+     "title": "Language as Social Semiotic: The Social Interpretation of Language and Meaning",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Halliday",
+       "first": "M. A. K."
+      }
+     ],
+     "year": "1978",
+     "publisher": "Edward Arnold",
+     "isbn": "",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "UGNMD3C7"
+     ]
+    },
+    {
+     "slug": "kamp-1981",
+     "key": "WS5VM2VL",
+     "title": "A Theory of Truth and Semantic Representation",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Kamp",
+       "first": "Hans"
+      }
+     ],
+     "year": "1981",
+     "publisher": "Wiley",
+     "isbn": "9780631215417",
+     "doi": "10.1002/9780470758335.ch8",
+     "type": "bookSection",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "WS5VM2VL"
+     ]
+    },
+    {
+     "slug": "kuukkanen-2015",
+     "key": "U8SBRH5T",
+     "title": "Postnarrativist Philosophy of Historiography",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Kuukkanen",
+       "first": "Jouni-Matti"
+      }
+     ],
+     "year": "2015",
+     "publisher": "Palgrave Macmillan",
+     "isbn": "",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "U8SBRH5T"
+     ]
+    },
+    {
+     "slug": "leistyna-2001",
+     "key": "7KKCNFZH",
+     "title": "Discourse in Late Modernity: Rethinking Critical Discourse Analysis",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Leistyna",
+       "first": "Pepi"
+      }
+     ],
+     "year": "2001",
+     "publisher": "",
+     "isbn": "",
+     "doi": "10.1177/00754240122005305",
+     "type": "journalArticle",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "7KKCNFZH"
+     ]
+    },
+    {
+     "slug": "lejeune-1975",
+     "key": "7D4JAZXD",
+     "title": "Le pacte autobiographique",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Lejeune",
+       "first": "Philippe"
+      }
+     ],
+     "year": "1975",
+     "publisher": "Seuil",
+     "isbn": "",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "7D4JAZXD"
+     ]
+    },
+    {
+     "slug": "lewis-1978",
+     "key": "UPQWRAXI",
+     "title": "Truth in Fiction",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Lewis",
+       "first": "David"
+      }
+     ],
+     "year": "1978",
+     "publisher": "",
+     "isbn": "",
+     "doi": "",
+     "type": "journalArticle",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "UPQWRAXI"
+     ]
+    },
+    {
+     "slug": "pavel-1986",
+     "key": "KREWCU9N",
+     "title": "Fictional Worlds",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Pavel",
+       "first": "Thomas G."
+      }
+     ],
+     "year": "1986",
+     "publisher": "Harvard University Press",
+     "isbn": "",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "KREWCU9N"
+     ]
+    },
+    {
+     "slug": "ryan-1991",
+     "key": "JZQ4ZJGX",
+     "title": "Possible Worlds, Artificial Intelligence, and Narrative Theory",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Ryan",
+       "first": "Marie-Laure"
+      }
+     ],
+     "year": "1991",
+     "publisher": "Indiana University Press",
+     "isbn": "",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "JZQ4ZJGX"
+     ]
+    },
+    {
+     "slug": "sauri-2009",
+     "key": "3IT27ZSS",
+     "title": "FactBank: A Corpus Annotated with Event Factuality",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Saurí",
+       "first": "Roser"
+      },
+      {
+       "last": "Pustejovsky",
+       "first": "James"
+      }
+     ],
+     "year": "2009",
+     "publisher": "",
+     "isbn": "",
+     "doi": "10.1007/s10579-009-9089-9",
+     "type": "journalArticle",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "3IT27ZSS"
+     ]
+    },
+    {
+     "slug": "van-dijk-1983",
+     "key": "XGK9RAH3",
+     "title": "Strategies of Discourse Comprehension",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "van Dijk",
+       "first": "Teun A."
+      },
+      {
+       "last": "Kintsch",
+       "first": "Walter"
+      }
+     ],
+     "year": "1983",
+     "publisher": "Academic Press",
+     "isbn": "",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "XGK9RAH3"
+     ]
+    },
+    {
+     "slug": "white-1973",
+     "key": "W28STQF2",
+     "title": "Metahistory: The Historical Imagination in Nineteenth-Century Europe",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "White",
+       "first": "Hayden"
+      }
+     ],
+     "year": "1973",
+     "publisher": "Johns Hopkins University Press",
+     "isbn": "",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "W28STQF2"
+     ]
+    },
+    {
+     "slug": "yablo-2014",
+     "key": "6EDHJ7G4",
+     "title": "Aboutness",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Yablo",
+       "first": "Stephen"
+      }
+     ],
+     "year": "2014",
+     "publisher": "Princeton University Press",
+     "isbn": "",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "On Textuality",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "6EDHJ7G4"
+     ]
+    }
+   ]
   }
  ],
  "withdrawn": []

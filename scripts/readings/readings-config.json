@@ -2,9 +2,14 @@
  "zotero_user": "19601631",
  "auto_groups": {
   "exclude": [
-   "Repository"
+   "Repository",
+   "Da Mendeley",
+   "Economics",
+   "Ethics",
+   "Humanities & Media",
+   "Wushu"
   ],
-  "note": "Regola del 17/11/2026: entrano le cartelle di primo livello, tranne Repository e le sue sottocartelle"
+  "note": "Regola del 17/11/2026: entrano le cartelle di primo livello, tranne Repository e le sue sottocartelle; esclusi anche Da Mendeley, Economics, Ethics, Humanities & Media, Wushu (23/12/2026)"
  },
  "groups": [
   {
