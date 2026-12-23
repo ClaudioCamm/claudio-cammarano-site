@@ -973,7 +973,8 @@ module.exports = [
     sameAs: ["https://www.wikidata.org/wiki/Q106651271"],
     note: "Categoria filosofica introdotta da Timothy Morton in *Iperoggetti* (2013): entità reali ma non localizzabili, distribuite su scale spaziotemporali che eccedono la finestra percettiva umana. Il cambiamento climatico è l'esempio paradigmatico — esiste, produce effetti, ma non si lascia vedere tutto intero da nessun punto di osservazione. Nel sito la categoria si connette alla distinzione Sistema 1/Sistema 2 di Kahneman: gli iperoggetti sono strutturalmente impervi al ragionamento intuitivo e faticano anche con quello analitico. Questo spiega perché le narrative di semplificazione individuale — il carbon footprint calculator di BP — trovano così poca resistenza cognitiva.",
     articles: [
-      { title: "The Climate Crisis Is Bigger Than Your Footprint", url: "/curated/2026-08-31-stokes-carbon-footprint-bp-mitpress/", _source: "curated" }
+      { title: "The Climate Crisis Is Bigger Than Your Footprint", url: "/curated/2026-08-31-stokes-carbon-footprint-bp-mitpress/", _source: "curated" },
+      { title: "Emissions Gap Report 2026: The point of return", url: "/curated/2026-10-21-unep-emissions-gap-report-2026/", _source: "curated" }
     ]
   },
   {
@@ -1225,7 +1226,8 @@ module.exports = [
     articles: [
       { title: "Quando Dario Amodei ha detto no al Pentagono", url: "/writings/2026-03-09-quando-dario-amodei-ha-detto-no-al-pentagono/" },
       { title: "Europe Needs to Come Together. This Man Has Some Ideas.", url: "/curated/2026-06-09-nyt-europe-defense-van-middelaar/", _source: "curated" },
-      { title: "The death of strategy (and what comes next)", url: "/curated/2026-05-20-smith-death-of-strategy/", _source: "curated" }
+      { title: "The death of strategy (and what comes next)", url: "/curated/2026-05-20-smith-death-of-strategy/", _source: "curated" },
+      { title: "Emissions Gap Report 2026: The point of return", url: "/curated/2026-10-21-unep-emissions-gap-report-2026/", _source: "curated" }
     ]
   },
   {

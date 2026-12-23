@@ -34,6 +34,8 @@ module.exports = {
   "decision-making": "Decisioni",
   "energia": "Transizione energetica",
   "transizione": "Transizione energetica",
+  "clima": "Clima & ambiente",
+  "ambiente": "Clima & ambiente",
 
   // Nuovi Argomenti — Editoria & comunicazione
   "comunicazione": "Comunicazione",
