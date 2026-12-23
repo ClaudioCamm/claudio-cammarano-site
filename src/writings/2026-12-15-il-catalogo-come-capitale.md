@@ -2,8 +2,8 @@
 layout: layouts/catena.njk
 title: "Il catalogo come capitale"
 date: 2026-12-15T14:00:00Z
-updated: 2026-12-20
-description: "Harry Potter che a ogni formato rimanda ai libri, Blackwater rimesso in valore da un editore, il computer che è un'AI con tanti dispositivi, il New York Times che compra Letterboxd, la prima rata di Anthropic a Bloomsbury, la licenza collettiva, il permesso di imparare, il Sole 24 Ore delle banche dati, i romanzi autopubblicati che si moltiplicano, Substack senza scoperta e il romance degli oggetti senzienti: tredici schede su che cosa diventa il catalogo di un editore nel paradigma dell'agente."
+updated: 2026-12-23
+description: "Harry Potter che a ogni formato rimanda ai libri, Blackwater rimesso in valore da un editore, il computer che è un'AI con tanti dispositivi, il New York Times che compra Letterboxd, la prima rata di Anthropic a Bloomsbury, la licenza collettiva, il permesso di imparare, il Sole 24 Ore delle banche dati, i romanzi autopubblicati che si moltiplicano, Substack senza scoperta e il romance degli oggetti senzienti: quattordici schede su che cosa diventa il catalogo di un editore nel paradigma dell'agente."
 tesi: "Il catalogo è sempre stato il patrimonio dell'editore, soprattutto nell'editoria libraria trade; cambia l'uso del suo valore. Nel paradigma delle super app guidate dall'AI, che accorpano strumenti, dispositivi e piattaforme, l'editore dal catalogo ricco diventa un luogo da cui si genera e si estrae valore: licenze, risarcimenti, franchise, comunità. L'effetto si vede sulle barriere all'ingresso: il lavoro difficile diventa costruire un catalogo dal nulla, che è il lavoro del nuovo entrante con le novità, e forse anche quello con cui l'incumbent continua ad accrescere il proprio."
 category: ["Editoria", "Economia", "AI"]
 lang: "🇮🇹 Italiano"
@@ -24,10 +24,11 @@ fonti:
   - 2026-12-02-wu-romance-oggetti-senzienti-nyt
   - 2026-12-18-jacobs-prior-pan-macmillan-ft
   - 2026-12-17-keys-mito-kissinger-grandcontinent
+  - 2026-12-22-brooks-rundell-anno-della-lettura-guardian
 controtesi: 2026-12-02-wu-romance-oggetti-senzienti-nyt
 ---
 
-Chi lavora nell'editoria libraria sa da sempre che il valore di una casa editrice sta nel catalogo: i titoli che continuano a vendere anni dopo l'uscita, i diritti che si cedono all'estero, al cinema, alle edizioni economiche. Le tredici schede di questa catena registrano un cambiamento nell'uso di quel valore. Il catalogo resta il patrimonio, ma nel paradigma dell'agente lo si può far rendere anche senza che nessuno lo legga, e diventa più difficile costruirne uno da zero. Una delle schede riguarda un pagamento di Anthropic a un editore, e in due Ben Thompson racconta il proprio lavoro con Claude: questa catena è scritta con un modello di Anthropic, e va letta sapendolo.
+Chi lavora nell'editoria libraria sa da sempre che il valore di una casa editrice sta nel catalogo: i titoli che continuano a vendere anni dopo l'uscita, i diritti che si cedono all'estero, al cinema, alle edizioni economiche. Le quattordici schede di questa catena registrano un cambiamento nell'uso di quel valore. Il catalogo resta il patrimonio, ma nel paradigma dell'agente lo si può far rendere anche senza che nessuno lo legga, e diventa più difficile costruirne uno da zero. Una delle schede riguarda un pagamento di Anthropic a un editore, e in due Ben Thompson racconta il proprio lavoro con Claude: questa catena è scritta con un modello di Anthropic, e va letta sapendolo.
 
 ## Il patrimonio di sempre
 
@@ -40,6 +41,8 @@ Georgia Gee, sul *New York Times*, mostra il catalogo dal lato opposto, quello d
 Joanna Prior, che guida Pan Macmillan, racconta a Emma Jacobs del *Financial Times* l'anno dell'editoria britannica.{% rif "2026-12-18-jacobs-prior-pan-macmillan-ft" %} Nel 2026 la narrativa ha venduto il 12 per cento in più, la saggistica il 6 per cento in meno: soffrono soprattutto i manuali di auto-aiuto, che un chatbot riassume in cinque punti. Le regole sulla concorrenza impediscono agli editori di concordare una linea comune sull'AI, e sui libri finiti nell'addestramento dei modelli, dice, ormai si parla di riparazioni. Il libro resiste perché costa poco e offre un luogo dove concentrare l'attenzione, e la minaccia che Prior teme di più è il calo della lettura. Il catalogo che regge è quello che un riassunto non sostituisce.
 
 Barbara J. Keys, su *Le Grand Continent*, mostra il catalogo come strumento di controllo.{% rif "2026-12-17-keys-mito-kissinger-grandcontinent" %} Lasciato il Dipartimento di Stato nel 1977, Henry Kissinger difese la propria eredità con le memorie, scritte su decine di migliaia di documenti classificati che aveva copiato e a cui gli storici non avevano ancora accesso, con gli avvocati e con gli archivi, battendosi fino alla Corte suprema per sottrarre al pubblico le trascrizioni delle sue telefonate. Un'eredità politica si scrive come un libro, e chi controlla le fonti controlla anche le edizioni successive. È il rovescio del catalogo come patrimonio: possederlo vuol dire anche decidere che cosa ne esce.
+
+Libby Brooks, sul *Guardian*, segue Katherine Rundell in una scuola di Glasgow alla fine dell'anno nazionale della lettura, quando ogni bambino britannico di undici anni riceve in regalo una copia del suo romanzo.{% rif "2026-12-22-brooks-rundell-anno-della-lettura-guardian" %} Undici anni è l'età in cui il piacere di leggere dichiarato cala più che in qualunque altro momento della scuola. Rundell dice di non aver incontrato bambini immuni alle storie, ma molti per cui la lettura non fa parte della vita quotidiana, per la povertà, per il tempo, per le biblioteche chiuse nell'ultimo decennio. Le persone vogliono accedere ai libri, ma manca l'infrastruttura che li renda parte della vita di tutti i giorni. Il catalogo è un capitale solo se esiste chi lo legge, e i lettori si formano prima del mercato.
 
 ## Il paradigma dell'agente
 

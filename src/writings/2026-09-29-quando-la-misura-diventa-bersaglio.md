@@ -2,8 +2,8 @@
 layout: layouts/catena.njk
 title: "Quando la misura diventa bersaglio"
 date: 2026-09-29T15:30:00Z
-updated: 2026-12-15
-description: "A New York per anni non si sono somministrate le verifiche di lettura, perché l'esito si dava per scontato; il PISA cinese viene da quattro sole aree ricche, e stimandone la distorsione la Cina resta quarta al mondo. Quattordici schede su che cosa succede quando un indicatore diventa l'obiettivo."
+updated: 2026-12-23
+description: "A New York per anni non si sono somministrate le verifiche di lettura, perché l'esito si dava per scontato; il PISA cinese viene da quattro sole aree ricche, e stimandone la distorsione la Cina resta quarta al mondo. Quindici schede su che cosa succede quando un indicatore diventa l'obiettivo."
 tesi: "Una misura trasformata in obiettivo smette di misurare, e a volte fabbrica la prova di ciò che si aspettava; il rimedio è misurare dichiarando la distorsione, perché una distorsione misurata è un'informazione e una distorsione soltanto invocata è un pretesto."
 category: ["Epistemologia", "Formazione", "Decisioni"]
 series: "La misura e il bersaglio, II"
@@ -27,6 +27,7 @@ fonti:
   - 2026-12-10-oster-punteggi-new-york-parentdata
   - 2026-09-08-economist-pisa-inghilterra-scozia-vie-opposte
   - 2026-12-06-fabiani-passeron-inflazione-diplomi-grandcontinent
+  - 2026-10-21-unep-emissions-gap-report-2026
 controtesi: 2026-09-24-economist-pisa-cina-campione-bsjz
 ---
 
@@ -53,6 +54,8 @@ Tre schede arrivate dopo mostrano quanto poco basti a fabbricare un risultato, e
 {% scheda "2026-12-10-oster-punteggi-new-york-parentdata" %}
 
 L'*Economist*, sui PISA del 2026, trova invece una differenza che le misure registrano bene: da quindici anni i punteggi inglesi salgono e quelli scozzesi scendono, con la stessa pandemia, gli stessi smartphone e più spesa per studente in Scozia, e la divergenza coincide con scelte di politica scolastica opposte.{% rif "2026-09-08-economist-pisa-inghilterra-scozia-vie-opposte" %} Jean-Louis Fabiani, ripubblicando su *Le Grand Continent* il saggio di Jean-Claude Passeron sull'inflazione dei diplomi, ricorda il limite dall'altra parte: chi rilascia un titolo di studio non ne controlla il valore, che dipende dal mercato del lavoro, dall'organizzazione del lavoro e dal capitale sociale di chi lo presenta.{% rif "2026-12-06-fabiani-passeron-inflazione-diplomi-grandcontinent" %} La misura può essere esatta e il suo significato deciso altrove.
+
+Il caso più netto viene dal clima. Il rapporto UNEP sul divario delle emissioni, pubblicato in vista della COP31, parte da una constatazione: l'occasione di restare sotto 1,5 gradi senza superamenti è persa.{% rif "2026-10-21-unep-emissions-gap-report-2026" %} Il rapporto cambia allora lo scenario di riferimento, e misura il divario rispetto a un superamento «il più basso possibile», con un picco di 1,7-1,8 gradi a metà secolo e un ritorno a 1,5 entro il 2100. Quando l'obiettivo non è più raggiungibile, si cambia il metro con cui si misura la distanza, e il nuovo metro incorpora la rimozione su larga scala di anidride carbonica dall'atmosfera. Il testo dichiara i limiti della propria misura, ed è questo che lo distingue da un indicatore truccato: ma mostra quanto facilmente l'obiettivo, diventato irraggiungibile, si trasformi in una misura più comoda.
 
 ## Le humanities e la misura
 

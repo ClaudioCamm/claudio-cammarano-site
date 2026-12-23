@@ -2,8 +2,8 @@
 layout: layouts/catena.njk
 title: "L'Europa da sola"
 date: 2026-12-07T15:10:00Z
-updated: 2026-12-20
-description: "Il prestigio perduto dell'egemonia americana, Rubio sulla Pnice, la Danimarca che compra il SAMP/T, la fabbrica di cui la catena dell'AI non può fare a meno, il vincolo esterno come scelta, il Kirghizistan che raddoppia il PIL aggirando le sanzioni, la guerra normalizzata, l'AfD dei lavori bruni, gli elettori di Le Pen e di Meloni e le elezioni del 2027, la cordata di Barnier, il secondo shock cinese, le reti russe dietro le proteste contro il riarmo e un sondaggio sui valori degli europei: sedici schede su un continente che deve scegliere le proprie dipendenze."
+updated: 2026-12-23
+description: "Il prestigio perduto dell'egemonia americana, Rubio sulla Pnice, la Danimarca che compra il SAMP/T, la fabbrica di cui la catena dell'AI non può fare a meno, il vincolo esterno come scelta, il Kirghizistan che raddoppia il PIL aggirando le sanzioni, la guerra normalizzata, l'AfD dei lavori bruni, gli elettori di Le Pen e di Meloni e le elezioni del 2027, la cordata di Barnier, il secondo shock cinese, le reti russe dietro le proteste contro il riarmo e un sondaggio sui valori degli europei: diciassette schede su un continente che deve scegliere le proprie dipendenze."
 tesi: "«America First comincia a somigliare ad America Alone», e l'Europa scopre di dover scegliere le proprie interdipendenze: da chi compra le armi, di quali fabbriche il mondo non può fare a meno, quali vincoli accettare per legarsi le mani, quali falle tollerare nelle proprie sanzioni. Ciascuna di queste scelte richiede una volontà politica comune, e il ciclo elettorale del 2027 può toglierla; il rischio è politico e si può contrastare, perché non è scritto nella geografia."
 category: ["Geopolitica", "Politica", "Economia"]
 lang: "🇮🇹 Italiano"
@@ -27,10 +27,11 @@ fonti:
   - 2026-12-08-cluster17-eurobazooka-opinione-europea-grandcontinent
   - 2026-12-18-zakaria-vertice-nascosto-washingtonpost
   - 2026-12-15-risparmio-europeo-ia-americana-grandcontinent
+  - 2026-12-22-mulder-match-act-asml-grand-continent
 controtesi: 2026-11-26-rahman-europa-elezioni-foreignaffairs
 ---
 
-Per ottant'anni l'Europa ha potuto rimandare alcune scelte perché qualcun altro le faceva per lei. Le sedici schede di questa catena registrano il momento in cui quel qualcuno si ritira, e mostrano un continente costretto a decidere da chi dipendere, mentre gli elettori di alcuni dei suoi paesi più grandi si preparano a scegliere governi che non vogliono decidere insieme.
+Per ottant'anni l'Europa ha potuto rimandare alcune scelte perché qualcun altro le faceva per lei. Le diciassette schede di questa catena registrano il momento in cui quel qualcuno si ritira, e mostrano un continente costretto a decidere da chi dipendere, mentre gli elettori di alcuni dei suoi paesi più grandi si preparano a scegliere governi che non vogliono decidere insieme.
 
 ## L'alleato che si ritira
 
@@ -65,6 +66,8 @@ Le scelte hanno falle. *Le Grand Continent* racconta il Kirghizistan, ex repubbl
 Pedro Sánchez, su *Foreign Affairs*, indica il limite più largo.{% rif "2026-11-13-sanchez-normalizzazione-guerra-foreignaffairs" %} I conflitti che coinvolgono governi sono raddoppiati dal 2010, la spesa militare mondiale è cresciuta di oltre il 40 per cento in dieci anni, e i governi tornano a mettere la guerra a bilancio. La sua proposta, che chiama «maxilateralismo», è una cooperazione aperta al maggior numero possibile di paesi invece dei piccoli gruppi di volenterosi. Un'Europa che sceglie le proprie dipendenze deve decidere anche con chi, oltre che da chi.
 
 Una dipendenza, infine, corre in senso inverso ed è finanziaria. *Le Grand Continent* registra che nel 2026 Alphabet, Amazon, Meta e gli altri grandi gruppi americani dell'AI hanno emesso debito in valute europee per circa 60 miliardi di dollari, quasi quattro volte più del 2025, comprato soprattutto da fondi pensione e assicurazioni.{% rif "2026-12-15-risparmio-europeo-ia-americana-grandcontinent" %} A Vienna Christine Lagarde ha paragonato questo flusso al risparmio europeo che finanziò le ferrovie americane prima del crollo del 1873. L'Europa pagherà questo boom che ne condivida o no la crescita, ha detto, perché i tassi a lungo termine dell'area euro seguono quelli americani. Anche il risparmio è una dipendenza da scegliere.
+
+Nicholas Mulder, storico delle sanzioni, mostra su *Le Grand Continent* il caso in cui l'Europa ha in mano la dipendenza degli altri.{% rif "2026-12-22-mulder-match-act-asml-grand-continent" %} Il 21 dicembre il Congresso americano ha approvato il MATCH Act, che vieta la vendita alla Cina di macchinari prodotti con tecnologia d'origine americana: il bersaglio è ASML, che produce il 90 per cento delle macchine litografiche del mondo e per cui la Cina era nel 2025 il primo mercato. Colpirla fermerebbe anche la manutenzione nelle fabbriche di TSMC, Samsung e Intel. Un'arma economica funziona solo finché l'alleato che tiene il punto di strozzatura accetta di prestarla, e se l'Unione attiva lo strumento anticoercizione la legge diventa inapplicabile. Il precedente è il 1982, quando Kohl e Thatcher respinsero le sanzioni di Reagan sul gasdotto sovietico. È la fabbrica indispensabile di Leicht e la cordata di Barnier, messe alla prova da un alleato.
 
 ## Gli elettori
 

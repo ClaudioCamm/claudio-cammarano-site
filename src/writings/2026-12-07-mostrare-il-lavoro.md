@@ -2,8 +2,8 @@
 layout: layouts/catena.njk
 title: "Mostrare il lavoro"
 date: 2026-12-07T15:00:00Z
-updated: 2026-12-15
-description: "Il giornalismo che si lascia copiare, l'accento di Boston, gli editoriali contro Waymo, gli studenti che tengono in piedi le notizie locali, l'AI sovvenzionata che toglie l'indipendenza, la BBC vista da chi non la usa, il link che conferma una sintesi già scritta, le testate zombie, gli agenti nelle redazioni e trenta testate scritte dalle macchine, uno sciame di agenti che verificano e un rilevatore che nessuno usa: dodici schede su che cosa deve mostrare un giornale quando i feed si riempiono di testi sintetici."
+updated: 2026-12-23
+description: "Il giornalismo che si lascia copiare, l'accento di Boston, gli editoriali contro Waymo, gli studenti che tengono in piedi le notizie locali, l'AI sovvenzionata che toglie l'indipendenza, la BBC vista da chi non la usa, il link che conferma una sintesi già scritta, le testate zombie, gli agenti nelle redazioni e trenta testate scritte dalle macchine, uno sciame di agenti che verificano e un rilevatore che nessuno usa: tredici schede su che cosa deve mostrare un giornale quando i feed si riempiono di testi sintetici."
 tesi: "Quando i feed si riempiono di contenuti sintetici, una testata vale per ciò che rende visibile: chi ha raccolto la notizia, da dove parla, chi la paga, chi ne risponde. Il lavoro umano è un argomento solo se si vede, e il lettore può fidarsi di ciò che è in grado di controllare."
 category: ["Giornalismo", "Media", "AI"]
 lang: "🇮🇹 Italiano"
@@ -23,10 +23,11 @@ fonti:
   - 2026-12-01-kahn-redazioni-ai-native-reuters
   - 2026-12-08-ottaviani-sciame-agenti-atlante-reuters
   - 2026-12-06-tani-alpert-pangram-semafor
+  - 2026-12-22-adami-kahn-leake-suarez-bilancio-2026-reuters
 controtesi: 2026-12-01-kahn-redazioni-ai-native-reuters
 ---
 
-[Chi sta in mezzo](/writings/2026-11-27-chi-sta-in-mezzo/) guardava al passaggio fra il lettore e la fonte dal lato dell'intermediario, il motore che risponde e la piattaforma che decide chi entra. Le dodici schede di questa catena lo guardano dal lato della redazione, e chiedono che cosa possa fare un giornale quando un modello scrive gratis testi che gli somigliano. Le risposte convergono su un verbo: mostrare. Due schede citano Anthropic, i cui agenti lavorano in una delle redazioni descritte e i cui modelli sono stati per settimane irraggiungibili, e questa catena è scritta con un modello di Anthropic.
+[Chi sta in mezzo](/writings/2026-11-27-chi-sta-in-mezzo/) guardava al passaggio fra il lettore e la fonte dal lato dell'intermediario, il motore che risponde e la piattaforma che decide chi entra. Le tredici schede di questa catena lo guardano dal lato della redazione, e chiedono che cosa possa fare un giornale quando un modello scrive gratis testi che gli somigliano. Le risposte convergono su un verbo: mostrare. Due schede citano Anthropic, i cui agenti lavorano in una delle redazioni descritte e i cui modelli sono stati per settimane irraggiungibili, e questa catena è scritta con un modello di Anthropic.
 
 ## Il lavoro che si vede
 
@@ -53,6 +54,8 @@ Jim Egan e Craig Robertson, per il Reuters Institute, misurano che cosa produce 
 {% scheda "2026-11-30-egan-robertson-bbc-fiducia-reuters" %}
 
 Google, nella documentazione per chi pubblica, descrive il contatto opposto.{% rif "2026-11-24-google-attribuzione-fattualita-ai-search" %} Nelle risposte generate i frammenti delle pagine meglio classificate fanno da base, il modello compone la risposta, e solo alla fine cita e linka le pagine che sostengono ciò che ha scritto: Google chiama questo passaggio *corroboration*. Il link arriva dopo la sintesi, e una testata viene scelta come conferma di un testo già scritto. Il lettore vede la conferma e non il lavoro che c'è dietro. È un testo di Google su un prodotto di Google, e descrive come il sistema dovrebbe funzionare.
+
+Il bilancio dell'anno del Reuters Institute generalizza il dato della BBC.{% rif "2026-12-22-adami-kahn-leake-suarez-bilancio-2026-reuters" %} Nel Digital News Report 2026 la quota di chi si fida della maggior parte delle notizie scende al 37 per cento, il valore più basso dal 2015; ma nei paesi con i cali maggiori la fiducia generale scende molto più della fiducia nelle singole testate. Il pubblico diffida di un'astrazione, i media, più delle fonti che usa ogni giorno. Solo il 12 per cento accetta notizie prodotte interamente dall'AI. La fiducia resta là dove il lavoro si vede da vicino.
 
 ## Il rovescio
 

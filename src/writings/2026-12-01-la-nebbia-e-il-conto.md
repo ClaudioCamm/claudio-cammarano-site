@@ -2,7 +2,8 @@
 layout: layouts/catena.njk
 title: "La nebbia e il conto"
 date: 2026-12-01T11:15:00Z
-description: "La guerra messa a bilancio, Putin che teme la percezione del fallimento, la verità ripetuta contro la propaganda, i morti russi contati sui registri che Mosca non pubblica, la chiusura di Novaja Gazeta, il Kyiv Independent, un podcast smascherato con l'OSINT, Dreyfus e Gaza, i dati hackerati, Walzer che cambia idea, un carattere tipografico per l'Ucraina e il sabotaggio del Nord Stream: dodici schede sulla nebbia che la guerra produce e su chi la dirada."
+updated: 2026-12-23
+description: "La guerra messa a bilancio, Putin che teme la percezione del fallimento, la verità ripetuta contro la propaganda, i morti russi contati sui registri che Mosca non pubblica, la chiusura di Novaja Gazeta, il Kyiv Independent, un podcast smascherato con l'OSINT, Dreyfus e Gaza, i dati hackerati, Walzer che cambia idea, un carattere tipografico per l'Ucraina e il sabotaggio del Nord Stream: quattordici schede sulla nebbia che la guerra produce e su chi la dirada."
 tesi: "La guerra inquina la cognizione: rende incerto che cosa sia successo, chi l'abbia fatto, quanti siano morti, che cosa sia lecito. L'aggressore trae vantaggio da questa nebbia, che copre l'aggressione e logora chi la nomina; il difensore ha più interesse alla chiarezza, ma non sempre e non del tutto. La stampa libera e la ricerca indipendente diradano la nebbia quando producono significati condivisi e confrontabili, numeri da fonti verificabili, attribuzioni dichiarate, regole della prova riconosciute dai due campi, e ci riescono solo dove nessuno lo impedisce in modo sistematico."
 category: ["Geopolitica", "Giornalismo", "Epistemologia"]
 lang: "🇮🇹 Italiano"
@@ -22,10 +23,12 @@ fonti:
   - 2026-10-22-graupera-walzer-guerra-giusta-newyorker
   - 2026-11-13-schwarz-zakon-carattere-ucraina-fastcompany
   - 2026-06-15-times-nord-stream-diver
+  - 2026-12-21-baunov-mappe-fittizie-negoziato-foreign-policy
+  - 2026-03-09-dada-giornalismo-resistenza-reuters
 controtesi: 2026-06-15-times-nord-stream-diver
 ---
 
-Clausewitz scriveva che in guerra gran parte delle cose su cui si fonda l'azione resta avvolta in una nebbia. Le dodici schede di questa catena guardano a una nebbia che esce dal campo di battaglia e arriva a chi legge: non si sa quanti siano i morti, chi abbia colpito che cosa, se una categoria morale regga ancora. Non è un effetto collaterale, perché qualcuno ne trae vantaggio. E c'è chi lavora per diradarla, con risultati che dipendono meno dal coraggio dei singoli che dalle condizioni in cui lavorano.
+Clausewitz scriveva che in guerra gran parte delle cose su cui si fonda l'azione resta avvolta in una nebbia. Le quattordici schede di questa catena guardano a una nebbia che esce dal campo di battaglia e arriva a chi legge: non si sa quanti siano i morti, chi abbia colpito che cosa, se una categoria morale regga ancora. Non è un effetto collaterale, perché qualcuno ne trae vantaggio. E c'è chi lavora per diradarla, con risultati che dipendono meno dal coraggio dei singoli che dalle condizioni in cui lavorano.
 
 ## La nebbia come condizione
 
@@ -36,6 +39,8 @@ Pedro Sánchez, su *Foreign Affairs*, parte dai dati dell'Uppsala Conflict Data 
 L'*Economist* mostra perché a un aggressore la nebbia convenga.{% rif "2026-08-30-economist-putin-escalation-orca" %} Nell'estate del 2026 Putin annuncia un nuovo reclutamento massiccio, più guerra ibrida contro gli alleati, più repressione interna. Secondo le fonti del settimanale nell'élite russa, il sistema tollera la violenza e non il fallimento, e il rischio che teme è la percezione del fallimento più del fallimento reale. Per un potere così, che i numeri della guerra restino incerti è una risorsa, e la guerra ibrida porta la stessa incertezza nei paesi che sostengono l'aggredito.
 
 Paolo Giordano, sul *Corriere della Sera*, registra il prezzo che la nebbia fa pagare a chi la attraversa.{% rif "2026-02-22-giordano-guscio-di-noce-corriere" %} Nel quarto anniversario dell'invasione, fra la comunità ucraina che si riunisce ogni domenica nel suo quartiere e la piazza che continua la sua vita intorno, osserva che l'aspirazione acritica alla pace può favorire la violenza peggiore, e che il tempo logora soprattutto chi deve continuare a ripetere la verità contro la propaganda. La durata, in questa lettura, è un'arma: la chiarezza si stanca prima della confusione.
+
+Alexander Baunov, su *Foreign Policy*, mostra la nebbia portata al tavolo del negoziato.{% rif "2026-12-21-baunov-mappe-fittizie-negoziato-foreign-policy" %} Nella conferenza stampa del 10 dicembre Putin ha dichiarato che le forze russe avevano conquistato nell'anno circa 8.100 chilometri quadrati di territorio ucraino; quelli documentati erano 113. Una ripresa del Cremlino collocava le truppe a meno di due chilometri da Zaporižžja, mentre secondo l'Institute for the Study of War erano a 25 chilometri e ferme. A denunciare le avanzate fabbricate, con video generati, bandiere lanciate da droni e filmati riciclati, sono stati per primi i blogger nazionalisti russi. Le mappe fittizie rassicurano il pubblico interno e scaricano su Kiev la responsabilità del mancato accordo; ma soprattutto, quando la linea di compromesso si traccia a metà strada fra la realtà e una sua versione immaginaria, il vantaggio va a chi ha imposto la propria finzione. La nebbia, qui, è una posizione negoziale.
 
 ## Contare
 
@@ -50,6 +55,8 @@ Dall'altra parte del fronte la chiarezza ha più spazio, e anche i suoi limiti. 
 {% scheda "2026-11-15-ourdan-kyiv-independent-lemonde" %}
 
 Lo stesso giornale mostra che cosa produce quella chiarezza quando funziona. Linda Hourani, con il metodo dell'intelligence da fonti aperte, ha identificato i due conduttori di «Russians With Attitude», un podcast ultranazionalista russo seguito soprattutto da un pubblico americano, incrociando account, email, numeri di telefono e database trapelati.{% rif "2026-04-06-hourani-russians-with-attitude-kyivindependent" %} Ne è uscita l'architettura intera: contenuto russo confezionato per la destra anglofona, distribuito su piattaforme americane, monetizzato, intrecciato con raccolte di fondi per unità paramilitari sanzionate. Un nome verificato al posto di uno pseudonimo è un significato che chiunque può controllare. La stessa scheda è in [Guerra riflessiva](/writings/2026-09-28-guerra-riflessiva/), dove serviva a mostrare la difesa distribuita fra i cittadini; qui serve a mostrare la prova.
+
+Carlos Dada, direttore del salvadoregno *El Faro*, dà alla chiusura di *Novaja Gazeta* una forma generale nella Reuters Memorial Lecture ripresa nel bilancio dell'anno.{% rif "2026-03-09-dada-giornalismo-resistenza-reuters" %} Dopo che il giornale aveva definito Nayib Bukele un dittatore in formazione, sono arrivati il ritiro degli inserzionisti, le accuse di riciclaggio in televisione, le indagini fiscali e lo spyware Pegasus sui telefoni di 22 dei circa 30 dipendenti; oggi *El Faro* lavora in esilio. Sotto i regimi autocratici l'industria e il mestiere diventano incompatibili, e chi dirige una testata deve scegliere fra sacrificare l'azienda e sacrificare il giornalismo. Dada indica anche il rischio che resta a chi sceglie il giornalismo: diventare una testata di esuli per esuli, che racconta un paese che non esiste più. È l'impedimento sistematico visto dall'interno di una redazione.
 
 ## Le regole della prova
 
