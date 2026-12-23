@@ -301,7 +301,8 @@ module.exports = [
       { title: "The Flaw at the Heart of Anthropic's I.P.O.", url: "/curated/2026-11-15-sarin-anthropic-ipo-nyt/", _source: "curated" },
       { title: "I Spent a Year Talking to Anthropic Employees. Here’s What They Believe.", url: "/curated/2026-11-18-sun-dipendenti-anthropic-nyt/", _source: "curated" },
       { title: "Don’t Play Anthropic’s Game", url: "/curated/2026-11-19-newport-gioco-anthropic-nyt/", _source: "curated" },
-      { title: "Anthropic & OpenAI should release their secret internal models", url: "/curated/2026-12-02-patel-modelli-interni-pubblici/", _source: "curated" }
+      { title: "Anthropic & OpenAI should release their secret internal models", url: "/curated/2026-12-02-patel-modelli-interni-pubblici/", _source: "curated" },
+      { title: "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI", url: "/curated/2026-12-13-douthat-amodei-60-minutes-cbs/", _source: "curated" }
     ]
   },
   {
@@ -830,7 +831,8 @@ module.exports = [
       { title: "Anthropic & OpenAI should release their secret internal models", url: "/curated/2026-12-02-patel-modelli-interni-pubblici/", _source: "curated" },
       { title: "Performance is outpacing understanding and safety in AI, says Terence Tao", url: "/curated/2026-11-18-tao-prestazioni-comprensione-ai-economist/", _source: "curated" },
       { title: "Expanding our safeguards on AI research", url: "/curated/2026-12-18-anthropic-salvaguardie-ricerca-pretraining/", _source: "curated" },
-      { title: "Unexpected goal drift during use of an internal model outside its approved safety case", url: "/curated/2026-12-20-openai-deriva-obiettivi-eim1/", _source: "curated" }
+      { title: "Unexpected goal drift during use of an internal model outside its approved safety case", url: "/curated/2026-12-20-openai-deriva-obiettivi-eim1/", _source: "curated" },
+      { title: "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI", url: "/curated/2026-12-13-douthat-amodei-60-minutes-cbs/", _source: "curated" }
     ]
   },
   {
@@ -908,7 +910,8 @@ module.exports = [
     note: "Concetto introdotto da Nataliya Gumenyuk (Foreign Affairs, 2026) per descrivere il sistema di difesa ucraino: l'innovazione militare emerge dalla cooperazione bottom-up tra soldati, ingegneri, aziende tech, volontari e civili, bypassando la procurement istituzionale tradizionale. Questo genera un doppio effetto: adattabilità operativa superiore sul campo e una forma inedita di accountability politica dal basso — le proteste per il licenziamento del ministro Fedorov ne sono la prova empirica. L'implicazione più profonda è tolstojana: la guerra si protrae perché il popolo ucraino non cede e ha i mezzi tecnologici per esprimere questa intenzione distribuita. I leader diventano accessori. Questo ridimensiona sia il peso della delega politica sia l'efficacia delle decisioni individuali ai tavoli diplomatici. Dialoga per contrasto con il caso Taiwan, dove la drone democracy è bloccata dall'alto per conflitti di interesse strutturali.",
     articles: [
       { title: "The Future of Ukraine's Drone Democracy", url: "/curated/2026-08-26-gumenyuk-ukraine-drone-democracy-foreignaffairs/", _source: "curated" },
-      { title: "When Will This War End? The Question Is Meaningless.", url: "/curated/2026-02-15-gumenyuk-quando-finira-guerra-nyt/", _source: "curated" }
+      { title: "When Will This War End? The Question Is Meaningless.", url: "/curated/2026-02-15-gumenyuk-quando-finira-guerra-nyt/", _source: "curated" },
+      { title: "The New MAD", url: "/curated/2026-12-09-horowitz-kahl-nuova-mad-foreign-affairs/", _source: "curated" }
     ]
   },
   {
@@ -1017,7 +1020,8 @@ module.exports = [
       { title: "Your brain’s unexpected ability to regenerate and how to harness it", url: "/curated/2026-10-26-ducharme-neurogenesi-newscientist/", _source: "curated" },
       { title: "Hannah Fry: I lost my dad to Alzheimer's. New research into its origins is amazing", url: "/curated/2026-10-28-fry-alzheimer-naso-newscientist/", _source: "curated" },
       { title: "Comment le communisme a fait de la Chine une superpuissance capitaliste", url: "/curated/2026-10-29-ruskola-classe-operaia-cinese-grandcontinent/", _source: "curated" },
-      { title: "To understand African politics, just listen to the music", url: "/curated/2026-10-29-economist-musica-politica-africa/", _source: "curated" }
+      { title: "To understand African politics, just listen to the music", url: "/curated/2026-10-29-economist-musica-politica-africa/", _source: "curated" },
+      { title: "Tuesday briefing: How author Katherine Rundell is getting children reading again", url: "/curated/2026-12-22-brooks-rundell-anno-della-lettura-guardian/", _source: "curated" }
     ]
   },
   {
@@ -1504,7 +1508,8 @@ module.exports = [
       { title: "From shield to sword: Europe’s offensive strategy for the hybrid age", url: "/curated/2026-03-06-ecfr-dallo-scudo-alla-spada/", _source: "curated" },
       { title: "Exclusive: Kremlin ties found behind Europe's anti-rearmament protests, report shows", url: "/curated/2026-12-10-fornusek-rushton-reti-russe-proteste-kyivindependent/", _source: "curated" },
       { title: "La fabrique du mythe Kissinger", url: "/curated/2026-12-17-keys-mito-kissinger-grandcontinent/", _source: "curated" },
-      { title: "Trump’s All-American, Super-Intelligent Branding Strategy", url: "/curated/2026-12-18-allsop-trump-strategia-dei-nomi-newyorker/", _source: "curated" }
+      { title: "Trump’s All-American, Super-Intelligent Branding Strategy", url: "/curated/2026-12-18-allsop-trump-strategia-dei-nomi-newyorker/", _source: "curated" },
+      { title: "How Putin’s Phantom Victories Keep Peace out of Reach", url: "/curated/2026-12-21-baunov-mappe-fittizie-negoziato-foreign-policy/", _source: "curated" }
     ]
   },
   {
@@ -1966,7 +1971,8 @@ module.exports = [
     revisione: { data: "2026-11-27", pezzi: 2, writings: 0, catene: 0 },
     articles: [
       { title: "The Warrior-Witches of Ukraine's Resistance", url: "/curated/2026-06-21-harbaugh-warrior-witches-ukraine-atlantic/", _source: "curated" },
-      { title: "Is Kaliningrad, Russia's exclave surrounded by EU countries, an asset or a liability?", url: "/curated/2022-06-06-economist-kaliningrad-risorsa-o-ostaggio/", _source: "curated" }
+      { title: "Is Kaliningrad, Russia's exclave surrounded by EU countries, an asset or a liability?", url: "/curated/2022-06-06-economist-kaliningrad-risorsa-o-ostaggio/", _source: "curated" },
+      { title: "The New MAD", url: "/curated/2026-12-09-horowitz-kahl-nuova-mad-foreign-affairs/", _source: "curated" }
     ]
   },
   {
@@ -2046,7 +2052,8 @@ module.exports = [
       { title: "AI may have solved math’s greatest mystery. Can humans understand the answer?", url: "/curated/2026-11-20-savitsky-riemann-claude-science/", _source: "curated" },
       { title: "Comment penser dans un monde qui pense pour nous ?", url: "/curated/2026-12-05-magnin-changeux-pensare-macchina-grandcontinent/", _source: "curated" },
       { title: "What St. Ignatius would say about A.I. in the classroom: Friction is not a bug", url: "/curated/2026-12-16-monteiro-attrito-formativo-america/", _source: "curated" },
-      { title: "Conoscere è riconoscere", url: "/curated/2026-12-18-meotto-conoscere-riconoscere-doppiozero/", _source: "curated" }
+      { title: "Conoscere è riconoscere", url: "/curated/2026-12-18-meotto-conoscere-riconoscere-doppiozero/", _source: "curated" },
+      { title: "Tuesday briefing: How author Katherine Rundell is getting children reading again", url: "/curated/2026-12-22-brooks-rundell-anno-della-lettura-guardian/", _source: "curated" }
     ]
   },
   {
@@ -2098,7 +2105,8 @@ module.exports = [
     revisione: { data: "2026-11-13", pezzi: 4, writings: 0, catene: 2 },
     articles: [
       { title: "Com'è cambiata l'informazione in Italia negli ultimi 6 anni", url: "/curated/2026-06-19-mauro-informazione-italia-digital-news-report/", _source: "curated" },
-      { title: "Europe's public broadcasters go from prime time to hard-to-find", url: "/curated/2026-07-09-economist-psb-europe-hard-to-find/", _source: "curated" }
+      { title: "Europe's public broadcasters go from prime time to hard-to-find", url: "/curated/2026-07-09-economist-psb-europe-hard-to-find/", _source: "curated" },
+      { title: "How 2026 shaped journalism: Insights from the Reuters Institute’s work", url: "/curated/2026-12-22-adami-kahn-leake-suarez-bilancio-2026-reuters/", _source: "curated" }
     ]
   },
   {
@@ -2114,7 +2122,8 @@ module.exports = [
       { title: "Unmasking the anonymous hosts of 'Russians With Attitude,' a pro-war podcast popular with US far right", url: "/curated/2026-04-06-hourani-russians-with-attitude-kyivindependent/", _source: "curated" },
       { title: "A Florida local newspaper ran an oped. It was an Iranian AI fake.", url: "/curated/2026-10-09-waldvogel-iran-articoli-ai-giornali-usa-washingtonpost/", _source: "curated" },
       { title: "The Believer", url: "/curated/2023-09-11-chotiner-douthat-persuasione-newyorker/", _source: "curated" },
-      { title: "Tu ne sloperas point", url: "/curated/2026-12-08-eckert-slop-referenzialita-grandcontinent/", _source: "curated" }
+      { title: "Tu ne sloperas point", url: "/curated/2026-12-08-eckert-slop-referenzialita-grandcontinent/", _source: "curated" },
+      { title: "How 2026 shaped journalism: Insights from the Reuters Institute’s work", url: "/curated/2026-12-22-adami-kahn-leake-suarez-bilancio-2026-reuters/", _source: "curated" }
     ]
   },
   {
@@ -2273,7 +2282,8 @@ module.exports = [
     articles: [
       { title: "Zuckerberg says the science isn't settled. But the harms of short-form video on the brain are starting to show", url: "/curated/2026-09-18-enders-short-form-video-cognizione-guardian/", _source: "curated" },
       { title: "Deskilling the body", url: "/curated/2026-10-13-challenger-deskilling-the-body-aeon/", _source: "curated" },
-      { title: "Milano, i racconti degli scontri: «C'era una chat come esca, ci hanno detto: venite, noi spacchiamo le vetrine e voi avrete felpe e scarpe»", url: "/curated/2026-10-21-andreis-santucci-milano-chat-esca-corriere/", _source: "curated" }
+      { title: "Milano, i racconti degli scontri: «C'era una chat come esca, ci hanno detto: venite, noi spacchiamo le vetrine e voi avrete felpe e scarpe»", url: "/curated/2026-10-21-andreis-santucci-milano-chat-esca-corriere/", _source: "curated" },
+      { title: "How 2026 shaped journalism: Insights from the Reuters Institute’s work", url: "/curated/2026-12-22-adami-kahn-leake-suarez-bilancio-2026-reuters/", _source: "curated" }
     ]
   },
   {
@@ -2447,7 +2457,8 @@ module.exports = [
       { title: "The Future of Ukraine's Drone Democracy", url: "/curated/2026-08-26-gumenyuk-ukraine-drone-democracy-foreignaffairs/", _source: "curated" },
       { title: "Xi Jinping’s New World Order", url: "/curated/2021-12-09-economy-nuovo-ordine-xi-foreignaffairs/", _source: "curated" },
       { title: "China’s New World Order: How Global Rupture Supercharged Xi Jinping’s Ambition", url: "/curated/2026-12-15-rudd-nuovo-ordine-cinese-foreignaffairs/", _source: "curated" },
-      { title: "China still doesn’t know what to do about Taiwan", url: "/curated/2026-11-17-page-cina-taiwan-economist/", _source: "curated" }
+      { title: "China still doesn’t know what to do about Taiwan", url: "/curated/2026-11-17-page-cina-taiwan-economist/", _source: "curated" },
+      { title: "The New MAD", url: "/curated/2026-12-09-horowitz-kahl-nuova-mad-foreign-affairs/", _source: "curated" }
     ]
   },
 
@@ -2657,7 +2668,8 @@ module.exports = [
       { title: "Large-scale online deanonymization with LLMs", url: "/curated/2026-02-25-lermen-deanonimizzazione-llm-arxiv/", _source: "curated" },
       { title: "Hg invests in new AI venture alongside Anthropic", url: "/curated/2026-11-03-hg-anthropic-societa-trasformazione-ai/", _source: "curated" },
       { title: "Expanding our safeguards on AI research", url: "/curated/2026-12-18-anthropic-salvaguardie-ricerca-pretraining/", _source: "curated" },
-      { title: "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling", url: "/curated/2026-12-21-klarreich-ipotesi-tempo-esponenziale-quanta/", _source: "curated" }
+      { title: "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling", url: "/curated/2026-12-21-klarreich-ipotesi-tempo-esponenziale-quanta/", _source: "curated" },
+      { title: "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI", url: "/curated/2026-12-13-douthat-amodei-60-minutes-cbs/", _source: "curated" }
     ]
   },
   {
@@ -3091,7 +3103,8 @@ module.exports = [
       { title: "Данные Росстата раскрыли гибель на войне 500 тысяч человек — и эти данные настоящие. С учетом пропавших цифра на сегодня — около 700 тысяч", url: "/curated/2026-11-23-mediazona-meduza-perdite-russe-rosstat/", _source: "curated" },
       { title: "En Asie centrale, les sanctions contre la Russie transforment l’économie", url: "/curated/2026-12-02-grandcontinent-kirghizistan-sanzioni-russia/", _source: "curated" },
       { title: "Le comptable du Kremlin", url: "/curated/2026-12-07-trickett-kudrin-grandcontinent/", _source: "curated" },
-      { title: "Exclusive: Kremlin ties found behind Europe's anti-rearmament protests, report shows", url: "/curated/2026-12-10-fornusek-rushton-reti-russe-proteste-kyivindependent/", _source: "curated" }
+      { title: "Exclusive: Kremlin ties found behind Europe's anti-rearmament protests, report shows", url: "/curated/2026-12-10-fornusek-rushton-reti-russe-proteste-kyivindependent/", _source: "curated" },
+      { title: "How Putin’s Phantom Victories Keep Peace out of Reach", url: "/curated/2026-12-21-baunov-mappe-fittizie-negoziato-foreign-policy/", _source: "curated" }
     ]
   },
   {
@@ -3124,7 +3137,9 @@ module.exports = [
       { title: "It’s Time to Settle With Russia", url: "/curated/2026-11-23-desch-accordo-russia-foreignaffairs/", _source: "curated" },
       { title: "Данные Росстата раскрыли гибель на войне 500 тысяч человек — и эти данные настоящие. С учетом пропавших цифра на сегодня — около 700 тысяч", url: "/curated/2026-11-23-mediazona-meduza-perdite-russe-rosstat/", _source: "curated" },
       { title: "How Europe Comes Apart", url: "/curated/2026-11-26-rahman-europa-elezioni-foreignaffairs/", _source: "curated" },
-      { title: "Le comptable du Kremlin", url: "/curated/2026-12-07-trickett-kudrin-grandcontinent/", _source: "curated" }
+      { title: "Le comptable du Kremlin", url: "/curated/2026-12-07-trickett-kudrin-grandcontinent/", _source: "curated" },
+      { title: "The New MAD", url: "/curated/2026-12-09-horowitz-kahl-nuova-mad-foreign-affairs/", _source: "curated" },
+      { title: "How Putin’s Phantom Victories Keep Peace out of Reach", url: "/curated/2026-12-21-baunov-mappe-fittizie-negoziato-foreign-policy/", _source: "curated" }
     ]
   },
   {
@@ -3213,7 +3228,8 @@ module.exports = [
       { title: "China still doesn’t know what to do about Taiwan", url: "/curated/2026-11-17-page-cina-taiwan-economist/", _source: "curated" },
       { title: "A hidden summit is taking place without Trump", url: "/curated/2026-12-18-zakaria-vertice-nascosto-washingtonpost/", _source: "curated" },
       { title: "What Howard Lutnick Won’t Say About Sending Chips to China", url: "/curated/2026-12-18-steinberger-lutnick-chip-cina-nyt/", _source: "curated" },
-      { title: "Le commerce maritime est en train d'exploser", url: "/curated/2026-12-21-ray-commercio-marittimo-grand-continent/", _source: "curated" }
+      { title: "Le commerce maritime est en train d'exploser", url: "/curated/2026-12-21-ray-commercio-marittimo-grand-continent/", _source: "curated" },
+      { title: "The New MAD", url: "/curated/2026-12-09-horowitz-kahl-nuova-mad-foreign-affairs/", _source: "curated" }
     ]
   },
   {
@@ -3251,7 +3267,8 @@ module.exports = [
       { title: "A Second ‘China Shock’ Alarms Europe", url: "/curated/2026-12-14-smialek-ryckewaert-secondo-shock-cinese-nyt/", _source: "curated" },
       { title: "L’épargne des Européens finance de plus en plus l’IA américaine", url: "/curated/2026-12-15-risparmio-europeo-ia-americana-grandcontinent/", _source: "curated" },
       { title: "Caught in the Corridor: Angola, Europe and America", url: "/curated/2025-12-18-vines-corridoio-lobito-ecfr/", _source: "curated" },
-      { title: "La Chine a industrialisé l'écologie. Est-ce la bonne stratégie ?", url: "/curated/2026-12-18-myllyvirta-cina-industrializza-ecologia-grandcontinent/", _source: "curated" }
+      { title: "La Chine a industrialisé l'écologie. Est-ce la bonne stratégie ?", url: "/curated/2026-12-18-myllyvirta-cina-industrializza-ecologia-grandcontinent/", _source: "curated" },
+      { title: "Dans la guerre des puces, Washington ne peut gagner que si l’Europe capitule", url: "/curated/2026-12-22-mulder-match-act-asml-grand-continent/", _source: "curated" }
     ]
   },
   {
@@ -3343,7 +3360,8 @@ module.exports = [
       { title: "La Chine a industrialisé l'écologie. Est-ce la bonne stratégie ?", url: "/curated/2026-12-18-myllyvirta-cina-industrializza-ecologia-grandcontinent/", _source: "curated" },
       { title: "A hidden summit is taking place without Trump", url: "/curated/2026-12-18-zakaria-vertice-nascosto-washingtonpost/", _source: "curated" },
       { title: "What Howard Lutnick Won’t Say About Sending Chips to China", url: "/curated/2026-12-18-steinberger-lutnick-chip-cina-nyt/", _source: "curated" },
-      { title: "Le commerce maritime est en train d'exploser", url: "/curated/2026-12-21-ray-commercio-marittimo-grand-continent/", _source: "curated" }
+      { title: "Le commerce maritime est en train d'exploser", url: "/curated/2026-12-21-ray-commercio-marittimo-grand-continent/", _source: "curated" },
+      { title: "Dans la guerre des puces, Washington ne peut gagner que si l’Europe capitule", url: "/curated/2026-12-22-mulder-match-act-asml-grand-continent/", _source: "curated" }
     ]
   },
   {
@@ -3374,7 +3392,8 @@ module.exports = [
       { title: "She’s Been to Gaza. She Met With the Iranians. Now She Has a Warning.", url: "/curated/2026-10-10-garcia-navarro-spoljaric-croce-rossa-nyt/", _source: "curated" },
       { title: "A Florida local newspaper ran an oped. It was an Iranian AI fake.", url: "/curated/2026-10-09-waldvogel-iran-articoli-ai-giornali-usa-washingtonpost/", _source: "curated" },
       { title: "Everything is going wrong for Muhammad bin Salman", url: "/curated/2026-10-19-economist-bin-salman-anno-orribile/", _source: "curated" },
-      { title: "The World's Last Chance for Peace", url: "/curated/2026-11-13-sanchez-normalizzazione-guerra-foreignaffairs/", _source: "curated" }
+      { title: "The World's Last Chance for Peace", url: "/curated/2026-11-13-sanchez-normalizzazione-guerra-foreignaffairs/", _source: "curated" },
+      { title: "The New MAD", url: "/curated/2026-12-09-horowitz-kahl-nuova-mad-foreign-affairs/", _source: "curated" }
     ]
   },
   {
@@ -3476,7 +3495,8 @@ module.exports = [
       { title: "Il rumore a Beirut", url: "/writings/2026-04-09-il-rumore-a-beirut/" },
       { title: "L'ombra del passato", url: "/writings/2026-05-04-lombra-del-passato/" },
       { title: "Nessuna tecnologia è innocua", url: "/writings/2026-05-20-nessuna-tecnologia-e-innocua/" },
-      { title: "Le comptable du Kremlin", url: "/curated/2026-12-07-trickett-kudrin-grandcontinent/", _source: "curated" }
+      { title: "Le comptable du Kremlin", url: "/curated/2026-12-07-trickett-kudrin-grandcontinent/", _source: "curated" },
+      { title: "How Putin’s Phantom Victories Keep Peace out of Reach", url: "/curated/2026-12-21-baunov-mappe-fittizie-negoziato-foreign-policy/", _source: "curated" }
     ]
   },
   {
@@ -5416,7 +5436,8 @@ module.exports = [
       { title: "Classificare per l’uso. Com’è fatta ENTIA", url: "/writings/2026-12-07-classificare-per-luso-come-fatta-entia/" },
       { title: "Librarians on Libraries", url: "/curated/2026-10-01-egan-maher-libro-che-biblioteca-non-possiede-nyt/", _source: "curated" },
       { title: "Where to live? How climate change is forcing us to rethink our relationship with our surroundings", url: "/curated/2026-09-28-legros-abitabilita-non-e-una-soglia-lemonde/", _source: "curated" },
-      { title: "Putin’s war on schools: ‘millions of books burnt before my eyes’", url: "/curated/2026-10-10-hauschild-johanson-libri-scuola-ucraina-sundaytimes/", _source: "curated" }
+      { title: "Putin’s war on schools: ‘millions of books burnt before my eyes’", url: "/curated/2026-10-10-hauschild-johanson-libri-scuola-ucraina-sundaytimes/", _source: "curated" },
+      { title: "Tuesday briefing: How author Katherine Rundell is getting children reading again", url: "/curated/2026-12-22-brooks-rundell-anno-della-lettura-guardian/", _source: "curated" }
     ]
   },
   {
@@ -6084,7 +6105,9 @@ module.exports = [
     type: "teoria",
     geo: { modo: "nessuna", paesi: [] },
     note: "L'immagine risale a Clausewitz, che in *Della guerra* (1832) descrive la guerra come il regno dell'incertezza, in cui gran parte delle cose su cui si fonda l'azione resta avvolta in una nebbia più o meno fitta. **Nel sito indica anche l'inquinamento cognitivo che la guerra produce fuori dal campo di battaglia: numeri che non si conoscono, attribuzioni contese, categorie morali che cedono, e il lavoro di chi la dirada con misure e prove che entrambi i campi possano riconoscere.**",
-    articles: []
+    articles: [
+      { title: "How Putin’s Phantom Victories Keep Peace out of Reach", url: "/curated/2026-12-21-baunov-mappe-fittizie-negoziato-foreign-policy/", _source: "curated" }
+    ]
   },
   {
     name: "Walzer, Michael",
@@ -6509,7 +6532,8 @@ module.exports = [
     articles: [
       { title: "Hit podcasts reveal the angst of China's youth", url: "/curated/2026-11-01-economist-podcast-giovani-cina/", _source: "curated" },
       { title: "The Fall of Scientific American", url: "/curated/2026-10-22-fraizer-scientific-american-thenation/", _source: "curated" },
-      { title: "The Kyiv Independent confronts journalism in times of war", url: "/curated/2026-11-15-ourdan-kyiv-independent-lemonde/", _source: "curated" }
+      { title: "The Kyiv Independent confronts journalism in times of war", url: "/curated/2026-11-15-ourdan-kyiv-independent-lemonde/", _source: "curated" },
+      { title: "Full text of Carlos Dada’s 2026 Reuters Memorial Lecture: Journalism as resistance", url: "/curated/2026-03-09-dada-giornalismo-resistenza-reuters/", _source: "curated" }
     ]
   },
   {
@@ -6629,7 +6653,8 @@ module.exports = [
       { title: "The Kyiv Independent confronts journalism in times of war", url: "/curated/2026-11-15-ourdan-kyiv-independent-lemonde/", _source: "curated" },
       { title: "Meet the first-ever senior editor of talent partnerships at The Guardian U.S.", url: "/curated/2026-11-30-scire-guardian-talent-partnerships-niemanlab/", _source: "curated" },
       { title: "Journalism escapes the AI subsidy trap", url: "/curated/2026-12-03-grut-trappola-sussidi-ai-niemanlab/", _source: "curated" },
-      { title: "La fabrique du mythe Kissinger", url: "/curated/2026-12-17-keys-mito-kissinger-grandcontinent/", _source: "curated" }
+      { title: "La fabrique du mythe Kissinger", url: "/curated/2026-12-17-keys-mito-kissinger-grandcontinent/", _source: "curated" },
+      { title: "Full text of Carlos Dada’s 2026 Reuters Memorial Lecture: Journalism as resistance", url: "/curated/2026-03-09-dada-giornalismo-resistenza-reuters/", _source: "curated" }
     ]
   },
   {
@@ -6651,7 +6676,8 @@ module.exports = [
     sameAs: ["https://www.wikidata.org/wiki/Q131539"],
     note: "Libri scritti e pubblicati per lettori dall'infanzia all'adolescenza, che l'industria divide per fasce d'età. **Nel sito interessa come il punto in cui si formano, o si perdono, i lettori adulti: ciò che l'editoria pubblica per i ragazzi decide chi leggerà domani.**",
     articles: [
-      { title: "An Underrated Reason Boys Are Reading Less", url: "/curated/2026-11-05-nguyen-ragazzi-lettura-protagonisti-atlantic/", _source: "curated" }
+      { title: "An Underrated Reason Boys Are Reading Less", url: "/curated/2026-11-05-nguyen-ragazzi-lettura-protagonisti-atlantic/", _source: "curated" },
+      { title: "Tuesday briefing: How author Katherine Rundell is getting children reading again", url: "/curated/2026-12-22-brooks-rundell-anno-della-lettura-guardian/", _source: "curated" }
     ]
   },
   {
@@ -6843,7 +6869,8 @@ module.exports = [
     sameAs: ["https://www.wikidata.org/wiki/Q297879"],
     note: "Azienda olandese che produce le macchine per la litografia a ultravioletto estremo, indispensabili per fabbricare i chip più avanzati, e ne è l'unico produttore al mondo. **Nel sito è il caso di un collo di bottiglia europeo nella catena dell'AI che l'Europa non ha ancora imparato a usare come leva.**",
     articles: [
-      { title: "L'Europe détient la clef de la course à l'IA", url: "/curated/2026-11-11-leicht-europa-asml-eurofab-grandcontinent/", _source: "curated" }
+      { title: "L'Europe détient la clef de la course à l'IA", url: "/curated/2026-11-11-leicht-europa-asml-eurofab-grandcontinent/", _source: "curated" },
+      { title: "Dans la guerre des puces, Washington ne peut gagner que si l’Europe capitule", url: "/curated/2026-12-22-mulder-match-act-asml-grand-continent/", _source: "curated" }
     ]
   },
   {
@@ -6860,7 +6887,8 @@ module.exports = [
       { title: "Ukraine designed its own national typeface so it doesn’t have to use Russian fonts", url: "/curated/2026-11-13-schwarz-zakon-carattere-ucraina-fastcompany/", _source: "curated" },
       { title: "Latin America would like to be the next data-centre frontier", url: "/curated/2026-11-19-economist-america-latina-data-center/", _source: "curated" },
       { title: "The Real Nvidia Scandal", url: "/curated/2026-11-24-kilcrease-chilukuri-scandalo-nvidia-foreignaffairs/", _source: "curated" },
-      { title: "How Trump Made Buying American Weapons a Bad Deal", url: "/curated/2026-12-02-weiss-armi-americane-europa-atlantic/", _source: "curated" }
+      { title: "How Trump Made Buying American Weapons a Bad Deal", url: "/curated/2026-12-02-weiss-armi-americane-europa-atlantic/", _source: "curated" },
+      { title: "Dans la guerre des puces, Washington ne peut gagner que si l’Europe capitule", url: "/curated/2026-12-22-mulder-match-act-asml-grand-continent/", _source: "curated" }
     ]
   },
   {
@@ -7196,7 +7224,8 @@ module.exports = [
       { title: "The Year When Parents Stood Up to Big Tech", url: "/curated/2026-12-02-newport-genitori-big-tech-newyorker/", _source: "curated" },
       { title: "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd", url: "/curated/2026-12-08-thompson-nyt-letterboxd-stratechery/", _source: "curated" },
       { title: "Success in books: a big data approach to bestsellers", url: "/curated/2018-04-06-yucesoy-barabasi-bestseller-epjds/", _source: "curated" },
-      { title: "The first big social media ban isn't working", url: "/curated/2026-12-10-newton-divieto-social-australia-platformer/", _source: "curated" }
+      { title: "The first big social media ban isn't working", url: "/curated/2026-12-10-newton-divieto-social-australia-platformer/", _source: "curated" },
+      { title: "Tuesday briefing: How author Katherine Rundell is getting children reading again", url: "/curated/2026-12-22-brooks-rundell-anno-della-lettura-guardian/", _source: "curated" }
     ]
   },
 
@@ -7351,7 +7380,8 @@ module.exports = [
     note: "Stile politico che divide la società in due campi omogenei e opposti, il popolo puro e le élite corrotte, e chiede che la politica esprima la volontà generale del primo. È la definizione proposta da Cas Mudde nel 2004, la più usata dagli studiosi. L'archivio la incontra dove la paura dell'AI e la rabbia verso i suoi padroni si trasformano in domanda politica. Nel 2026 Matthew Botvinick osserva che a Washington Bernie Sanders e Steve Bannon sostengono dallo stesso palco che lo Stato è stato catturato dagli oligarchi della tecnologia. **La domanda che la voce tiene aperta è come si possa contestare il potere concentrato delle aziende di AI senza aprire la strada a chi userà quella stessa rabbia per concentrare il potere politico.**",
     articles: [
       { title: "Le populisme IA et la spirale hyperautoritaire", url: "/curated/2026-12-02-botvinick-populismo-ai-grandcontinent/", _source: "curated" },
-      { title: "Les électorats de Marine Le Pen et de Giorgia Meloni ont plus de divergences que de points communs", url: "/curated/2026-12-05-grandcontinent-elettori-le-pen-meloni/", _source: "curated" }
+      { title: "Les électorats de Marine Le Pen et de Giorgia Meloni ont plus de divergences que de points communs", url: "/curated/2026-12-05-grandcontinent-elettori-le-pen-meloni/", _source: "curated" },
+      { title: "Full text of Carlos Dada’s 2026 Reuters Memorial Lecture: Journalism as resistance", url: "/curated/2026-03-09-dada-giornalismo-resistenza-reuters/", _source: "curated" }
     ]
   },
 
@@ -7433,7 +7463,8 @@ module.exports = [
       { title: "Anthropic & OpenAI should release their secret internal models", url: "/curated/2026-12-02-patel-modelli-interni-pubblici/", _source: "curated" },
       { title: "The Right Way to Wield American Power", url: "/curated/2026-12-08-khanna-buon-vicinato-trattato-ai-foreignaffairs/", _source: "curated" },
       { title: "Expanding our safeguards on AI research", url: "/curated/2026-12-18-anthropic-salvaguardie-ricerca-pretraining/", _source: "curated" },
-      { title: "Unexpected goal drift during use of an internal model outside its approved safety case", url: "/curated/2026-12-20-openai-deriva-obiettivi-eim1/", _source: "curated" }
+      { title: "Unexpected goal drift during use of an internal model outside its approved safety case", url: "/curated/2026-12-20-openai-deriva-obiettivi-eim1/", _source: "curated" },
+      { title: "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI", url: "/curated/2026-12-13-douthat-amodei-60-minutes-cbs/", _source: "curated" }
     ]
   },
 
