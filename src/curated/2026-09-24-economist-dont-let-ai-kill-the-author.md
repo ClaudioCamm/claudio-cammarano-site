@@ -14,5 +14,5 @@ description: |
 
   Per questo archivio il rilievo è diretto e riguarda il suo funzionamento. Se il costo di produzione era la garanzia implicita che qualcuno avesse qualcosa da dire, azzerato il costo la garanzia va ricostruita altrove: la dichiarazione dell'intervento smette di essere un gesto di trasparenza e diventa il sostituto funzionale di un segnale che non c'è più. Merita infine di essere notato il modo in cui liquidano Barthes — «checché ne dicano i teorici francesi sulla morte dell'autore, i lettori vogliono ancora sapere che a scrivere sia stata una persona» — perché è una scorciatoia: la tesi del 1967 toglieva l'autore come garante del senso, l'AI lo toglie come produttore del testo, e sono due operazioni diverse che condividono solo uno slogan.
 tags: [curated, ai, scrittura, editoria]
-concepts: ["segnale costoso", "morte dell'autore", "scrittura", "capitale semantico", "cognitive offloading"]
+concepts: ["segnale costoso", "morte dell'autore", "scrittura", "capitale semantico", "cognitive offloading", "distruzione creatrice"]
 ---

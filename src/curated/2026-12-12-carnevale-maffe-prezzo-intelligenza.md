@@ -1,0 +1,14 @@
+---
+title: "Il prezzo dell’intelligenza"
+external_url: "https://carloalbertocarnevalemaffe.substack.com/p/il-prezzo-dellintelligenza"
+source: "CarloAlberto Carnevale Maffè / Substack"
+date: 2026-12-12
+ai_prose: WR
+criterio: strumento-concettuale
+perche: "Una proposta per spacchettare il prezzo del lavoro intellettuale quando la macchina ne vende una parte a token. Ne esce una categoria che vale anche fuori dal mercato del lavoro: l'ammortamento del capitale cognitivo."
+rinvio: /writings/2026-11-27-il-gradino/
+description: |
+  L'ora fatturabile e il token sono, per Carnevale Maffè, due contatori dell'attività e nessuno dei due misura il valore. L'ora paga la disponibilità di una persona, il token la quantità di informazione che una macchina elabora. La tariffa professionale ha sempre impacchettato insieme tempo, competenza, giudizio e responsabilità. Ora che la macchina vende separatamente una parte di quel pacchetto, il contratto mostra le cuciture. L'argomento poggia sulla teoria economica del contratto, da Herbert Simon nel 1951 a Holmström e Milgrom nel 1991. Legare la paga a ciò che si misura spinge a trascurare ciò che non si misura, quindi passare dall'ora a un cottimo algoritmico lascerebbe intatto l'errore. Gli studi recenti mostrano che le due intelligenze si completano: più 15% di produttività fra 5.172 operatori di assistenza clienti, risultati migliori fra i consulenti di BCG dentro la frontiera delle capacità del modello. Le stesse ricerche mostrano anche il rovescio. Nei centri endoscopici polacchi studiati nel 2025, dopo l'introduzione dell'AI il tasso di rilevamento degli adenomi nelle colonscopie senza assistenza è sceso dal 28,4% al 22,4%. Lo studio è osservazionale e da solo non prova la causa. **Si sta consumando capitale cognitivo senza metterne in conto l'ammortamento: l'esperienza dei migliori alimenta i sistemi, e intanto spariscono i gradini bassi su cui si formavano i professionisti di domani.** La proposta scompone il salario in cinque componenti: disponibilità, prestazione verificabile, giudizio e responsabilità, partecipazione al valore dell'innovazione, stabilità del reddito. Ci aggiunge un compenso per chi trasferisce alla macchina il proprio sapere, un portfolio di competenze che segue la persona e un mercato del giudizio indipendente, con l'ora come pavimento. Gli esempi numerici del testo sono illustrativi, come avverte l'autore. La tesi resta quella di un economista liberale che rifiuta sia la difesa per decreto delle vecchie mansioni sia l'automazione che non mette in conto tutti i costi.
+tags: [curated, lavoro, economia, ai, cognizione]
+concepts: ["problema principale-agente", "legge di Goodhart", "cognitive offloading", "consulenza aziendale", "Acemoglu, Daron", "conoscenza tacita", "frontiera frastagliata", "distruzione creatrice"]
+---

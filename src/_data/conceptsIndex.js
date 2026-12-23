@@ -330,7 +330,8 @@ module.exports = [
     note: "Economista turco-americano, Premio Nobel 2024 (1967). Nel sito è citato per Why Nations Fail (con Robinson): la distinzione tra istituzioni inclusive (che distribuiscono potere) e estrattive (che lo concentrano) come chiave per spiegare le traiettorie degli stati. Anche per la struttura del win-set domestico nelle negoziazioni internazionali.",
     articles: [
       { title: "L'ombra del passato", url: "/writings/2026-05-04-lombra-del-passato/" },
-      { title: "How Employment is Changing at Anthropic", url: "/curated/2026-10-16-wilmers-lavoro-anthropic-institute/", _source: "curated" }
+      { title: "How Employment is Changing at Anthropic", url: "/curated/2026-10-16-wilmers-lavoro-anthropic-institute/", _source: "curated" },
+      { title: "Il prezzo dell’intelligenza", url: "/curated/2026-12-12-carnevale-maffe-prezzo-intelligenza/", _source: "curated" }
     ]
   },
   {
@@ -2055,7 +2056,8 @@ module.exports = [
       { title: "Comment penser dans un monde qui pense pour nous ?", url: "/curated/2026-12-05-magnin-changeux-pensare-macchina-grandcontinent/", _source: "curated" },
       { title: "What St. Ignatius would say about A.I. in the classroom: Friction is not a bug", url: "/curated/2026-12-16-monteiro-attrito-formativo-america/", _source: "curated" },
       { title: "Conoscere è riconoscere", url: "/curated/2026-12-18-meotto-conoscere-riconoscere-doppiozero/", _source: "curated" },
-      { title: "Tuesday briefing: How author Katherine Rundell is getting children reading again", url: "/curated/2026-12-22-brooks-rundell-anno-della-lettura-guardian/", _source: "curated" }
+      { title: "Tuesday briefing: How author Katherine Rundell is getting children reading again", url: "/curated/2026-12-22-brooks-rundell-anno-della-lettura-guardian/", _source: "curated" },
+      { title: "Il prezzo dell’intelligenza", url: "/curated/2026-12-12-carnevale-maffe-prezzo-intelligenza/", _source: "curated" }
     ]
   },
   {
@@ -4439,7 +4441,8 @@ module.exports = [
       { title: "Data drunk", url: "/curated/2026-11-25-smith-ubriachi-di-dati-raremind/", _source: "curated" },
       { title: "What OpenAI Did When ChatGPT Users Lost Touch With Reality", url: "/curated/2025-11-23-hill-valentino-devries-openai-sycophancy-nyt/", _source: "curated" },
       { title: "Some thoughts on AI and mathematics", url: "/curated/2026-12-01-maciver-ai-matematica/", _source: "curated" },
-      { title: "Why Does AI Recommend Different Brands In Different Languages?", url: "/curated/2026-12-09-moaiandin-marche-lingue-ai-sej/", _source: "curated" }
+      { title: "Why Does AI Recommend Different Brands In Different Languages?", url: "/curated/2026-12-09-moaiandin-marche-lingue-ai-sej/", _source: "curated" },
+      { title: "Il prezzo dell’intelligenza", url: "/curated/2026-12-12-carnevale-maffe-prezzo-intelligenza/", _source: "curated" }
     ]
   },
   {
@@ -7328,7 +7331,8 @@ module.exports = [
     related: [ { name: "Compagnia britannica delle Indie Orientali", why: "I direttori della Compagnia a Londra davano istruzioni agli agenti in India senza poter controllare che cosa facessero." } ],
     note: "Problema formalizzato dall'economia negli anni Settanta, con Stephen Ross nel 1973 e con Michael Jensen e William Meckling nel 1976. Chi affida un compito (il principale) non può osservare per intero che cosa fa chi lo esegue (l'agente), e i due hanno interessi che non coincidono. L'archivio lo porta su un terreno in cui l'agente è un programma: chi addestra un modello gli dà istruzioni ma non può sapere con certezza come agirà, e lo sa meno quanto più il modello diventa capace. **La domanda che la voce tiene aperta è se contratti, incentivi e controlli, gli strumenti nati per le persone, servano ancora quando l'agente ha comportamenti difficili da prevedere più che interessi propri.**",
     articles: [
-      { title: "History’s warning lesson for Anthropic", url: "/curated/2026-11-26-economist-compagnia-indie-anthropic/", _source: "curated" }
+      { title: "History’s warning lesson for Anthropic", url: "/curated/2026-11-26-economist-compagnia-indie-anthropic/", _source: "curated" },
+      { title: "Il prezzo dell’intelligenza", url: "/curated/2026-12-12-carnevale-maffe-prezzo-intelligenza/", _source: "curated" }
     ]
   },
 
@@ -7611,7 +7615,8 @@ module.exports = [
       { title: "What Are Companies Getting for All That A.I. Spending?", url: "/curated/2026-08-03-depillis-tokenomics-nyt/", _source: "curated" },
       { title: "Management consulting is not a thin wrapper on intelligence", url: "/curated/2026-11-23-kapoor-moshtagi-consulenza-normaltech/", _source: "curated" },
       { title: "The future of marketing: Unlocking enterprise growth with AI", url: "/curated/2026-12-01-mckinsey-futuro-marketing-ai/", _source: "curated" },
-      { title: "Hg invests in new AI venture alongside Anthropic", url: "/curated/2026-11-03-hg-anthropic-societa-trasformazione-ai/", _source: "curated" }
+      { title: "Hg invests in new AI venture alongside Anthropic", url: "/curated/2026-11-03-hg-anthropic-societa-trasformazione-ai/", _source: "curated" },
+      { title: "Il prezzo dell’intelligenza", url: "/curated/2026-12-12-carnevale-maffe-prezzo-intelligenza/", _source: "curated" }
     ]
   },
 
@@ -7636,6 +7641,59 @@ module.exports = [
       { title: "Why AI and Consciousness May Never Meet", url: "/curated/2026-11-12-weinberger-coscienza-corpo-mitpress/", _source: "curated" },
       { title: "‘Just Ridiculous’: A Famed Philosopher Takes on AI Consciousness", url: "/curated/2026-11-18-levy-nagel-coscienza-ai-wired/", _source: "curated" },
       { title: "What the science and fiction of Neanderthals says about us", url: "/curated/2026-12-21-sahlins-neanderthal-scienza-finzione-aeon/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "conoscenza tacita",
+    type: "teoria",
+    geo: { modo: "nessuna", paesi: [] },
+    sameAs: ["https://www.wikidata.org/wiki/Q743861"],
+    note: "Il concetto viene da Michael Polanyi, che in *The Tacit Dimension* (1966) lo riassume nella frase «sappiamo più di quanto sappiamo dire». Una parte del sapere esperto non si lascia esplicitare in regole e si trasmette facendo, accanto a chi sa. David Autor lo ha portato in economia nel 2014 con il nome di paradosso di Polanyi, per spiegare quali mansioni resistevano all'automazione. Il corpus lo usa come linea di confine. Nella voce sull'LLM come attante zero e in «Nessun altro nella stanza» (2026) la conoscenza tacita delimita il dominio della tesi. Dove contano sapere tacito e giudizio situato, la lettura vale pienamente. Dove il problema è interamente formalizzabile, si indebolisce, perché lì la macchina accumula peso proprio. Sul versante del lavoro la stessa categoria spiega un costo che i bilanci non registrano: se il sapere tacito si forma solo esercitandolo, automatizzare i compiti d'ingresso consuma la scala su cui si impara. Sul versante editoriale indica il sapere di mestiere che un modello statistico prova a tradurre in previsione. **La domanda che la voce tiene aperta è quanto di ciò che chiamiamo tacito lo sia per natura, e quanto lo sia soltanto perché nessuno lo ha ancora formalizzato.**",
+    revisione: { data: "2026-12-23", pezzi: 3, writings: 1, catene: 0 },
+    related: [
+      { name: "LLM come attante zero", why: "La conoscenza tacita segna il dominio in cui la tesi dell'attante zero vale pienamente." },
+      { name: "cognitive offloading", why: "Delegare l'esercizio consuma il sapere che si forma soltanto esercitandolo." }
+    ],
+    articles: [
+      { title: "Il gradino", url: "/writings/2026-11-27-il-gradino/" },
+      { title: "Nessun altro nella stanza", url: "/writings/2026-10-05-nessun-altro-nella-stanza/" },
+      { title: "Success in books: a big data approach to bestsellers", url: "/curated/2018-04-06-yucesoy-barabasi-bestseller-epjds/", _source: "curated" },
+      { title: "Effective altruism is this century’s biggest idea", url: "/curated/2026-10-01-economist-un-obiettivo-solo-e-sbagliato/", _source: "curated" },
+      { title: "Il prezzo dell’intelligenza", url: "/curated/2026-12-12-carnevale-maffe-prezzo-intelligenza/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "frontiera frastagliata",
+    type: "teoria",
+    geo: { modo: "nessuna", paesi: [] },
+    note: "L'espressione viene dall'esperimento condotto nel 2023 da Fabrizio Dell'Acqua, Ethan Mollick e altri con 758 consulenti del Boston Consulting Group. Le capacità di un modello linguistico disegnano un contorno irregolare più che un livello uniforme, e di due compiti che per un essere umano sono ugualmente difficili uno può cadere dentro e l'altro fuori. Andrej Karpathy ne ha dato la versione divulgativa come intelligenza frastagliata: i modelli eccellono dove ci si aspetta difficoltà e falliscono dove ci si aspetta facilità. In «Possiamo fidarci di una macchina» (2026) ne discende che qualunque scala lineare delle capacità serve a poco. Il corpus ne ricava uno spostamento della competenza: il valore dell'esperto sta sempre di più nel sapere dove passa il confine, cioè a quali domande non conviene lasciar rispondere la macchina da sola. **Una capacità frastagliata non si misura con un punteggio: si mappa compito per compito, e la mappa va rifatta a ogni nuovo modello.**",
+    revisione: { data: "2026-12-23", pezzi: 2, writings: 1, catene: 0 },
+    related: [
+      { name: "conoscenza tacita", why: "Il confine passa spesso dove il sapere resta tacito." },
+      { name: "consulenza aziendale", why: "Lo studio nasce fra i consulenti, il cui lavoro si sposta sul confine." }
+    ],
+    articles: [
+      { title: "Possiamo fidarci di una macchina", url: "/writings/2026-09-28-possiamo-fidarci-di-una-macchina/" },
+      { title: "Deep Dive into LLMs like ChatGPT", url: "/curated/2026-07-12-karpathy-deep-dive-llm-youtube/", _source: "curated" },
+      { title: "Il prezzo dell’intelligenza", url: "/curated/2026-12-12-carnevale-maffe-prezzo-intelligenza/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "distruzione creatrice",
+    type: "teoria",
+    geo: { modo: "nessuna", paesi: [] },
+    sameAs: ["https://www.wikidata.org/wiki/Q1570382"],
+    note: "Joseph Schumpeter la descrisse in *Capitalismo, socialismo e democrazia* (1942) come il processo con cui l'innovazione rivoluziona dall'interno la struttura economica, distruggendo la vecchia mentre crea la nuova. Philippe Aghion e Peter Howitt ne hanno dato un modello formale nel 1992, e nel 2025 il Nobel per l'economia è andato a loro e a Joel Mokyr per la spiegazione della crescita trainata dall'innovazione. Il corpus la prende nel punto in cui entra in attrito con altri valori. Nel 2026 l'Economist dichiara due lealtà, la buona prosa e la distruzione creatrice, e scopre che i modelli che scrivono le mettono per la prima volta in conflitto. Carnevale Maffè distingue la fabbrica, che si paga per ciò che sa già produrre, dal laboratorio, dove si scopre ciò che ancora non si sa produrre. **La domanda che la voce tiene aperta è chi paga la parte distruttiva, quando ciò che viene distrutto è anche il luogo in cui si formavano le competenze per la creazione successiva.**",
+    revisione: { data: "2026-12-23", pezzi: 2, writings: 0, catene: 0 },
+    related: [
+      { name: "conoscenza tacita", why: "Ciò che viene distrutto è spesso il luogo in cui il sapere tacito si formava." }
+    ],
+    articles: [
+      { title: "Don't let AI kill the author", url: "/curated/2026-09-24-economist-dont-let-ai-kill-the-author/", _source: "curated" },
+      { title: "Il prezzo dell’intelligenza", url: "/curated/2026-12-12-carnevale-maffe-prezzo-intelligenza/", _source: "curated" }
     ]
   }
 
