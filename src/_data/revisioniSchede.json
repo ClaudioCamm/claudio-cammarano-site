@@ -74,10 +74,10 @@
       "catene": 7
     },
     "Formazione": {
-      "data": "2026-11-13",
-      "pezzi": 24,
+      "data": "2026-12-25",
+      "pezzi": 33,
       "writings": 1,
-      "catene": 2
+      "catene": 3
     },
     "Democrazia": {
       "data": "2026-11-13",
@@ -104,8 +104,8 @@
       "catene": 0
     },
     "Europa": {
-      "data": "2026-11-13",
-      "pezzi": 17,
+      "data": "2026-12-25",
+      "pezzi": 28,
       "writings": 0,
       "catene": 0
     },
@@ -140,8 +140,8 @@
       "catene": 1
     },
     "Marketing": {
-      "data": "2026-11-13",
-      "pezzi": 11,
+      "data": "2026-12-25",
+      "pezzi": 23,
       "writings": 0,
       "catene": 1
     },
