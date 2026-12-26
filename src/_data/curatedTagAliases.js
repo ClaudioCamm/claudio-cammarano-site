@@ -36,6 +36,9 @@ module.exports = {
   "transizione": "Transizione energetica",
   "clima": "Clima & ambiente",
   "ambiente": "Clima & ambiente",
+  "demografia": "Demografia",
+  "invecchiamento": "Demografia",
+  "natalità": "Demografia",
 
   // Nuovi Argomenti — Editoria & comunicazione
   "comunicazione": "Comunicazione",

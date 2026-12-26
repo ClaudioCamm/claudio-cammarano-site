@@ -3,5 +3,5 @@ module.exports = {
   "Geopolitica & potere": ["Geopolitica", "Teoria dei giochi", "Regimi politici", "Democrazia", "Mediterraneo", "Medio Oriente", "Scenario Planning", "Difesa", "Europa", "Storia", "Strategia", "Autoritarismo", "Decisioni", "Transizione energetica", "Guerra", "Clima & ambiente"],
   "Editoria & comunicazione": ["Comunicazione", "Dual Use", "Scienze della Comunicazione", "Formazione", "Media", "Giornalismo", "Cultura", "Editoria", "Marketing", "Imprenditoria", "Pubblicità", "Videogiochi"],
   "Italia & istituzioni": ["Italia", "Bologna", "Humanities", "Istituzioni", "Politica", "Femminismo", "Geometria politica"],
-  "Economia & lavoro": ["Economia", "Lavoro", "E-commerce", "Startup"]
+  "Economia & lavoro": ["Economia", "Lavoro", "E-commerce", "Startup", "Demografia"]
 };

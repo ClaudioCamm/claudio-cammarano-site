@@ -1,5 +1,5 @@
 ---
-title: "What the science and fiction of Neanderthals says about us"
+title: "The hominin in the mirror"
 external_url: "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us"
 source: "Peter Sahlins / Aeon"
 date: 2026-12-21

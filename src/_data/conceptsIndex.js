@@ -97,7 +97,8 @@ module.exports = [
     articles: [
       { title: "L'ombra del futuro", url: "/writings/2026-04-15-lombra-del-futuro/" },
       { title: "La dialettica dell'antilluminismo", url: "/writings/2026-06-16-la-dialettica-dell-antilluminismo/" },
-      { title: "The Climate Crisis Is Bigger Than Your Footprint", url: "/curated/2026-08-31-stokes-carbon-footprint-bp-mitpress/", _source: "curated" }
+      { title: "The Climate Crisis Is Bigger Than Your Footprint", url: "/curated/2026-08-31-stokes-carbon-footprint-bp-mitpress/", _source: "curated" },
+      { title: "Field Notes on Amazon’s Writing Culture, Six-Month Update", url: "/curated/2026-12-23-lakinger-cultura-scrittura-amazon/", _source: "curated" }
     ]
   },
   {
@@ -331,7 +332,8 @@ module.exports = [
     articles: [
       { title: "L'ombra del passato", url: "/writings/2026-05-04-lombra-del-passato/" },
       { title: "How Employment is Changing at Anthropic", url: "/curated/2026-10-16-wilmers-lavoro-anthropic-institute/", _source: "curated" },
-      { title: "Il prezzo dell’intelligenza", url: "/curated/2026-12-12-carnevale-maffe-prezzo-intelligenza/", _source: "curated" }
+      { title: "Il prezzo dell’intelligenza", url: "/curated/2026-12-12-carnevale-maffe-prezzo-intelligenza/", _source: "curated" },
+      { title: "Meta staff warned its AI could cost publishers traffic, filing says", url: "/curated/2026-12-24-stanciuc-meta-ai-traffico-editori-tnw/", _source: "curated" }
     ]
   },
   {
@@ -833,7 +835,8 @@ module.exports = [
       { title: "Performance is outpacing understanding and safety in AI, says Terence Tao", url: "/curated/2026-11-18-tao-prestazioni-comprensione-ai-economist/", _source: "curated" },
       { title: "Expanding our safeguards on AI research", url: "/curated/2026-12-18-anthropic-salvaguardie-ricerca-pretraining/", _source: "curated" },
       { title: "Unexpected goal drift during use of an internal model outside its approved safety case", url: "/curated/2026-12-20-openai-deriva-obiettivi-eim1/", _source: "curated" },
-      { title: "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI", url: "/curated/2026-12-13-douthat-amodei-60-minutes-cbs/", _source: "curated" }
+      { title: "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI", url: "/curated/2026-12-13-douthat-amodei-60-minutes-cbs/", _source: "curated" },
+      { title: "Anthropic AI Can’t Be Monitored by Humans Alone, Evaluator Says", url: "/curated/2026-12-22-eastland-ghaffary-metr-anthropic-monitoraggio-bloomberg/", _source: "curated" }
     ]
   },
   {
@@ -876,7 +879,8 @@ module.exports = [
       { title: "Le piège italien de la politique française", url: "/curated/2026-10-20-castellani-piege-italien-grandcontinent/", _source: "curated" },
       { title: "On Waymos and their safety record", url: "/curated/2026-11-18-dias-waymo-sicurezza-azhdarchid/", _source: "curated" },
       { title: "La nouvelle technocratie: 2025, année du néo-saint-simonisme", url: "/curated/2025-12-18-charbonnier-neo-sansimonismo-grandcontinent/", _source: "curated" },
-      { title: "What St. Ignatius would say about A.I. in the classroom: Friction is not a bug", url: "/curated/2026-12-16-monteiro-attrito-formativo-america/", _source: "curated" }
+      { title: "What St. Ignatius would say about A.I. in the classroom: Friction is not a bug", url: "/curated/2026-12-16-monteiro-attrito-formativo-america/", _source: "curated" },
+      { title: "Capabilities, replacement, and power", url: "/curated/2026-12-22-golub-capacita-sostituzione-potere/", _source: "curated" }
     ]
   },
   {
@@ -1567,7 +1571,8 @@ module.exports = [
       { title: "Can the AI boom make enough money to sustain itself?", url: "/curated/2026-11-12-economist-ricavi-boom-ai/", _source: "curated" },
       { title: "AI Questions", url: "/curated/2026-11-24-evans-ai-questions/", _source: "curated" },
       { title: "Has Jevons paradox broken down?", url: "/curated/2026-11-25-alderson-paradosso-jevons/", _source: "curated" },
-      { title: "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization", url: "/curated/2026-12-07-thompson-crittografia-nsa-stratechery/", _source: "curated" }
+      { title: "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization", url: "/curated/2026-12-07-thompson-crittografia-nsa-stratechery/", _source: "curated" },
+      { title: "AI Labs Are Fighting Commoditization (With Politics)", url: "/curated/2026-12-23-wang-laboratori-ai-commoditizzazione-politica/", _source: "curated" }
     ]
   },
   {
@@ -1584,7 +1589,8 @@ module.exports = [
       { title: "The 'Manosphere' Isn't a Movement. It's a Multibillion-Dollar Grievance Industry", url: "/curated/2026-08-07-klee-manosphere-grift-economy-wired/", _source: "curated" },
       { title: "The Voice of Google", url: "/curated/2026-07-18-stapleton-voice-of-google-newyorker/", _source: "curated" },
       { title: "Large Language Models and Creative Content Design: a case study of email marketing at Wine Access", url: "/curated/2026-01-01-dube-xu-email-marketing-llm-qme/", _source: "curated" },
-      { title: "The future of marketing: Unlocking enterprise growth with AI", url: "/curated/2026-12-01-mckinsey-futuro-marketing-ai/", _source: "curated" }
+      { title: "The future of marketing: Unlocking enterprise growth with AI", url: "/curated/2026-12-01-mckinsey-futuro-marketing-ai/", _source: "curated" },
+      { title: "The best marketing I saw in December was fonts", url: "/curated/2026-12-24-rog-marketing-font/", _source: "curated" }
     ]
   },
   {
@@ -1756,7 +1762,9 @@ module.exports = [
       { title: "Different Time, Different Language: Revisiting the Bias Against Non-Native Speakers in GPT Detectors", url: "/curated/2026-02-05-al-ali-bias-rilevatori-rivisitato-eacl/", _source: "curated" },
       { title: "A Short Note on P-Value Hacking", url: "/curated/2016-03-24-taleb-p-value-hacking-arxiv/", _source: "curated" },
       { title: "On Single Point Forecasts for Fat-Tailed Variables", url: "/curated/2020-07-31-taleb-single-point-forecasts-arxiv/", _source: "curated" },
-      { title: "Can Claude Work in a Lab?", url: "/curated/2026-11-28-xiao-claude-laboratorio/", _source: "curated" }
+      { title: "Can Claude Work in a Lab?", url: "/curated/2026-11-28-xiao-claude-laboratorio/", _source: "curated" },
+      { title: "Child’s play", url: "/curated/2017-01-09-cowles-metodo-scientifico-bambini-aeon/", _source: "curated" },
+      { title: "AI agents come for biology?", url: "/curated/2026-12-22-binder-claude-conjectures-biologia/", _source: "curated" }
     ]
   },
   {
@@ -2057,7 +2065,9 @@ module.exports = [
       { title: "What St. Ignatius would say about A.I. in the classroom: Friction is not a bug", url: "/curated/2026-12-16-monteiro-attrito-formativo-america/", _source: "curated" },
       { title: "Conoscere è riconoscere", url: "/curated/2026-12-18-meotto-conoscere-riconoscere-doppiozero/", _source: "curated" },
       { title: "Tuesday briefing: How author Katherine Rundell is getting children reading again", url: "/curated/2026-12-22-brooks-rundell-anno-della-lettura-guardian/", _source: "curated" },
-      { title: "Il prezzo dell’intelligenza", url: "/curated/2026-12-12-carnevale-maffe-prezzo-intelligenza/", _source: "curated" }
+      { title: "Il prezzo dell’intelligenza", url: "/curated/2026-12-12-carnevale-maffe-prezzo-intelligenza/", _source: "curated" },
+      { title: "Field Notes on Amazon’s Writing Culture, Six-Month Update", url: "/curated/2026-12-23-lakinger-cultura-scrittura-amazon/", _source: "curated" },
+      { title: "Cyborg Psychology: The Art + Science of Designing Human-AI Systems that Support Human Flourishing", url: "/curated/2024-08-16-pataranutaporn-cyborg-psychology-mit/", _source: "curated" }
     ]
   },
   {
@@ -2311,7 +2321,9 @@ module.exports = [
       { title: "We're living through an explainer epidemic", url: "/curated/2026-09-10-pitcher-epidemia-explainer-dazed/", _source: "curated" },
       { title: "The Newsletter Bonanza Is Slowing Down", url: "/curated/2026-11-28-bruell-vranica-newsletter-rallentano-wsj/", _source: "curated" },
       { title: "Was 2026 ‘peak newsletter’?", url: "/curated/2026-11-30-newton-picco-newsletter-platformer/", _source: "curated" },
-      { title: "Acquired taste", url: "/curated/2026-12-20-semafor-media-gusto-critica-musicale/", _source: "curated" }
+      { title: "Acquired taste", url: "/curated/2026-12-20-semafor-media-gusto-critica-musicale/", _source: "curated" },
+      { title: "The screen-time theory of teenage mental health needs a rethink", url: "/curated/2026-12-07-economist-teoria-schermi-salute-mentale-adolescenti/", _source: "curated" },
+      { title: "When Can We Say We Overreacted About Smartphones?", url: "/curated/2026-12-23-wallace-wells-smartphone-reazione-eccessiva-nyt/", _source: "curated" }
     ]
   },
   {
@@ -2673,7 +2685,10 @@ module.exports = [
       { title: "Hg invests in new AI venture alongside Anthropic", url: "/curated/2026-11-03-hg-anthropic-societa-trasformazione-ai/", _source: "curated" },
       { title: "Expanding our safeguards on AI research", url: "/curated/2026-12-18-anthropic-salvaguardie-ricerca-pretraining/", _source: "curated" },
       { title: "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling", url: "/curated/2026-12-21-klarreich-ipotesi-tempo-esponenziale-quanta/", _source: "curated" },
-      { title: "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI", url: "/curated/2026-12-13-douthat-amodei-60-minutes-cbs/", _source: "curated" }
+      { title: "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI", url: "/curated/2026-12-13-douthat-amodei-60-minutes-cbs/", _source: "curated" },
+      { title: "Anthropic AI Can’t Be Monitored by Humans Alone, Evaluator Says", url: "/curated/2026-12-22-eastland-ghaffary-metr-anthropic-monitoraggio-bloomberg/", _source: "curated" },
+      { title: "AI Labs Are Fighting Commoditization (With Politics)", url: "/curated/2026-12-23-wang-laboratori-ai-commoditizzazione-politica/", _source: "curated" },
+      { title: "Why scientists are breaking up with Claude", url: "/curated/2026-12-23-hall-scienziati-restrizioni-claude-sciam/", _source: "curated" }
     ]
   },
   {
@@ -4355,7 +4370,8 @@ module.exports = [
       { title: "The right balance: how to fix European Union artificial intelligence regulation", url: "/curated/2026-06-11-mariniello-ai-act-costi-conformita-bruegel/", _source: "curated" },
       { title: "Why open-weight models are crucial for American AI leadership", url: "/curated/2026-08-10-villasenor-pesi-aperti-leadership-brookings/", _source: "curated" },
       { title: "Open Weights, Closed Ranks: The AI Manifesto War", url: "/curated/2026-08-12-zuniga-pesi-aperti-manifesti-icle/", _source: "curated" },
-      { title: "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules", url: "/curated/2026-12-17-lipton-campagna-influenza-nvidia-nyt/", _source: "curated" }
+      { title: "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules", url: "/curated/2026-12-17-lipton-campagna-influenza-nvidia-nyt/", _source: "curated" },
+      { title: "AI Labs Are Fighting Commoditization (With Politics)", url: "/curated/2026-12-23-wang-laboratori-ai-commoditizzazione-politica/", _source: "curated" }
     ]
   },
   {
@@ -4379,7 +4395,10 @@ module.exports = [
       { title: "The Jensen Huang Story Gets Worse, Washington vs. New York, Silicon Valley", url: "/curated/2026-11-10-thompson-huang-tre-citta-stratechery/", _source: "curated" },
       { title: "A New Kind of Foreign Agent", url: "/curated/2026-11-11-feldman-agenti-stranieri-ai-cinese-foreignaffairs/", _source: "curated" },
       { title: "Journalism escapes the AI subsidy trap", url: "/curated/2026-12-03-grut-trappola-sussidi-ai-niemanlab/", _source: "curated" },
-      { title: "How Far Behind Are Open-Weight Models?", url: "/curated/2026-12-03-raschka-ritardo-modelli-aperti/", _source: "curated" }
+      { title: "How Far Behind Are Open-Weight Models?", url: "/curated/2026-12-03-raschka-ritardo-modelli-aperti/", _source: "curated" },
+      { title: "Only AI Can Govern AI", url: "/curated/2026-12-16-mundie-burt-solo-ai-governa-ai-foreign-affairs/", _source: "curated" },
+      { title: "AI Labs Are Fighting Commoditization (With Politics)", url: "/curated/2026-12-23-wang-laboratori-ai-commoditizzazione-politica/", _source: "curated" },
+      { title: "Why scientists are breaking up with Claude", url: "/curated/2026-12-23-hall-scienziati-restrizioni-claude-sciam/", _source: "curated" }
     ]
   },
   {
@@ -4622,7 +4641,8 @@ module.exports = [
     ],
     note: "Psicologa dello sviluppo all'Università della California, Berkeley (1955). Nel sito vale per due cose. La prima è rara e va registrata: ha ammesso pubblicamente di essersi sbagliata sulla possibilità che un sistema puramente statistico imparasse la sintassi. La seconda è la sua tesi sull'ingrediente mancante — i bambini non guardano il mondo passare, esplorano attivamente, cioè scelgono i propri dati, e cercano l'empowerment, la capacità di produrre un effetto prevedibile sul mondo. Ne segue la sua previsione sull'industria: non saranno i laboratori di frontiera a imitare i bambini, ma la generazione di AI che verrà dopo il transformer. Si usa come fonte sulla struttura dell'apprendimento infantile, terreno in cui è autorità di prima mano, e non come voce sull'architettura dei modelli.",
     articles: [
-      { title: "Kids outlearn AI—and we still don't know why", url: "/curated/2026-08-24-cutts-divario-efficienza-dati-mit-techreview/", _source: "curated" }
+      { title: "Kids outlearn AI—and we still don't know why", url: "/curated/2026-08-24-cutts-divario-efficienza-dati-mit-techreview/", _source: "curated" },
+      { title: "Child’s play", url: "/curated/2017-01-09-cowles-metodo-scientifico-bambini-aeon/", _source: "curated" }
     ]
   },
   {
@@ -4744,9 +4764,13 @@ module.exports = [
       { name: "guadagno epistemico", why: "Una spiegazione monocausale organizza benissimo le attese, e può farlo attorno a una tesi che non regge: coerenza alta, guadagno nullo." },
       { name: "Lepore, Jill", why: "Nel novembre 2025 riporta la tesi di Jasanoff: l'origine viene caricata di una posta che nessun evento e nessuna persona può reggere." }
     ],
-    note: "La riduzione di un fenomeno complesso a una causa unica e profonda, e il costo specifico che ne deriva: se una causa spiega tutto, nulla di ciò che è accaduto dopo spiega qualcosa, e dal racconto sparisce l'agency — le decisioni, i conflitti e i movimenti che il cambiamento l'hanno prodotto davvero. Non è un errore di fatto ma di architettura, e per questo è difficile da vedere: la spiegazione può poggiare su dati corretti e restare inservibile, perché non distingue fra ciò che ha originato un fenomeno e ciò che lo tiene in vita adesso. Il sito la isola in due casi che condividono la forma e non il contenuto. Il primo, negli Stati Uniti fra il 2019 e il 2023, è la critica di Keeanga-Yamahtta Taylor al 1619 Project: i numeri che porta — la mortalità materna nera triplicata fra il 1990 e il 2023 e cresciuta anche fra le bianche, le polizie urbane formate a fine Ottocento per i conflitti di casa e di lavoro — non negano l'origine, mostrano che l'origine non basta. Il secondo è il determinismo tecnologico, che questo archivio contesta da sempre: se l'AI spiega da sola il mercato del lavoro che verrà, nessuna decisione politica ha peso, e l'inevitabilità smette di essere una descrizione per diventare un argomento. Cambia il fattore, resta la forma. Una variante contigua è il sovraccarico dell'origine, che Maya Jasanoff formula a proposito della Rivoluzione americana e Jill Lepore riporta nel novembre 2025: un momento di fondazione viene investito di una posta che nessun insieme di eventi e di persone può plausibilmente reggere — e accade sia a chi lo vuole immacolato sia a chi lo vuole infame, che è il motivo per cui le due semplificazioni opposte si somigliano più di quanto ciascuna ammetta.",
+    note: "La riduzione di un fenomeno complesso a una causa unica e profonda, con il costo che ne deriva: se una causa spiega tutto, ciò che è accaduto dopo smette di spiegare qualcosa, e dal racconto escono le decisioni, i conflitti e i movimenti che il cambiamento l'hanno prodotto. L'archivio la tratta come un difetto di architettura causale, più difficile da vedere di un errore di fatto. Una spiegazione del genere può poggiare su dati corretti e restare inservibile, se non distingue ciò che ha originato un fenomeno da ciò che lo tiene in vita. Il primo caso è la critica di Keeanga-Yamahtta Taylor al 1619 Project, negli Stati Uniti fra il 2019 e il 2023: i numeri che porta mostrano che l'origine, da sola, non basta. Il secondo è il determinismo tecnologico, che l'archivio contesta da sempre: se l'AI spiega da sola il lavoro che verrà, nessuna decisione politica pesa, e l'inevitabilità diventa un argomento. Il caso degli smartphone e della salute mentale degli adolescenti, fra il 2024 e il 2026, aggiunge una variante epistemica. La teoria a causa unica ha retto finché le curve dell'uso e del disagio salivano insieme. Quando nel 2021 si sono separate, non ha saputo spiegare né il peggioramento né il miglioramento, e le meta-analisi degli studi longitudinali le hanno lasciato meno dell'1% dei sintomi. **Il problema passa così dalla sostanza al metodo: si parte da un'intuizione morale e si cercano i dati che la confermino, e la teoria sopravvive ai dati perché non era nata da essi.** Anche chi la smonta può scivolare nel riferire il dato. Una variante vicina è il sovraccarico dell'origine, che Maya Jasanoff formula a proposito della Rivoluzione americana e Jill Lepore riporta nel novembre 2025: un momento fondativo viene caricato di una posta che nessun insieme di eventi può reggere, e succede sia a chi lo vuole immacolato sia a chi lo vuole infame.",
+    revisione: { data: "2026-12-26", pezzi: 4, writings: 0, catene: 0 },
     articles: [
-      { title: "What Was the American Revolution For?", url: "/curated/2025-11-17-lepore-rivoluzione-americana-250-newyorker/", _source: "curated" }
+      { title: "What Was the American Revolution For?", url: "/curated/2025-11-17-lepore-rivoluzione-americana-250-newyorker/", _source: "curated" },
+      { title: "Social media exposure and anxiety and depression in young people: A systematic review and meta-analysis of longitudinal and experimental studies", url: "/curated/2026-10-04-peachey-social-ansia-depressione-meta-analisi/", _source: "curated" },
+      { title: "The screen-time theory of teenage mental health needs a rethink", url: "/curated/2026-12-07-economist-teoria-schermi-salute-mentale-adolescenti/", _source: "curated" },
+      { title: "When Can We Say We Overreacted About Smartphones?", url: "/curated/2026-12-23-wallace-wells-smartphone-reazione-eccessiva-nyt/", _source: "curated" }
     ]
   },
   {
@@ -5757,7 +5781,8 @@ module.exports = [
     ],
     note: "Calo stabile della popolazione dovuto a una fecondità sotto il livello di sostituzione, con l'invecchiamento che ne segue. Nell'archivio entra nell'ottobre 2026 con Carl Minzner sulla Cina: popolazione al massimo nel 2021, poi in calo di tre o quattro milioni l'anno; matrimoni giù del 55 per cento fra il 2013 e il 2024. La voce tiene la tesi della sua chiusa: **la crisi demografica non è un destino, è l'accumulo di scelte** — sostenere le famiglie o dettare loro come vivere, accogliere gli immigrati o respingerli, proteggere i giovani o i privilegi acquisiti.",
     articles: [
-      { title: "China’s Long Twilight", url: "/curated/2026-10-05-minzner-chinas-long-twilight-foreignaffairs/", _source: "curated" }
+      { title: "China’s Long Twilight", url: "/curated/2026-10-05-minzner-chinas-long-twilight-foreignaffairs/", _source: "curated" },
+      { title: "Westerners are fleeing their countries in record numbers", url: "/curated/2026-03-22-economist-emigrazione-occidente-record/", _source: "curated" }
     ]
   },
   {
@@ -7052,7 +7077,8 @@ module.exports = [
     note: "Eccezione del diritto d'autore statunitense, codificata nel 1976, che consente di usare opere protette senza permesso a certe condizioni, valutate su quattro fattori, fra cui l'effetto sul mercato dell'opera originale. Il fattore che l'archivio segue è proprio l'ultimo: con l'addestramento dei modelli il danno di mercato non è più una copia che sostituisce l'originale, ma una massa di opere nuove che lo affollano. **La domanda che la voce tiene aperta è se una regola pensata per le copie possa misurare un danno prodotto dall'abbondanza.**",
     articles: [
       { title: "Generative AI floods and dilutes the market for books", url: "/curated/2026-08-03-chakrabarty-ginsburg-diluizione-mercato-libri-arxiv/", _source: "curated" },
-      { title: "Publishing boss Joanna Prior: books are ‘ridiculously resilient’", url: "/curated/2026-12-18-jacobs-prior-pan-macmillan-ft/", _source: "curated" }
+      { title: "Publishing boss Joanna Prior: books are ‘ridiculously resilient’", url: "/curated/2026-12-18-jacobs-prior-pan-macmillan-ft/", _source: "curated" },
+      { title: "Meta staff warned its AI could cost publishers traffic, filing says", url: "/curated/2026-12-24-stanciuc-meta-ai-traffico-editori-tnw/", _source: "curated" }
     ]
   },
 
@@ -7102,7 +7128,8 @@ module.exports = [
       { title: "A Language For Nobody", url: "/curated/2026-12-13-ronacher-linguaggio-per-nessuno/", _source: "curated" },
       { title: "Penser à la main: l'école à l'épreuve de l'IA", url: "/curated/2026-12-15-carenini-pensare-a-mano-grandcontinent/", _source: "curated" },
       { title: "What the maths problems AI can’t solve reveal about the limits of knowledge", url: "/curated/2026-12-14-brooks-limiti-matematica-ai-newscientist/", _source: "curated" },
-      { title: "A Protein-Folding Expert Would Like a Word With Mathematicians", url: "/curated/2026-12-14-alquraishi-proteine-matematici-quanta/", _source: "curated" }
+      { title: "A Protein-Folding Expert Would Like a Word With Mathematicians", url: "/curated/2026-12-14-alquraishi-proteine-matematici-quanta/", _source: "curated" },
+      { title: "AI agents come for biology?", url: "/curated/2026-12-22-binder-claude-conjectures-biologia/", _source: "curated" }
     ]
   },
 
@@ -7338,7 +7365,8 @@ module.exports = [
     note: "Problema formalizzato dall'economia negli anni Settanta, con Stephen Ross nel 1973 e con Michael Jensen e William Meckling nel 1976. Chi affida un compito (il principale) non può osservare per intero che cosa fa chi lo esegue (l'agente), e i due hanno interessi che non coincidono. L'archivio lo porta su un terreno in cui l'agente è un programma: chi addestra un modello gli dà istruzioni ma non può sapere con certezza come agirà, e lo sa meno quanto più il modello diventa capace. **La domanda che la voce tiene aperta è se contratti, incentivi e controlli, gli strumenti nati per le persone, servano ancora quando l'agente ha comportamenti difficili da prevedere più che interessi propri.**",
     articles: [
       { title: "History’s warning lesson for Anthropic", url: "/curated/2026-11-26-economist-compagnia-indie-anthropic/", _source: "curated" },
-      { title: "Il prezzo dell’intelligenza", url: "/curated/2026-12-12-carnevale-maffe-prezzo-intelligenza/", _source: "curated" }
+      { title: "Il prezzo dell’intelligenza", url: "/curated/2026-12-12-carnevale-maffe-prezzo-intelligenza/", _source: "curated" },
+      { title: "Capabilities, replacement, and power", url: "/curated/2026-12-22-golub-capacita-sostituzione-potere/", _source: "curated" }
     ]
   },
 
@@ -7369,7 +7397,8 @@ module.exports = [
       { title: "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization", url: "/curated/2026-12-07-thompson-crittografia-nsa-stratechery/", _source: "curated" },
       { title: "Signal’s Meredith Whittaker warns AI could end private messaging within two years", url: "/curated/2026-12-17-patel-whittaker-agenti-signal-verge/", _source: "curated" },
       { title: "The asymmetry of fire and new physics of cyber", url: "/curated/2026-12-20-nadella-asimmetria-fuoco-cyber/", _source: "curated" },
-      { title: "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling", url: "/curated/2026-12-21-klarreich-ipotesi-tempo-esponenziale-quanta/", _source: "curated" }
+      { title: "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling", url: "/curated/2026-12-21-klarreich-ipotesi-tempo-esponenziale-quanta/", _source: "curated" },
+      { title: "Why scientists are breaking up with Claude", url: "/curated/2026-12-23-hall-scienziati-restrizioni-claude-sciam/", _source: "curated" }
     ]
   },
 
@@ -7477,7 +7506,8 @@ module.exports = [
       { title: "The Right Way to Wield American Power", url: "/curated/2026-12-08-khanna-buon-vicinato-trattato-ai-foreignaffairs/", _source: "curated" },
       { title: "Expanding our safeguards on AI research", url: "/curated/2026-12-18-anthropic-salvaguardie-ricerca-pretraining/", _source: "curated" },
       { title: "Unexpected goal drift during use of an internal model outside its approved safety case", url: "/curated/2026-12-20-openai-deriva-obiettivi-eim1/", _source: "curated" },
-      { title: "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI", url: "/curated/2026-12-13-douthat-amodei-60-minutes-cbs/", _source: "curated" }
+      { title: "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI", url: "/curated/2026-12-13-douthat-amodei-60-minutes-cbs/", _source: "curated" },
+      { title: "Anthropic AI Can’t Be Monitored by Humans Alone, Evaluator Says", url: "/curated/2026-12-22-eastland-ghaffary-metr-anthropic-monitoraggio-bloomberg/", _source: "curated" }
     ]
   },
 
@@ -7701,6 +7731,20 @@ module.exports = [
     articles: [
       { title: "Don't let AI kill the author", url: "/curated/2026-09-24-economist-dont-let-ai-kill-the-author/", _source: "curated" },
       { title: "Il prezzo dell’intelligenza", url: "/curated/2026-12-12-carnevale-maffe-prezzo-intelligenza/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "rischio modale",
+    type: "teoria",
+    geo: { modo: "nessuna", paesi: [] },
+    note: "Duncan Pritchard, filosofo all'Università della California a Irvine, propone di misurare il rischio anche con la vicinanza dell'evento temuto, cioè con quanto facilmente potrebbe accadere in situazioni simili a quella reale, e non solo con la sua probabilità. L'impostazione viene dai suoi lavori di epistemologia sulla fortuna e sul rischio, ed è esposta per il grande pubblico in *Tempting Fate* (2026). L'esempio è l'arrampicata senza corda di Alex Honnold su El Capitan nel 2017: era improbabile che finisse male, eppure il disastro era sempre a un passo. Il corpus usa la distinzione fra probabilità e fragilità come attrezzo per i sistemi che si dichiarano sicuri perché un guasto non si è ancora visto: abilità e preparazione abbassano la probabilità e lasciano intatta la fragilità. **La domanda che la voce tiene aperta è quanto le valutazioni del rischio fondate sui guasti osservati scambino per sicurezza ciò che è soltanto assenza di prove.**",
+    revisione: { data: "2026-12-26", pezzi: 1, writings: 0, catene: 0 },
+    related: [
+      { name: "antifragilità", why: "Taleb chiama fragilità la reazione di un sistema alla volatilità, Pritchard la vicinanza di un evento: la parola è la stessa, i concetti sono due." }
+    ],
+    articles: [
+      { title: "What is a non-foolish risk?", url: "/curated/2026-12-24-pritchard-rischio-fragilita-aeon/", _source: "curated" }
     ]
   }
 
