@@ -2,7 +2,8 @@
 layout: layouts/catena.njk
 title: "Verticale e orizzontale"
 date: 2026-12-20T18:00:00Z
-description: "Petrov che riconosce il modello dietro l'allarme, i liceali turchi con il tutor e con l'assistente, ventisettemila studenti cinesi e il tempo che non si può risparmiare, l'attrito dei gesuiti, la volontà quando l'intelligenza abbonda, la mappa della matematica, le congetture che chiedono di governare la rete, la paideia di Tulsa, la laurea tenuta come assicurazione, l'inflazione dei diplomi e il gettone degli hagwon: undici schede su che cosa resta da imparare quando la macchina sa già."
+updated: 2026-12-26
+description: "Petrov che riconosce il modello dietro l'allarme, i liceali turchi con il tutor e con l'assistente, ventisettemila studenti cinesi e il tempo che non si può risparmiare, l'attrito dei gesuiti, la volontà quando l'intelligenza abbonda, la mappa della matematica, le congetture che chiedono di governare la rete, la paideia di Tulsa, la laurea tenuta come assicurazione, l'inflazione dei diplomi e il gettone degli hagwon: dodici schede su che cosa resta da imparare quando la macchina sa già."
 tesi: "Le competenze che reggono l'apprendimento sistemico, e non soltanto disciplinare, si muovono su due assi. In verticale bisogna capire la disciplina e saperne validare il contenuto, ed è un lavoro che la macchina non toglie, perché solo chi conosce il modello si accorge di quando sbaglia. In orizzontale bisogna far comunicare i sistemi che si sfiorano, ed è il lavoro che la macchina rende più ricco e più necessario. Il titolo di studio, quando non certifica né l'uno né l'altro movimento, sopravvive come assicurazione."
 category: ["Formazione", "AI", "Epistemologia"]
 lang: "🇮🇹 Italiano"
@@ -21,10 +22,11 @@ fonti:
   - 2026-12-15-gorelick-vibeschooling-nyt
   - 2026-12-06-fabiani-passeron-inflazione-diplomi-grandcontinent
   - 2026-10-01-rosin-lee-il-token-della-scuola-atlantic
+  - 2017-01-09-cowles-metodo-scientifico-bambini-aeon
 controtesi: 2026-10-01-rosin-lee-il-token-della-scuola-atlantic
 ---
 
-Il discorso pubblico sulla scuola e l'intelligenza artificiale oscilla fra due slogan: non serve più imparare, perché la macchina sa già tutto, oppure bisogna imparare a usare la macchina. Le undici schede di questa catena suggeriscono una terza strada. L'apprendimento che regge ha due movimenti, uno verticale, dentro una disciplina, e uno orizzontale, fra discipline e sistemi diversi, e la macchina cambia il peso dell'uno e dell'altro senza abolirli. Una scheda viene da Anthropic, che presenta un proprio prodotto, e questa catena è scritta con un modello di Anthropic.
+Il discorso pubblico sulla scuola e l'intelligenza artificiale oscilla fra due slogan: non serve più imparare, perché la macchina sa già tutto, oppure bisogna imparare a usare la macchina. Le dodici schede di questa catena suggeriscono una terza strada. L'apprendimento che regge ha due movimenti, uno verticale, dentro una disciplina, e uno orizzontale, fra discipline e sistemi diversi, e la macchina cambia il peso dell'uno e dell'altro senza abolirli. Una scheda viene da Anthropic, che presenta un proprio prodotto, e questa catena è scritta con un modello di Anthropic.
 
 ## Il movimento verticale
 
@@ -51,6 +53,8 @@ Anthropic, presentando Claude Conjectures, un catalogo aperto di congetture in b
 Jennifer Frey, intervistata da Ross Douthat sul *New York Times*, difende l'orizzontale nella sua forma più antica.{% rif "2026-05-21-frey-liberal-arts-ai-nyt" %} Ha costruito e poi visto smantellare un programma di *liberal arts* all'Università di Tulsa, e lo difende con un argomento intrinseco: la *paideia* come coltivazione delle capacità superiori dell'essere umano, fine in sé e non mezzo. Senza un senso di ciò che è superiore, osserva, diventa difficile parlare di istruzione superiore. È la stessa formazione larga che permette di far comunicare i sistemi, e il suo smantellamento arriva proprio quando servirebbe di più.
 
 {% scheda "2026-05-21-frey-liberal-arts-ai-nyt" %}
+
+Henry Cowles, storico all'Università del Michigan, ricorda su *Aeon* da dove venga l'immagine del metodo come sequenza di passi.{% rif "2017-01-09-cowles-metodo-scientifico-bambini-aeon" %} L'elenco, osservare, ipotizzare, verificare, nasce da un paragrafo di *How We Think* di John Dewey, che nel 1910 scomponeva un atto completo di pensiero in cinque fasi a partire dall'apprendimento infantile; dai manuali di scienze è diventato l'immagine che molti scienziati hanno del proprio lavoro. George Herbert Mead ne sviluppò il lato sociale: si impara sempre dentro una comunità di ricercatori. La scienza è un modo di dire le cose più che ciò che dicono gli scienziati, uno stile di ragionamento che i bambini praticano prima di qualunque elenco. Se la macchina esegue l'elenco, resta da imparare lo stile, e lo stile si impara in orizzontale, fra persone.
 
 ## Il titolo
 

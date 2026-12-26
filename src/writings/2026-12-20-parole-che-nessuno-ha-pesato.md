@@ -2,7 +2,8 @@
 layout: layouts/catena.njk
 title: "Parole che nessuno ha pesato"
 date: 2026-12-20T18:10:00Z
-description: "Lo sloppeur che firma ciò che non ha pesato, le redazioni che preferiscono credere all'autore, il palantír e la volontà di non fidarsi, i documenti di sei pagine che nessuno scrive più, le virgole che forse non erano di Jane Austen, la fatica di scrivere come segnale costoso, il pianeta di Michele Mari, le alternative costruite dalla macchina, tre premi con la stessa storia e un linguaggio di programmazione che nessuno legge: dieci schede su chi risponde delle parole."
+updated: 2026-12-26
+description: "Lo sloppeur che firma ciò che non ha pesato, le redazioni che preferiscono credere all'autore, il palantír e la volontà di non fidarsi, i documenti di sei pagine che nessuno scrive più, le virgole che forse non erano di Jane Austen, la fatica di scrivere come segnale costoso, il pianeta di Michele Mari, le alternative costruite dalla macchina, tre premi con la stessa storia e un linguaggio di programmazione che nessuno legge: undici schede su chi risponde delle parole."
 tesi: "Un testo vale perché qualcuno l'ha pesato e ne risponde: la fatica di scriverlo è il segnale che qualcuno ha ritenuto che valesse la pena dirlo, e la firma è l'impegno a risponderne. La macchina produce parole corrette, e talvolta verificate, di cui nessuno risponde; quando chi firma non le ha pesate, si consuma la presunzione che rende leggibili tutti i testi, anche quelli scritti da persone."
 category: ["Scrittura", "AI", "Editoria"]
 lang: "🇮🇹 Italiano"
@@ -20,6 +21,7 @@ fonti:
   - 2026-12-05-magnin-changeux-pensare-macchina-grandcontinent
   - 2026-11-17-tipismana-urbano-romanzo-ai-pointmag
   - 2026-12-13-ronacher-linguaggio-per-nessuno
+  - 2026-12-23-lakinger-cultura-scrittura-amazon
 controtesi: 2026-12-13-ronacher-linguaggio-per-nessuno
 ---
 
@@ -40,6 +42,8 @@ Sean Goedecke, ingegnere del software, descrive la responsabilità dal lato di c
 ## Che cosa si perde
 
 Gergely Orosz, su *The Pragmatic Engineer*, riprende il racconto di un ingegnere che per diciotto anni ha lavorato ad Amazon, dove le riunioni cominciano con mezz'ora di lettura silenziosa di un documento di sei pagine.{% rif "2026-12-03-orosz-cultura-scrittura-amazon" %} Da quando un modello sa produrre quel documento, le persone hanno smesso di scriverlo, e un ingegnere lo etichetta «AI;DR», scritto dall'AI e non letto. La scrittura scartava le idee deboli perché le mostrava a chi le scriveva; un modello, data un'idea debole, ne scrive una difesa convincente di sei pagine. Il peso, qui, era il filtro, e senza filtro passa tutto.
+
+Tina Lakinger, che ad Amazon lavora, misura sei mesi dopo la stessa deriva dall'interno.{% rif "2026-12-23-lakinger-cultura-scrittura-amazon" %} I documenti restano entro i limiti di pagina, ma un memo tipico del 2016 nel suo archivio contava 300-400 parole a pagina, e nel 2026 ne conta più di 600, con più numeri e meno analisi. Costruire una narrazione coerente lungo sei pagine costringeva a pensare il problema fino in fondo; i modelli tolgono quell'attrito e lasciano intatta la forma del documento. Alle tre forme note di partecipazione a una riunione, lettura vera, lettura superficiale e presenza di facciata, se ne aggiunge una quarta: far riassumere il memo a un modello e farsi suggerire un paio di domande. Lakinger chiama il risultato debito decisionale. Sono osservazioni di una sola persona, ma descrivono un testo che nessuno ha pesato né scrivendolo né leggendolo.
 
 Louis Menand, sul *New Yorker*, ricorda che il problema non è nuovo, e che proprio per questo va posto bene.{% rif "2026-09-28-menand-punteggiatura-autore-newyorker" %} Le virgole della prima frase di *Orgoglio e pregiudizio* probabilmente non sono di Jane Austen: nei manoscritti superstiti Austen usa i trattini, e la pulizia la fece con ogni probabilità un redattore dell'editore. Le frasi levigate che troviamo così austeniane potrebbero non essere frasi che Austen ha scritto. L'autorialità assistita esisteva già; ciò che la rendeva accettabile era che l'autrice rispondesse del libro, e il redattore della propria pulizia.
 

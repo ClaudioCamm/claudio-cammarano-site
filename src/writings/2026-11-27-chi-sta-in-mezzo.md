@@ -2,8 +2,8 @@
 layout: layouts/catena.njk
 title: "Chi sta in mezzo"
 date: 2026-11-27T14:05:00Z
-updated: 2026-12-01
-description: "La biblioteca diventata catalogo, ChatGPT che ricorda per chi voti, la comodità che batte la fiducia, l'esperimento di uscire da AI Overviews, Google e Reddit nello stesso giorno, le guide di GTA, il robots.txt rovesciato del Wall Street Journal, la licenza collettiva, gli agenti nelle redazioni, Grokipedia, i link morti, le testate zombie e gli editoriali contro Waymo, le newsletter che rallentano e il Guardian che paga le firme di Substack: diciannove schede su chi governa il passaggio fra il lettore e la fonte."
+updated: 2026-12-26
+description: "La biblioteca diventata catalogo, ChatGPT che ricorda per chi voti, la comodità che batte la fiducia, l'esperimento di uscire da AI Overviews, Google e Reddit nello stesso giorno, le guide di GTA, il robots.txt rovesciato del Wall Street Journal, la licenza collettiva, gli agenti nelle redazioni, Grokipedia, i link morti, le testate zombie e gli editoriali contro Waymo, le newsletter che rallentano e il Guardian che paga le firme di Substack: venti schede su chi governa il passaggio fra il lettore e la fonte."
 tesi: "Il motore di risposta non toglie soltanto il clic: decide che cosa mettere in evidenza, trattiene su di sé il valore che il link distribuiva e trasforma il permesso di leggere in una merce che sanno vendere solo i grandi. Della fonte resta la reputazione, ed è proprio la reputazione che si compra, si svuota e si riempie di testi generati."
 category: ["Giornalismo", "Media", "AI"]
 series: "Dopo il link, II"
@@ -32,6 +32,7 @@ fonti:
   - 2026-11-28-bruell-vranica-newsletter-rallentano-wsj
   - 2026-11-30-newton-picco-newsletter-platformer
   - 2026-11-30-scire-guardian-talent-partnerships-niemanlab
+  - 2026-12-24-stanciuc-meta-ai-traffico-editori-tnw
 controtesi: 2026-11-10-tobitt-visibilita-google-editori-uk-pressgazette
 ---
 
@@ -60,6 +61,8 @@ Casey Newton, su *Platformer*, legge lo stesso meccanismo dal lato dei conti.{% 
 {% scheda "2026-10-29-newton-google-reddit-platformer" %}
 
 Matthew Leake, per il Reuters Institute, porta il circolo in un settore intero, alla vigilia dell'uscita di *Grand Theft Auto VI*.{% rif "2026-11-17-leake-giornalismo-videogiochi-gta-reuters" %} Fra il 2021 e il 2023 i siti europei specializzati in videogiochi sono scesi da 1.511 a 406. Le guide, le istruzioni passo passo per superare i livelli, erano il lavoro che li manteneva; oggi rispondono al loro posto i chatbot addestrati su quelle guide. Il chatbot vive delle pagine scritte dai giornalisti e toglie ai loro siti il traffico che le pagava.
+
+Ana-Maria Stanciuc, su *The Next Web*, riporta i documenti interni emersi nella causa di Entrepreneur Media contro Meta.{% rif "2026-12-24-stanciuc-meta-ai-traffico-editori-tnw" %} Il personale elencava fra i rischi dell'assistente il traffico sottratto ai link degli editori, «stiamo traendo beneficio dai loro contenuti senza condividerne i benefici», e un responsabile dei dati scriveva che Meta AI sarebbe stato «morto all'arrivo» se troppi utenti avessero cliccato verso pagine che non fanno guadagnare l'azienda. In un test interno solo lo 0,24 per cento delle risposte conteneva un link esterno. Le citazioni le ha scelte l'attore della causa, e l'economista di Meta non trova un impatto misurabile sulle vendite dei libri. Ma per ammissione di chi progettava il prodotto il valore per gli utenti e il valore per gli editori stavano in opposizione, e l'intermediario lo sapeva.
 
 ## Il permesso come merce
 

@@ -2,8 +2,8 @@
 layout: layouts/catena.njk
 title: "L'Europa da sola"
 date: 2026-12-07T15:10:00Z
-updated: 2026-12-23
-description: "Il prestigio perduto dell'egemonia americana, Rubio sulla Pnice, la Danimarca che compra il SAMP/T, la fabbrica di cui la catena dell'AI non può fare a meno, il vincolo esterno come scelta, il Kirghizistan che raddoppia il PIL aggirando le sanzioni, la guerra normalizzata, l'AfD dei lavori bruni, gli elettori di Le Pen e di Meloni e le elezioni del 2027, la cordata di Barnier, il secondo shock cinese, le reti russe dietro le proteste contro il riarmo e un sondaggio sui valori degli europei: diciassette schede su un continente che deve scegliere le proprie dipendenze."
+updated: 2026-12-26
+description: "Il prestigio perduto dell'egemonia americana, Rubio sulla Pnice, la Danimarca che compra il SAMP/T, la fabbrica di cui la catena dell'AI non può fare a meno, il vincolo esterno come scelta, il Kirghizistan che raddoppia il PIL aggirando le sanzioni, la guerra normalizzata, l'AfD dei lavori bruni, gli elettori di Le Pen e di Meloni e le elezioni del 2027, la cordata di Barnier, il secondo shock cinese, le reti russe dietro le proteste contro il riarmo e un sondaggio sui valori degli europei: diciotto schede su un continente che deve scegliere le proprie dipendenze."
 tesi: "«America First comincia a somigliare ad America Alone», e l'Europa scopre di dover scegliere le proprie interdipendenze: da chi compra le armi, di quali fabbriche il mondo non può fare a meno, quali vincoli accettare per legarsi le mani, quali falle tollerare nelle proprie sanzioni. Ciascuna di queste scelte richiede una volontà politica comune, e il ciclo elettorale del 2027 può toglierla; il rischio è politico e si può contrastare, perché non è scritto nella geografia."
 category: ["Geopolitica", "Politica", "Economia"]
 lang: "🇮🇹 Italiano"
@@ -28,10 +28,11 @@ fonti:
   - 2026-12-18-zakaria-vertice-nascosto-washingtonpost
   - 2026-12-15-risparmio-europeo-ia-americana-grandcontinent
   - 2026-12-22-mulder-match-act-asml-grand-continent
+  - 2026-03-22-economist-emigrazione-occidente-record
 controtesi: 2026-11-26-rahman-europa-elezioni-foreignaffairs
 ---
 
-Per ottant'anni l'Europa ha potuto rimandare alcune scelte perché qualcun altro le faceva per lei. Le diciassette schede di questa catena registrano il momento in cui quel qualcuno si ritira, e mostrano un continente costretto a decidere da chi dipendere, mentre gli elettori di alcuni dei suoi paesi più grandi si preparano a scegliere governi che non vogliono decidere insieme.
+Per ottant'anni l'Europa ha potuto rimandare alcune scelte perché qualcun altro le faceva per lei. Le diciotto schede di questa catena registrano il momento in cui quel qualcuno si ritira, e mostrano un continente costretto a decidere da chi dipendere, mentre gli elettori di alcuni dei suoi paesi più grandi si preparano a scegliere governi che non vogliono decidere insieme.
 
 ## L'alleato che si ritira
 
@@ -78,6 +79,8 @@ Vincent Heddesheimer, Hanno Hilbig ed Erik Voeten misurano in Germania dove nasc
 {% scheda "2026-12-05-grandcontinent-elettori-le-pen-meloni" %}
 
 Le falle arrivano anche da est e dall'interno. Jeanna Smialek e Koba Ryckewaert, sul *New York Times*, raccontano quello che Ursula von der Leyen chiama il «secondo shock cinese»: nei primi undici mesi del 2026 l'avanzo commerciale cinese ha toccato quasi 1.200 miliardi di dollari, e i dazi americani hanno spinto i produttori cinesi verso l'Europa, dalle patatine fritte alle auto, dove i marchi cinesi superano il 10 per cento delle vendite nuove in Europa occidentale.{% rif "2026-12-14-smialek-ryckewaert-secondo-shock-cinese-nyt" %} Per diversi analisti le misure europee arrivano a deindustrializzazione già avanzata: anche la dipendenza commerciale si sceglie tardi. Martin Fornusek e Jimmy Rushton, sul *Kyiv Independent*, anticipano un rapporto che mappa i contatti fra alcuni promotori delle proteste europee contro il riarmo di novembre, «Welfare, not Warfare», e figure o enti legati allo Stato russo.{% rif "2026-12-10-fornusek-rushton-reti-russe-proteste-kyivindependent" %} Il rapporto non sostiene che la Russia abbia organizzato le proteste, e per gli autori sorprende soprattutto che l'Europa non sappia rispondere a un comportamento che, da parte di Mosca, è logico. La volontà politica che la catena chiede si forma anche in un'opinione pubblica su cui altri lavorano.
+
+Gli elettori, poi, possono anche andarsene. L'*Economist* ha costruito la prima misura ampia dell'emigrazione lorda dall'Occidente, su 31 paesi esclusi gli Stati Uniti: circa quattro milioni di partenze nel 2024, il 20 per cento in più che prima della pandemia, con la Svezia a più 60 per cento sul 2019.{% rif "2026-03-22-economist-emigrazione-occidente-record" %} Una parte è il riflusso dell'immigrazione degli anni precedenti, ma crescono anche le partenze dei cittadini, spinte dal lavoro a distanza, dalla pressione fiscale sui redditi alti e dalla sfiducia nella politica. Il dibattito pubblico conta chi entra, mentre il fenomeno che cresce è chi esce, e i paesi che formano i giovani rischiano di perderne il gettito proprio mentre invecchiano. Un'Europa che deve fare da sola le proprie scelte le fa con meno persone di quante ne formi.
 
 <aside class="catena-apparato" aria-label="Quattro dipendenze">
 <p class="catena-apparato-label">Apparato · Quattro dipendenze</p>
