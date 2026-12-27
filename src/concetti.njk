@@ -24,8 +24,7 @@ eleventyComputed:
 
   {# ── Header (con Controluce accanto, se la voce ha opere) ── #}
   {% set opereVoce = collections.controluce | opereDi(concept.name) %}
-  {% if opereVoce.length %}<div class="cl-wrap">{% endif %}
-  <header class="tag-page-header">
+  <header class="tag-page-header{% if opereVoce.length %} cl-host{% endif %}">
     <nav class="breadcrumb" aria-label="Navigazione">
       <a href="/">Home</a>
       <span class="breadcrumb-sep" aria-hidden="true">·</span>
@@ -51,6 +50,7 @@ eleventyComputed:
     <p class="concetto-type-badge">{{ concept.type }}</p>
     {% endif %}
     <h1 class="tag-page-title">{{ concept.name | displayName(concept.type) }}</h1>
+    {% if opereVoce.length %}{% include "components/controluce.njk" %}{% endif %}
     <p class="tag-page-count">
       {% if concept.articles.length == 0 %}Nessun articolo ancora
       {% elif concept.articles.length == 1 %}1 articolo
@@ -64,7 +64,29 @@ eleventyComputed:
     <div class="tag-page-intro">{{ concept.note | mdBlock | safe }}</div>
     {% endif %}
   </header>
-  {% if opereVoce.length %}{% include "components/controluce.njk" %}</div>{% endif %}
+  {% if opereVoce.length %}
+  <script>
+  /* Controluce: il testo che supera il riquadro torna a tutta larghezza.
+     Se ne uscirebbe una riga sola (vedova), lo spazio sotto il riquadro si
+     allunga quanto basta a riportarla nella colonna stretta. */
+  (function(){
+    var h=document.querySelector('.cl-host'); if(!h) return;
+    var cl=h.querySelector('.cl'), intro=h.querySelector('.tag-page-intro'); if(!cl||!intro) return;
+    function righe(){var out=[],tw=document.createTreeWalker(intro,NodeFilter.SHOW_TEXT),n;
+      while((n=tw.nextNode())){var r=document.createRange();r.selectNodeContents(n);
+        [].forEach.call(r.getClientRects(),function(q){if(q.width<1)return;var t=Math.round(q.top);
+          if(!out.some(function(o){return Math.abs(o.top-t)<4}))out.push({top:t,bottom:q.bottom});});}
+      return out;}
+    function adatta(){cl.style.marginBottom='';if(getComputedStyle(cl).float==='none')return;
+      for(var i=0;i<4;i++){var mb=parseFloat(getComputedStyle(cl).marginBottom),fondo=cl.getBoundingClientRect().bottom+mb;
+        var sotto=righe().filter(function(l){return l.top>=fondo-2});
+        if(sotto.length!==1)break;
+        cl.style.marginBottom=(mb+sotto[0].bottom-fondo+4)+'px';}}
+    var tm;window.addEventListener('resize',function(){clearTimeout(tm);tm=setTimeout(adatta,120)});
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(adatta);else window.addEventListener('load',adatta);
+  })();
+  </script>
+  {% endif %}
 
   {# ── Legami dichiarati ── #}
   {% set legami = concept.name | assertedLinks(collections.mergedConceptsIndex) %}
