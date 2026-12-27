@@ -17,7 +17,7 @@
   {% endif %}
   {% for o in opereVoce %}
   {%- set sp = controluceSpotify[o.id] if (o.tipo == "musica" and controluceSpotify) else null -%}
-  <article class="cl-opera cl-opera--{{ o.tipo }}" id="cl-{{ o.id }}"{% if clMulti %} role="tabpanel" aria-labelledby="cl-tab-{{ o.id }}"{% endif %}>
+  <article class="cl-opera cl-opera--{{ o.tipo }}" id="cl-{{ o.id }}" data-funzione="{{ o.funzione }}"{% if clMulti %} role="tabpanel" aria-labelledby="cl-tab-{{ o.id }}"{% endif %}>
     {% if o.immagineVerificata %}{% set im = o.immagineVerificata %}
     <figure class="cl-img">
       <img src="{{ im.src }}" alt="{{ o.titolo }}, {{ o.autore }}" loading="lazy" decoding="async"{% if o.immagine and o.immagine.fuoco %} style="object-position:{{ o.immagine.fuoco }}"{% endif %}{% if im.w %} width="{{ im.w }}" height="{{ im.h }}"{% endif %}>
@@ -42,7 +42,7 @@
     <p class="cl-f">
       {% if o.tipo == "musica" %}{% if sp %}<a class="cl-sp" href="{{ sp.url }}" rel="noopener"><img src="/images/controluce/spotify-icon.svg" alt="Spotify" width="21" height="21">Ascolta su Spotify</a>{% else %}<span></span>{% endif %}
       {% else %}<a href="{{ o.link.url }}" rel="noopener">{{ o.link.label }}&nbsp;&#8599;</a>{% endif %}
-      <span class="cl-fz" title="Funzione ENTIA, assegnata il {{ o.data }}">{{ o.funzioneLabel }}</span>
+      {% if o.video %}<a href="{{ o.video.url }}" rel="noopener">{{ o.video.label }}&nbsp;&#8599;</a>{% endif %}
     </p>
   </article>
   {% endfor %}

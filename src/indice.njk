@@ -42,6 +42,7 @@ permalink: "/indice/"
     <nav class="indice-jump-nav" aria-label="Salta a sezione">
       <a href="#temi">Temi</a>
       <a href="#serie">Serie</a>
+      <a href="#controluce">Controluce</a>
       <a href="#argomenti">Argomenti</a>
       <a href="#persone">Persone</a>
       <a href="#teorie">Teorie</a>
@@ -71,6 +72,18 @@ permalink: "/indice/"
       {% endfor %}
     </div>
   </section>
+
+  {# ── CONTROLUCE: le voci che hanno un'opera accanto ── #}
+  {% if collections.controluce.length %}
+  <section class="indice-section" id="controluce">
+    <h2 class="indice-section-title indice-section-title--flat">Controluce</h2>
+    <div class="indice-pill-list">
+      {% for nome in collections.controluce | controluceVoci %}
+      <a href="/concetti/{{ nome | slugify }}/" class="temi-tag-pill indice-cl-pill" style="--cl:{{ nome | controluceColore }}">{{ nome }}</a>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
 
   {# ── ARGOMENTI ── #}
   <section class="indice-section" id="argomenti">
