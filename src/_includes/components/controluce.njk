@@ -3,7 +3,8 @@
     Il colore è quello del Tema della voce, uguale per tutte le opere.
     Senza JavaScript (e su mobile) le opere stanno in fila; con JS e più
     di un'opera, su desktop, si leggono una alla volta con le linguette.
-    Musica: copertina, etichetta e anno da Spotify (controluceSpotify), intera,
+    Musica: copertina e link da Spotify (controluceSpotify); etichetta e anno
+    vengono sempre dai dati (edizione), non da Spotify, intera,
     con il marchio Spotify e il link all'album, come chiedono le sue regole. -#}
 {%- set clColore = concept.name | controluceColore -%}
 {%- set clMulti = opereVoce.length > 1 -%}
@@ -28,7 +29,7 @@
     {% if o.tipo == "musica" %}
     <div class="cl-head">
       {% if sp and sp.cover %}<a class="cl-cov" href="{{ sp.url }}" rel="noopener"><img src="{{ sp.cover }}" alt="Copertina di {{ o.titolo }}" width="96" height="96" loading="lazy" decoding="async"></a>{% endif %}
-      <div><h2 class="cl-t">{{ o.titolo }}</h2><p class="cl-a">{{ o.autore }}<br>{% if sp %}Album{% if sp.etichetta %} · {{ sp.etichetta }}{% endif %}{% if sp.anno %} · {{ sp.anno }}{% endif %}{% else %}{{ o.edizione }}{% endif %}</p></div>
+      <div><h2 class="cl-t">{{ o.titolo }}</h2><p class="cl-a">{{ o.autore }}<br>{{ o.edizione }}</p></div>
     </div>
     {% else %}
     <h2 class="cl-t">{{ o.titolo }}</h2>

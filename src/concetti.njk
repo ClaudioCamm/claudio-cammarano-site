@@ -50,7 +50,7 @@ eleventyComputed:
     <p class="concetto-type-badge">{{ concept.type }}</p>
     {% endif %}
     <h1 class="tag-page-title">{{ concept.name | displayName(concept.type) }}</h1>
-    {% if opereVoce.length %}{% include "components/controluce.njk" %}{% endif %}
+    {% if opereVoce.length %}<div class="cl-spazio" aria-hidden="true"></div>{% endif %}
     <p class="tag-page-count">
       {% if concept.articles.length == 0 %}Nessun articolo ancora
       {% elif concept.articles.length == 1 %}1 articolo
@@ -63,27 +63,40 @@ eleventyComputed:
     {% if concept.note %}
     <div class="tag-page-intro">{{ concept.note | mdBlock | safe }}</div>
     {% endif %}
+    {% if opereVoce.length %}{% include "components/controluce.njk" %}{% endif %}
   </header>
   {% if opereVoce.length %}
   <script>
-  /* Controluce: il testo che supera il riquadro torna a tutta larghezza.
-     Se ne uscirebbe una riga sola (vedova), lo spazio sotto il riquadro si
-     allunga quanto basta a riportarla nella colonna stretta. */
+  /* Controluce: nel codice il riquadro viene dopo la definizione (prima la
+     voce, poi l'opera, per screen reader e motori). Sullo schermo largo un
+     segnaposto vuoto flotta accanto al testo con l'altezza del riquadro, e il
+     riquadro gli si posa sopra: il testo che lo supera torna pieno. Se ne
+     uscirebbe una riga sola (vedova), lo spazio sotto il segnaposto si
+     allunga quanto basta a riportarla nella colonna stretta. Senza JS il
+     riquadro resta dopo il testo. */
   (function(){
     var h=document.querySelector('.cl-host'); if(!h) return;
-    var cl=h.querySelector('.cl'), intro=h.querySelector('.tag-page-intro'); if(!cl||!intro) return;
-    function righe(){var out=[],tw=document.createTreeWalker(intro,NodeFilter.SHOW_TEXT),n;
+    var cl=h.querySelector('.cl'), sp=h.querySelector('.cl-spazio'); if(!cl||!sp) return;
+    var intro=h.querySelector('.tag-page-intro');
+    h.classList.add('cl-js');
+    function righe(){var out=[];if(!intro)return out;var tw=document.createTreeWalker(intro,NodeFilter.SHOW_TEXT),n;
       while((n=tw.nextNode())){var r=document.createRange();r.selectNodeContents(n);
         [].forEach.call(r.getClientRects(),function(q){if(q.width<1)return;var t=Math.round(q.top);
           if(!out.some(function(o){return Math.abs(o.top-t)<4}))out.push({top:t,bottom:q.bottom});});}
       return out;}
-    function adatta(){cl.style.marginBottom='';if(getComputedStyle(cl).float==='none')return;
-      for(var i=0;i<4;i++){var mb=parseFloat(getComputedStyle(cl).marginBottom),fondo=cl.getBoundingClientRect().bottom+mb;
+    function adatta(){sp.style.marginBottom='';
+      if(getComputedStyle(sp).display==='none'){cl.style.top='';return;}
+      sp.style.height=cl.offsetHeight+'px';
+      for(var i=0;i<4;i++){var mb=parseFloat(getComputedStyle(sp).marginBottom),fondo=sp.getBoundingClientRect().bottom+mb;
         var sotto=righe().filter(function(l){return l.top>=fondo-2});
         if(sotto.length!==1)break;
-        cl.style.marginBottom=(mb+sotto[0].bottom-fondo+4)+'px';}}
-    var tm;window.addEventListener('resize',function(){clearTimeout(tm);tm=setTimeout(adatta,120)});
-    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(adatta);else window.addEventListener('load',adatta);
+        sp.style.marginBottom=(mb+sotto[0].bottom-fondo+4)+'px';}
+      cl.style.top=sp.offsetTop+'px';}
+    var tm;function poi(){clearTimeout(tm);tm=setTimeout(adatta,80)}
+    window.addEventListener('resize',poi);
+    if(window.ResizeObserver)new ResizeObserver(poi).observe(cl);
+    adatta();
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(adatta);
   })();
   </script>
   {% endif %}

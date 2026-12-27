@@ -1008,8 +1008,11 @@ html[lang="en"] main p a:not([class]):hover{text-decoration-color:currentColor}
 /* Il titolo resta a tutta larghezza come nelle altre voci; il riquadro
    flotta a destra sotto il titolo e il testo che lo supera torna pieno
    (la vedova la evita lo script in concetti.njk). */
-.cl-host{display:flow-root;border-bottom:0;margin-bottom:0}
-.cl-host>.cl{float:right;width:300px;margin:6px 0 24px 40px}
+.cl-host{display:flow-root;position:relative;border-bottom:0;margin-bottom:0}
+.cl-spazio{display:none}
+.cl-host>.cl{max-width:420px;margin:24px 0 0}
+.cl-host.cl-js .cl-spazio{display:block;float:right;width:300px;margin:6px 0 24px 40px}
+.cl-host.cl-js>.cl{position:absolute;right:0;width:300px;margin:0}
 .cl-host .tag-page-intro{max-width:none;text-wrap:pretty}
 .cl{--ink:#16130F;color:var(--ink);margin-bottom:var(--spacing-lg)}
 .cl-opera{background:var(--cl);padding:18px 20px 16px;display:flex;flex-direction:column;gap:9px;border-radius:2px}
@@ -1046,9 +1049,8 @@ html[lang="en"] main p a:not([class]):hover{text-decoration-color:currentColor}
 .cl-img figcaption{margin:0;padding:6px 20px 0;border-left:0;font:400 11px/1.35 var(--font-sans);font-stretch:80%;font-style:normal;color:var(--ink)}
 .cl-img figcaption a{color:var(--ink)}
 @media (max-width:760px){
-  .cl-host{display:flex;flex-direction:column}
-  .cl-host>.concetto-type-badge{align-self:flex-start}
-  .cl-host>.cl{float:none;width:auto;margin:20px 0 0;order:99}
+  .cl-host.cl-js .cl-spazio{display:none}
+  .cl-host>.cl,.cl-host.cl-js>.cl{position:static;width:auto;max-width:none;margin:20px 0 0}
   .cl-tabs{display:none!important}
   .cl--tabbed .cl-opera[hidden]{display:flex}
   .cl--tabbed .cl-opera+.cl-opera{margin-top:10px}

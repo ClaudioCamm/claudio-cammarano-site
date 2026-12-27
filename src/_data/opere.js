@@ -47,7 +47,7 @@ module.exports = [
     succede: "Si entra nel padiglione di Rietveld, vetro e luce; poi le serrande di metallo calano sulle finestre e resta il buio. Lì dentro una voce cruda: uno dei tredici performer dà corpo all’istinto di difendersi.",
     voci: [
       { nome: "democrazia di guerra", modo: "interpretazione",
-        aggiunge: "La voce descrive una democrazia che si arma per restare tale; la fortezza mostra cosa succede ai corpi quando la paura diventa architettura.",
+        aggiunge: "Il concetto descrive una democrazia che si arma per restare tale; la fortezza mostra cosa succede ai corpi quando la paura diventa architettura.",
         dubbio: "Chiudere il pubblico dentro per fargli sentire la paura: è un’esperienza critica o un’emozione che il visitatore consuma ed esce?" }
     ],
     link: { url: "https://www.labiennale.org/en/art/2026/netherlands", label: "Scheda della Biennale" },
@@ -81,7 +81,7 @@ module.exports = [
     succede: "Cieli quasi vuoti dove, a guardare bene, passa un satellite spia; edifici anonimi che sono basi segrete; volti visti come li vede una macchina. Vent’anni di foto e video, tra teleobiettivo e visione artificiale.",
     voci: [
       { nome: "capitalismo della sorveglianza", modo: "fonte",
-        aggiunge: "La voce parla di chi osserva senza essere visto; Paglen rovescia il punto di vista e fotografa gli osservatori." }
+        aggiunge: "Il concetto parla di chi osserva senza essere visto; Paglen rovescia il punto di vista e fotografa gli osservatori." }
     ],
     link: { url: "https://fotofocus.org/exhibition/trevor-paglen", label: "Scheda della mostra" },
     immagine: { commons: "File:National Security Agency, 2013.jpg" }
@@ -130,7 +130,7 @@ module.exports = [
     succede: "La voce esce di casa e il suono si fa più scuro: l’io sezionato di *Persona* diventa un noi, un loro e degli altri, cioè appartenenze, distanze, classi. Secondo capitolo della trilogia.",
     voci: [
       { nome: "disuguaglianze", modo: "interpretazione",
-        aggiunge: "La voce misura le distanze fra gruppi; il disco le mostra come il prolungamento di un conflitto che in *Persona* riguardava una sola persona." }
+        aggiunge: "Il concetto misura le distanze fra gruppi; il disco le mostra come il prolungamento di un conflitto che in *Persona* riguardava una sola persona." }
     ],
     spotify: "https://open.spotify.com/album/2UgbcJeoUQ0m1gbLZNDZgp"
   },
@@ -145,7 +145,7 @@ module.exports = [
     succede: "Arriva a sorpresa, senza annuncio. In copertina l’artista è chiuso in una bolla; dentro, i conflitti di *Persona*, portati nel sociale con *Noi, loro, gli altri*, esplodono. Chiude la trilogia.",
     voci: [
       { nome: "economia dell'attenzione", modo: "interpretazione",
-        aggiunge: "La voce misura l’attenzione come risorsa scarsa; il disco racconta che cosa resta delle persone quando l’attenzione diventa l’unica moneta, compresa quella dell’artista." }
+        aggiunge: "Il concetto misura l’attenzione come risorsa scarsa; il disco racconta che cosa resta delle persone quando l’attenzione diventa l’unica moneta, compresa quella dell’artista." }
     ],
     spotify: "https://open.spotify.com/album/6nyZbMYKNZyhaFx559HpQo"
   },
@@ -160,7 +160,7 @@ module.exports = [
     succede: "Diciassette brani in quattro stagioni, dal buio alla luce: archi, fiati, cori, l’ampiezza di un musical, con Hans Zimmer e Al Green. Lo pubblica da indipendente, per non farsi imporre regole.",
     voci: [
       { nome: "industrie creative", modo: "interpretazione",
-        aggiunge: "La voce descrive un settore in cui chi produce decide il formato; Raye rovescia il rapporto e si tiene il formato, a costo di produrselo da sé." },
+        aggiunge: "Il concetto descrive un settore in cui chi produce decide il formato; Raye rovescia il rapporto e si tiene il formato, a costo di produrselo da sé." },
       { nome: "indipendenza editoriale", modo: "uso",
         aggiunge: "Gli editori indipendenti difendono il catalogo dalle logiche della grande distribuzione; Raye fa lo stesso con un solo disco, dal lato dell’autore." }
     ],

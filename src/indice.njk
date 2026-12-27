@@ -78,8 +78,8 @@ permalink: "/indice/"
   <section class="indice-section" id="controluce">
     <h2 class="indice-section-title indice-section-title--flat">Controluce</h2>
     <div class="indice-pill-list">
-      {% for nome in collections.controluce | controluceVoci %}
-      <a href="/concetti/{{ nome | slugify }}/" class="temi-tag-pill indice-cl-pill" style="--cl:{{ nome | controluceColore }}">{{ nome }}</a>
+      {% for v in collections.controluce | controluceVoci %}
+      <a href="/concetti/{{ v.nome | slugify }}/" class="temi-tag-pill indice-cl-pill" style="--cl:{{ v.nome | controluceColore }}">{{ v.nome }} · {% for t in v.titoli %}<i>{{ t }}</i>{% if not loop.last %}, {% endif %}{% endfor %}</a>
       {% endfor %}
     </div>
   </section>
