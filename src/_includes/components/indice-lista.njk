@@ -33,7 +33,7 @@
   {% endif %}
   <div class="indice-item{% if concept.articles.length > 1 %} indice-item--multi{% endif %}">
     <dt class="indice-term{% if termClass %} {{ termClass }}{% endif %}">
-      <a href="/concetti/{{ concept.name | slugify }}/" class="indice-term-link{% if concept.lab %} indice-term-link--lab{% endif %}">{{ concept.name }}</a>{% if concept.lab %}<span class="indice-lab-badge" aria-label="Episteme Lab">lab</span>{% endif %}
+      <a href="/concetti/{{ concept.name | slugify }}/" class="indice-term-link{% if concept.lab %} indice-term-link--lab{% endif %}">{{ concept.name }}</a>{% if concept.lab %}<span class="indice-lab-badge" aria-label="Episteme Lab">lab</span>{% endif %}{% set clN = (collections.controluce | opereDi(concept.name)).length %}{% if clN %}<span class="indice-cl-badge" style="--cl:{{ concept.name | controluceColore }}" aria-label="Controluce: {{ clN }} {{ 'opera' if clN == 1 else 'opere' }}">controluce{% if clN > 1 %} ×{{ clN }}{% endif %}</span>{% endif %}
       {% if concept.articles.length > 1 %}<span class="indice-count" aria-label="{{ concept.articles.length }} articoli">{{ concept.articles.length }}</span>{% endif %}
     </dt>
     <dd class="indice-articles">

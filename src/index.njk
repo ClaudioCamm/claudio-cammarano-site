@@ -210,6 +210,8 @@ bodyClass: home
 {% set sfTotArgomenti = 0 %}{% for cName, cTags in clusters %}{% set sfTotArgomenti = sfTotArgomenti + cTags.length %}{% endfor %}
 <section class="tv-tav tv-tav--sommario" aria-labelledby="tav-sommario">
   <header class="tv-th"><p class="tv-n">V</p><div><h2 id="tav-sommario">Sommario ragionato</h2><p>{{ clusters | length }} temi · {{ sfTotArgomenti }} argomenti · {{ collections.mergedConceptsIndex.length }} concetti. L’area di ogni tema è proporzionale ai suoi argomenti.</p></div><a class="tv-tutte" href="/mappa/">Esplora la mappa &#8594;</a></header>
+  {%- set clUltima = collections.controluce | first -%}
+  {% if clUltima %}<a class="cl-home" href="/concetti/{{ clUltima.voce | slugify }}/#cl-{{ clUltima.id }}" style="--cl:{{ clUltima.colore }}"><b>Controluce</b><span><i>{{ clUltima.titolo }}</i> · {{ clUltima.autore | replace(r/ \(.*\)$/, "") }}</span><span>accanto a «{{ clUltima.voce }}» &#8594;</span></a>{% endif %}
   <div class="tv-treemap">
     {% for t in clusters | treemapTemi(sistemaFigurato.rami) %}
     <div class="tv-tema{% if loop.first %} is-primo{% endif %}{% if t.h < 45 %} is-basso{% endif %}" style="left:{{ t.x }}%;top:{{ t.y }}%;width:{{ t.w }}%;height:{{ t.h }}%;--c:var(--graph-cluster-{{ t.colore }})">

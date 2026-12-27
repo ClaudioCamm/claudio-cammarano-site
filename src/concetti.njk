@@ -22,7 +22,9 @@ eleventyComputed:
 
 <div class="concetto-page">
 
-  {# ── Header ── #}
+  {# ── Header (con Controluce accanto, se la voce ha opere) ── #}
+  {% set opereVoce = collections.controluce | opereDi(concept.name) %}
+  {% if opereVoce.length %}<div class="cl-wrap">{% endif %}
   <header class="tag-page-header">
     <nav class="breadcrumb" aria-label="Navigazione">
       <a href="/">Home</a>
@@ -62,6 +64,7 @@ eleventyComputed:
     <div class="tag-page-intro">{{ concept.note | mdBlock | safe }}</div>
     {% endif %}
   </header>
+  {% if opereVoce.length %}{% include "components/controluce.njk" %}</div>{% endif %}
 
   {# ── Legami dichiarati ── #}
   {% set legami = concept.name | assertedLinks(collections.mergedConceptsIndex) %}

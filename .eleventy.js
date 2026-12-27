@@ -22,6 +22,7 @@ module.exports = function(eleventyConfig) {
   require("./lib/catene.js")(eleventyConfig, md, conceptsIndexData);
   require("./lib/rotte.js")(eleventyConfig, conceptsIndexData);
   require("./lib/programma.js")(eleventyConfig);
+  require("./lib/opere.js")(eleventyConfig);
   require("./lib/tavole.js")(eleventyConfig);
 
   eleventyConfig.addPassthroughCopy("src/css");

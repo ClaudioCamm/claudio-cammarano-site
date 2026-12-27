@@ -1,0 +1,62 @@
+{#- Controluce: opere accanto alla voce. Riceve opereVoce e concept.
+    Uno spunto, non una seconda colonna: blocco stretto, testo piccolo.
+    Il colore è quello del Tema della voce, uguale per tutte le opere.
+    Senza JavaScript (e su mobile) le opere stanno in fila; con JS e più
+    di un'opera, su desktop, si leggono una alla volta con le linguette.
+    Musica: copertina, etichetta e anno da Spotify (controluceSpotify), intera,
+    con il marchio Spotify e il link all'album, come chiedono le sue regole. -#}
+{%- set clColore = concept.name | controluceColore -%}
+{%- set clMulti = opereVoce.length > 1 -%}
+<aside class="cl{% if clMulti %} cl--multi{% endif %}" style="--cl:{{ clColore }}" aria-label="Controluce: opere accanto a questa voce">
+  {% if clMulti %}
+  <div class="cl-tabs" role="tablist" hidden>
+    {% for o in opereVoce %}
+    <button type="button" role="tab" id="cl-tab-{{ o.id }}" aria-controls="cl-{{ o.id }}" aria-selected="{{ 'true' if loop.first else 'false' }}"{% if not loop.first %} tabindex="-1"{% endif %}>{{ o.autore | replace(r/ \(.*\)$/, "") | truncate(22, true, "…") }}</button>
+    {% endfor %}
+  </div>
+  {% endif %}
+  {% for o in opereVoce %}
+  {%- set sp = controluceSpotify[o.id] if (o.tipo == "musica" and controluceSpotify) else null -%}
+  <article class="cl-opera cl-opera--{{ o.tipo }}" id="cl-{{ o.id }}"{% if clMulti %} role="tabpanel" aria-labelledby="cl-tab-{{ o.id }}"{% endif %}>
+    {% if o.immagineVerificata %}{% set im = o.immagineVerificata %}
+    <figure class="cl-img">
+      <img src="{{ im.src }}" alt="{{ o.titolo }}, {{ o.autore }}" loading="lazy" decoding="async"{% if im.w %} width="{{ im.w }}" height="{{ im.h }}"{% endif %}>
+      <figcaption>Foto: {{ im.autore }} · <a href="{{ im.licenzaUrl }}" rel="noopener">{{ im.licenza }}</a> · <a href="{{ im.fonte }}" rel="noopener">Wikimedia Commons&nbsp;&#8599;</a></figcaption>
+    </figure>
+    {% endif %}
+    <p class="cl-k"><span><i class="cl-dot" aria-hidden="true"></i>Controluce{% if o.tipoLabel %} · {{ o.tipoLabel }}{% endif %}{% if clMulti %} · {{ loop.index }}/{{ opereVoce.length }}{% endif %}</span><span title="Come l’opera sta accanto a questa voce: vedi il colophon">{{ o.qui.modoLabel }}</span></p>
+    {% if o.tipo == "musica" %}
+    <div class="cl-head">
+      {% if sp and sp.cover %}<a class="cl-cov" href="{{ sp.url }}" rel="noopener"><img src="{{ sp.cover }}" alt="Copertina di {{ o.titolo }}" width="96" height="96" loading="lazy" decoding="async"></a>{% endif %}
+      <div><h2 class="cl-t">{{ o.titolo }}</h2><p class="cl-a">{{ o.autore }}<br>{% if sp %}Album{% if sp.etichetta %} · {{ sp.etichetta }}{% endif %}{% if sp.anno %} · {{ sp.anno }}{% endif %}{% else %}{{ o.edizione }}{% endif %}</p></div>
+    </div>
+    {% else %}
+    <h2 class="cl-t">{{ o.titolo }}</h2>
+    <p class="cl-a">{{ o.autore }} · {{ o.edizione }}</p>
+    {% endif %}
+    <hr>
+    <p class="cl-p"><b>Che cosa succede</b>{{ o.succede }}</p>
+    <p class="cl-p"><b>Che cosa aggiunge alla voce</b>{{ o.qui.aggiunge }}</p>
+    {% if o.qui.dubbio %}<p class="cl-p cl-dubbio"><b>Il dubbio</b>{{ o.qui.dubbio }}</p>{% endif %}
+    {% if o.altre.length %}<p class="cl-anche">Anche accanto a: {% for n in o.altre %}<a href="/concetti/{{ n | slugify }}/">{{ n }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
+    <p class="cl-f">
+      {% if o.tipo == "musica" %}{% if sp %}<a class="cl-sp" href="{{ sp.url }}" rel="noopener"><img src="/images/controluce/spotify-icon.svg" alt="" width="16" height="16">Ascolta su Spotify</a>{% else %}<span></span>{% endif %}
+      {% else %}<a href="{{ o.link.url }}" rel="noopener">{{ o.link.label }}&nbsp;&#8599;</a>{% endif %}
+      <span class="cl-fz" title="Funzione ENTIA, assegnata il {{ o.data }}">{{ o.funzioneLabel }}</span>
+    </p>
+  </article>
+  {% endfor %}
+</aside>
+{% if clMulti %}
+<script>
+(function(){
+  var box=document.currentScript.previousElementSibling; if(!box) return;
+  var tl=box.querySelector('.cl-tabs'); if(!tl) return;
+  var tabs=[].slice.call(tl.querySelectorAll('[role=tab]'));
+  function show(i){tabs.forEach(function(t,j){var on=i===j;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;document.getElementById(t.getAttribute('aria-controls')).hidden=!on;});}
+  tl.hidden=false; box.classList.add('cl--tabbed');
+  var h=location.hash.slice(1), start=0; tabs.forEach(function(t,i){if(t.getAttribute('aria-controls')===h)start=i;}); show(start);
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){show(i)});t.addEventListener('keydown',function(e){var k=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(k){var n=(i+k+tabs.length)%tabs.length;show(n);tabs[n].focus();}});});
+})();
+</script>
+{% endif %}
