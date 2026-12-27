@@ -18,11 +18,14 @@
 //              Nel dubbio, uso. Una sola modalità per coppia opera-voce: se
 //              l'opera ne parla e io aggiungo qualcosa, è interpretazione e
 //              il mio contributo va nel dubbio.
+//     Nei testi i titoli delle opere (album, libri, film, mostre) vanno in
+//     corsivo con *…*: «chiude la trilogia aperta da *Persona*».
 //     aggiunge che cosa aggiunge a quella voce, sotto i 250 caratteri
 //     dubbio   facoltativo, sotto i 250: una domanda mia
 // - link: { url, label } — per le opere; per la musica il link è Spotify
 // - immagine: { commons: "File:…" } — la scarica e verifica lo script
-//     scripts/controluce/immagini.mjs, solo con licenza PD, CC0, CC BY, CC BY-SA
+//     scripts/controluce/immagini.mjs, solo con licenza PD, CC0, CC BY, CC BY-SA.
+//     fuoco (facoltativo): il punto da tenere nel ritaglio 16:10, es. "50% 24%"
 // - spotify: indirizzo dell'album (Condividi → Copia link). Copertina, etichetta
 //     e anno arrivano da Spotify alla build (src/_data/controluceSpotify.js).
 //
@@ -110,7 +113,7 @@ module.exports = [
         aggiunge: "Il capitale simbolico di Bourdieu si accumula e si spende; qui si vede quanto costa a chi lo incarna, e che cosa succede quando non coincide più con la persona.",
         dubbio: "Se il riconoscimento è un capitale, chi lo amministra: l’artista, l’etichetta o il pubblico che lo concede?" }
     ],
-    spotify: ""
+    spotify: "https://open.spotify.com/album/19iZTn6IM82raMquk5Z7Ul"
   },
   {
     id: "marracash-noi-loro-gli-altri",
@@ -120,12 +123,12 @@ module.exports = [
     edizione: "Album · 2021",
     data: "2026-12-27",
     funzione: "strumento-concettuale",
-    succede: "Il secondo capitolo della trilogia porta nel sociale i temi di Persona: l’io sezionato diventa un noi, un loro e degli altri, cioè appartenenze, distanze, classi.",
+    succede: "Il secondo capitolo della trilogia porta nel sociale i temi di *Persona*: l’io sezionato diventa un noi, un loro e degli altri, cioè appartenenze, distanze, classi.",
     voci: [
       { nome: "disuguaglianze", modo: "interpretazione",
-        aggiunge: "La voce misura le distanze fra gruppi; il disco le mostra come il prolungamento di un conflitto che in Persona riguardava una sola persona." }
+        aggiunge: "La voce misura le distanze fra gruppi; il disco le mostra come il prolungamento di un conflitto che in *Persona* riguardava una sola persona." }
     ],
-    spotify: ""
+    spotify: "https://open.spotify.com/album/2UgbcJeoUQ0m1gbLZNDZgp"
   },
   {
     id: "marracash-e-finita-la-pace",
@@ -135,12 +138,12 @@ module.exports = [
     edizione: "Album · Island · 2024",
     data: "2026-12-27",
     funzione: "strumento-concettuale",
-    succede: "Chiude la trilogia: i conflitti di Persona, portati nel sociale con Noi, loro, gli altri, qui esplodono. Esce a sorpresa, senza promozione; in copertina l’artista è chiuso in una bolla.",
+    succede: "Chiude la trilogia: i conflitti di *Persona*, portati nel sociale con *Noi, loro, gli altri*, qui esplodono. Esce a sorpresa, senza promozione; in copertina l’artista è chiuso in una bolla.",
     voci: [
       { nome: "economia dell'attenzione", modo: "interpretazione",
         aggiunge: "La voce misura l’attenzione come risorsa scarsa; il disco racconta che cosa resta delle persone quando l’attenzione diventa l’unica moneta, compresa quella dell’artista." }
     ],
-    spotify: ""
+    spotify: "https://open.spotify.com/album/6nyZbMYKNZyhaFx559HpQo"
   },
   {
     id: "raye-this-music-may-contain-hope",
@@ -157,14 +160,14 @@ module.exports = [
       { nome: "indipendenza editoriale", modo: "uso",
         aggiunge: "Gli editori indipendenti difendono il catalogo dalle logiche della grande distribuzione; Raye fa lo stesso con un solo disco, dal lato dell’autore." }
     ],
-    spotify: ""
+    spotify: "https://open.spotify.com/album/3ZN01xzenGMhWHdC5kfAe9"
   },
   {
     id: "rosalia-lux",
     tipo: "musica",
     titolo: "Lux",
     autore: "Rosalía",
-    edizione: "Album · 2025",
+    edizione: "Album · 2026",
     data: "2026-12-27",
     funzione: "strumento-concettuale",
     succede: "Diciotto brani in tredici lingue, con orchestra, coro e voce lirica: un disco sulla mistica femminile e sulla trascendenza, registrato con la London Symphony Orchestra.",
@@ -172,7 +175,7 @@ module.exports = [
       { nome: "Eco, Umberto", modo: "uso",
         aggiunge: "Eco scriveva che la lingua dell’Europa è la traduzione; Rosalía la mette in pratica cantando in tredici lingue invece di sceglierne una." }
     ],
-    spotify: ""
+    spotify: "https://open.spotify.com/album/3goLwu2fkSSmghikOcVufU"
   },
   {
     id: "holzinger-seaworld-venice",
@@ -193,6 +196,6 @@ module.exports = [
         dubbio: "Un’opera sulla nostra complicità con i sistemi che collassano chiede a dei performer di abitarla sette mesi, negli orari di apertura. Quando la denuncia diventa un turno, dove finisce la scelta e comincia il lavoro culturale sfruttato?" }
     ],
     link: { url: "https://www.labiennale.org/it/arte/2026/austria", label: "Scheda della Biennale" },
-    immagine: { commons: "File:Florentina Holzinger - Seaworld Venice - Biennale di Venezia 2026 BHO-0024.jpg" }
+    immagine: { commons: "File:Florentina Holzinger - Seaworld Venice - Biennale di Venezia 2026 BHO-0024.jpg", fuoco: "50% 24%" }
   }
 ];

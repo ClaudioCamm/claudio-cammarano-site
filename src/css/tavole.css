@@ -1040,7 +1040,7 @@ html[lang="en"] main p a:not([class]):hover{text-decoration-color:currentColor}
 .cl-fz{font-weight:600;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;opacity:.8;text-align:right}
 .cl-img{margin:-18px -20px 2px}
 .cl-img img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
-.cl-img figcaption{padding:6px 20px 0;font:400 11px/1.35 var(--font-sans);font-stretch:80%}
+.cl-img figcaption{margin:0;padding:6px 20px 0;border-left:0;font:400 11px/1.35 var(--font-sans);font-stretch:80%;font-style:normal;color:var(--ink)}
 .cl-img figcaption a{color:var(--ink)}
 @media (max-width:760px){
   .cl-wrap{grid-template-columns:1fr;gap:20px}

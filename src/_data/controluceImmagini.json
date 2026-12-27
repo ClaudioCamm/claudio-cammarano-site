@@ -1,1 +1,24 @@
-{}
+{
+  "paglen-most-merciful-thing": {
+    "commons": "File:National Security Agency, 2013.jpg",
+    "src": "/images/controluce/paglen-most-merciful-thing.jpg",
+    "w": 1200,
+    "h": 800,
+    "autore": "Trevor Paglen",
+    "licenza": "CC0",
+    "licenzaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "fonte": "https://commons.wikimedia.org/wiki/File:National_Security_Agency,_2013.jpg",
+    "verificata": "2026-12-27"
+  },
+  "holzinger-seaworld-venice": {
+    "commons": "File:Florentina Holzinger - Seaworld Venice - Biennale di Venezia 2026 BHO-0024.jpg",
+    "src": "/images/controluce/holzinger-seaworld-venice.jpg",
+    "w": 1200,
+    "h": 1600,
+    "autore": "Bernhard Holub",
+    "licenza": "CC BY-SA 4.0",
+    "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Florentina_Holzinger_-_Seaworld_Venice_-_Biennale_di_Venezia_2026_BHO-0024.jpg",
+    "verificata": "2026-12-27"
+  }
+}

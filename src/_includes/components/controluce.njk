@@ -20,7 +20,7 @@
   <article class="cl-opera cl-opera--{{ o.tipo }}" id="cl-{{ o.id }}"{% if clMulti %} role="tabpanel" aria-labelledby="cl-tab-{{ o.id }}"{% endif %}>
     {% if o.immagineVerificata %}{% set im = o.immagineVerificata %}
     <figure class="cl-img">
-      <img src="{{ im.src }}" alt="{{ o.titolo }}, {{ o.autore }}" loading="lazy" decoding="async"{% if im.w %} width="{{ im.w }}" height="{{ im.h }}"{% endif %}>
+      <img src="{{ im.src }}" alt="{{ o.titolo }}, {{ o.autore }}" loading="lazy" decoding="async"{% if o.immagine and o.immagine.fuoco %} style="object-position:{{ o.immagine.fuoco }}"{% endif %}{% if im.w %} width="{{ im.w }}" height="{{ im.h }}"{% endif %}>
       <figcaption>Foto: {{ im.autore }} · <a href="{{ im.licenzaUrl }}" rel="noopener">{{ im.licenza }}</a> · <a href="{{ im.fonte }}" rel="noopener">Wikimedia Commons&nbsp;&#8599;</a></figcaption>
     </figure>
     {% endif %}
@@ -35,9 +35,9 @@
     <p class="cl-a">{{ o.autore }} · {{ o.edizione }}</p>
     {% endif %}
     <hr>
-    <p class="cl-p"><b>Che cosa succede</b>{{ o.succede }}</p>
-    <p class="cl-p"><b>Che cosa aggiunge alla voce</b>{{ o.qui.aggiunge }}</p>
-    {% if o.qui.dubbio %}<p class="cl-p cl-dubbio"><b>Il dubbio</b>{{ o.qui.dubbio }}</p>{% endif %}
+    <p class="cl-p"><b>Che cosa succede</b>{{ o.succede | mdInline | safe }}</p>
+    <p class="cl-p"><b>Che cosa aggiunge alla voce</b>{{ o.qui.aggiunge | mdInline | safe }}</p>
+    {% if o.qui.dubbio %}<p class="cl-p cl-dubbio"><b>Il dubbio</b>{{ o.qui.dubbio | mdInline | safe }}</p>{% endif %}
     {% if o.altre.length %}<p class="cl-anche">Anche accanto a: {% for n in o.altre %}<a href="/concetti/{{ n | slugify }}/">{{ n }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
     <p class="cl-f">
       {% if o.tipo == "musica" %}{% if sp %}<a class="cl-sp" href="{{ sp.url }}" rel="noopener"><img src="/images/controluce/spotify-icon.svg" alt="Spotify" width="21" height="21">Ascolta su Spotify</a>{% else %}<span></span>{% endif %}
