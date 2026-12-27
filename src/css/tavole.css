@@ -1036,7 +1036,7 @@ html[lang="en"] main p a:not([class]):hover{text-decoration-color:currentColor}
 .cl-anche a,.cl-f a{color:var(--ink);text-decoration:none;border-bottom:1.5px solid var(--ink)}
 .cl-f{margin:2px 0 0;display:flex;justify-content:space-between;align-items:baseline;gap:10px;font:400 12px/1.3 var(--font-sans);font-stretch:80%}
 .cl-sp{display:inline-flex;align-items:center;gap:7px}
-.cl-sp img{width:16px;height:16px}
+.cl-sp img{width:21px;height:21px;flex:none}
 .cl-fz{font-weight:600;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;opacity:.8;text-align:right}
 .cl-img{margin:-18px -20px 2px}
 .cl-img img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
