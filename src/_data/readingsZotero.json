@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-28",
  "groups": [
   {
    "key": "reading-batch-1",
@@ -1275,9 +1275,12 @@
      "changed": false,
      "group": "Reading Batch #1.2",
      "rulers": [],
-     "also_in": [],
+     "also_in": [
+      "Fundaments"
+     ],
      "keys": [
-      "Y4F242U7"
+      "Y4F242U7",
+      "AYH4DT98"
      ]
     },
     {
@@ -5201,6 +5204,41 @@
    "blurb": "",
    "works": [
     {
+     "slug": "kotler-2022",
+     "key": "5P3FTWMD",
+     "title": "Marketing management",
+     "title_en": "",
+     "authors": [
+      {
+       "last": "Kotler",
+       "first": "Philip"
+      },
+      {
+       "last": "Keller",
+       "first": "Kevin Lane"
+      },
+      {
+       "last": "Chernev",
+       "first": "Alexander"
+      }
+     ],
+     "year": "2022",
+     "publisher": "Pearson Education",
+     "isbn": "9780135887158",
+     "doi": "",
+     "type": "book",
+     "status": "on file",
+     "underlinings": 0,
+     "last_read": "",
+     "changed": false,
+     "group": "Fundaments",
+     "rulers": [],
+     "also_in": [],
+     "keys": [
+      "5P3FTWMD"
+     ]
+    },
+    {
      "slug": "peirce-1931",
      "key": "CF6AJPCZ",
      "title": "Collected Papers of Charles Sanders Peirce",
@@ -5335,7 +5373,7 @@
     {
      "slug": "bhaskar-1975",
      "key": "TCX5V4TK",
-     "title": "A Realist Theory of Science",
+     "title": "A realist theory of science",
      "title_en": "",
      "authors": [
       {
@@ -5344,8 +5382,8 @@
       }
      ],
      "year": "1975",
-     "publisher": "Leeds Books",
-     "isbn": "",
+     "publisher": "Routledge",
+     "isbn": "9780415454940",
      "doi": "",
      "type": "book",
      "status": "on file",
@@ -5356,14 +5394,14 @@
      "rulers": [],
      "also_in": [],
      "keys": [
-      "TCX5V4TK",
-      "WKS8U3TX"
+      "WKS8U3TX",
+      "TCX5V4TK"
      ]
     },
     {
      "slug": "carr-1986",
      "key": "AVFVV3VI",
-     "title": "Time, Narrative, and History",
+     "title": "Time, narrative, and history",
      "title_en": "",
      "authors": [
       {
@@ -5373,7 +5411,7 @@
      ],
      "year": "1986",
      "publisher": "Indiana University Press",
-     "isbn": "",
+     "isbn": "9780253360243",
      "doi": "",
      "type": "book",
      "status": "on file",
@@ -5384,8 +5422,8 @@
      "rulers": [],
      "also_in": [],
      "keys": [
-      "KCICHW55",
-      "AVFVV3VI"
+      "AVFVV3VI",
+      "KCICHW55"
      ]
     },
     {
