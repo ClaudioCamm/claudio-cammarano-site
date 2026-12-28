@@ -20,5 +20,5 @@ description: |
 
   La chiusa rovescia il timore corrente, ed è la frase da portarsi via: «Il timore abituale è che scambiamo la poesia di una macchina per quella di una persona. La prospettiva più deprimente è che liquideremo la poesia di una persona come slop dell'AI.» L'asimmetria è tutta lì. L'inganno è un rischio simmetrico e occasionale; il sospetto è sistematico e cade per primo su chi non ha barato, perché un testo umano non ha alcun modo interno di dimostrare di esserlo. È il completamento della scheda dell'Economist di quattro giorni prima: lì il segnale costoso salta dal lato di chi scrive, qui si vede cosa succede dal lato di chi legge. E spiega perché un archivio che dichiara in ogni pezzo quanta parte della superficie pubblicata è passata da un modello non stia facendo una confessione: sta proteggendo i pezzi che non lo sono.
 tags: [curated, scrittura, ai, editoria]
-concepts: ["Menand, Louis", "morte dell'autore", "segnale costoso", "scrittura", "embodied mind", "LLM come attante zero", "Stati Uniti"]
+concepts: ["Menand, Louis", "morte dell'autore", "segnale costoso", "scrittura", "embodied mind", "LLM come attante zero", "Stati Uniti", "gatekeeping"]
 ---

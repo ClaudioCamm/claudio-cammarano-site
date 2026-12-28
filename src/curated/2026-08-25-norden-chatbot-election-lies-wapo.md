@@ -16,5 +16,5 @@ description: |
 
   L'asimmetria è strutturalmente rilevante: la stessa architettura che rende il chatbot un correttore affidabile del testo — la dipendenza da fonti di qualità, la capacità di sintesi su corpora ampi — lo rende un produttore pericoloso di immagini. Non è incoerenza ma separazione funzionale: le due abilità vengono da parti diverse del sistema. Questo suggerisce che la domanda corretta non è 'l'AI diffonde disinformazione?' ma 'quale tipo di disinformazione, in quale formato, attraverso quale meccanismo?'.
 tags: [curated, ai, politica, democrazia, tecnologia]
-concepts: ["ecologia dei media"]
+concepts: ["ecologia dei media", "potere dei media"]
 ---

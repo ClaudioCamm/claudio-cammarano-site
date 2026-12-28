@@ -18,5 +18,5 @@ description: |
 
   Va detto infine che la coppia hectic/slow arriva con un progetto attaccato — l'autrice dirige un *Children's Slow Media Project* — e con una normatività dentro, che è meglio tenere visibile mentre la si usa. Come strumento di lettura regge; come griglia di valutazione automatica, meno.
 tags: [curated, media, cognizione, educazione]
-concepts: ["iperattenzione", "Hayles, Katherine", "ecologia dei media"]
+concepts: ["iperattenzione", "Hayles, Katherine", "ecologia dei media", "potere dei media"]
 ---

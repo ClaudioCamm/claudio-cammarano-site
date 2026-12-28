@@ -12,5 +12,5 @@ description: |
 
   La risposta politica, intanto, passa dalle piattaforme. La Commissione chiede che i contenuti non vengano amplificati dagli algoritmi e incontra le autorità francesi sulla collaborazione con X; il Belgio discute di TikTok; ad Amazon e Vinted si chiede di bloccare la vendita di merce saccheggiata. In Italia il ministro della Difesa Guido Crosetto parla di guerra ibrida condotta con TikTok, i social e YouTube. Il titolo parla di disinformazione e non di mandanti, e la mossa concreta, per ora, è giuridica.
 tags: [curated, media, sicurezza, europa]
-concepts: ["propaganda", "riciclaggio informativo", "Russia", "Francia", "lawfare"]
+concepts: ["propaganda", "riciclaggio informativo", "Russia", "Francia", "lawfare", "potere dei media"]
 ---

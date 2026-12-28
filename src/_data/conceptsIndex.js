@@ -1464,7 +1464,8 @@ module.exports = [
       { title: "How an Obscure Gothic Novel Made a Tiny Alabama Town Famous. In Europe.", url: "/curated/2026-11-28-gee-blackwater-mcdowell-europa-nyt/", _source: "curated" },
       { title: "Vampires Are So Yesterday. Today’s Lust Object May Be a Doorknob.", url: "/curated/2026-12-02-wu-romance-oggetti-senzienti-nyt/", _source: "curated" },
       { title: "La fabrique du mythe Kissinger", url: "/curated/2026-12-17-keys-mito-kissinger-grandcontinent/", _source: "curated" },
-      { title: "Publishing boss Joanna Prior: books are ‘ridiculously resilient’", url: "/curated/2026-12-18-jacobs-prior-pan-macmillan-ft/", _source: "curated" }
+      { title: "Publishing boss Joanna Prior: books are ‘ridiculously resilient’", url: "/curated/2026-12-18-jacobs-prior-pan-macmillan-ft/", _source: "curated" },
+      { title: "Notice of Cybersecurity Incident at Springer Nature", url: "/curated/2026-12-27-springer-nature-incidente-informatico/", _source: "curated" }
     ]
   },
   {
@@ -1765,7 +1766,8 @@ module.exports = [
       { title: "On Single Point Forecasts for Fat-Tailed Variables", url: "/curated/2020-07-31-taleb-single-point-forecasts-arxiv/", _source: "curated" },
       { title: "Can Claude Work in a Lab?", url: "/curated/2026-11-28-xiao-claude-laboratorio/", _source: "curated" },
       { title: "Child’s play", url: "/curated/2017-01-09-cowles-metodo-scientifico-bambini-aeon/", _source: "curated" },
-      { title: "AI agents come for biology?", url: "/curated/2026-12-22-binder-claude-conjectures-biologia/", _source: "curated" }
+      { title: "AI agents come for biology?", url: "/curated/2026-12-22-binder-claude-conjectures-biologia/", _source: "curated" },
+      { title: "Behold: science as seeing", url: "/curated/2018-05-17-tracy-scienza-come-vedere-aeon/", _source: "curated" }
     ]
   },
   {
@@ -1868,7 +1870,8 @@ module.exports = [
       { title: "Marco Rubio invente l'Occident de Trump", url: "/curated/2026-10-08-gressani-miranda-rubio-occidente-trump-grandcontinent/", _source: "curated" },
       { title: "Trumpism Is Backfiring", url: "/curated/2026-10-20-klein-freeland-trumpism-backfiring-nyt/", _source: "curated" },
       { title: "No one has a plan for American decline", url: "/curated/2026-10-29-danforth-declino-americano-foreignpolicy/", _source: "curated" },
-      { title: "Et si l'extrême droite allemande devait son succès à l'écologie ?", url: "/curated/2026-11-08-heddesheimer-hilbig-voeten-afd-ecologia-grandcontinent/", _source: "curated" }
+      { title: "Et si l'extrême droite allemande devait son succès à l'écologie ?", url: "/curated/2026-11-08-heddesheimer-hilbig-voeten-afd-ecologia-grandcontinent/", _source: "curated" },
+      { title: "Rubio Finds in History a Blueprint for a New U.S. Imperialism", url: "/curated/2026-12-26-wong-rubio-storia-imperialismo-nyt/", _source: "curated" }
     ]
   },
   {
@@ -3162,7 +3165,8 @@ module.exports = [
       { title: "How Europe Comes Apart", url: "/curated/2026-11-26-rahman-europa-elezioni-foreignaffairs/", _source: "curated" },
       { title: "Le comptable du Kremlin", url: "/curated/2026-12-07-trickett-kudrin-grandcontinent/", _source: "curated" },
       { title: "The New MAD", url: "/curated/2026-12-09-horowitz-kahl-nuova-mad-foreign-affairs/", _source: "curated" },
-      { title: "How Putin’s Phantom Victories Keep Peace out of Reach", url: "/curated/2026-12-21-baunov-mappe-fittizie-negoziato-foreign-policy/", _source: "curated" }
+      { title: "How Putin’s Phantom Victories Keep Peace out of Reach", url: "/curated/2026-12-21-baunov-mappe-fittizie-negoziato-foreign-policy/", _source: "curated" },
+      { title: "Pourquoi croyons-nous à l’impossibilité d’une guerre dont les signes se multiplient ?", url: "/curated/2026-12-27-louis-audoin-rouzeau-diniego-guerra-grand-continent/", _source: "curated" }
     ]
   },
   {
@@ -3312,7 +3316,8 @@ module.exports = [
       { title: "Il gioco sporco degli autocrati", url: "/curated/2026-04-09-sabatini-gioco-sporco-autocrati/", _source: "curated" },
       { title: "Orbán ha perso, e non è l'unica buona notizia", url: "/curated/2026-04-09-sabatini-orban-ha-perso/", _source: "curated" },
       { title: "Forget the World Cup. Culture is becoming more fragmented", url: "/curated/2026-06-11-economist-deglobalisation-culture/", _source: "curated" },
-      { title: "Was Francis Fukuyama Right All Along?", url: "/curated/2026-09-18-ezra-klein-fukuyama-nyt/", _source: "curated" }
+      { title: "Was Francis Fukuyama Right All Along?", url: "/curated/2026-09-18-ezra-klein-fukuyama-nyt/", _source: "curated" },
+      { title: "Pourquoi croyons-nous à l’impossibilité d’une guerre dont les signes se multiplient ?", url: "/curated/2026-12-27-louis-audoin-rouzeau-diniego-guerra-grand-continent/", _source: "curated" }
     ]
   },
   {
@@ -4126,7 +4131,8 @@ module.exports = [
     articles: [
       { title: "Why the End of History Is So Miserable", url: "/curated/2026-09-09-beckerman-fukuyama-end-history-atlantic/", _source: "curated" },
       { title: "Was Francis Fukuyama Right All Along?", url: "/curated/2026-09-18-ezra-klein-fukuyama-nyt/", _source: "curated" },
-      { title: "One China, one world", url: "/curated/2026-03-26-perdue-tianxia-unita-cina-aeon/", _source: "curated" }
+      { title: "One China, one world", url: "/curated/2026-03-26-perdue-tianxia-unita-cina-aeon/", _source: "curated" },
+      { title: "Rubio Finds in History a Blueprint for a New U.S. Imperialism", url: "/curated/2026-12-26-wong-rubio-storia-imperialismo-nyt/", _source: "curated" }
     ]
   },
   {
@@ -4493,7 +4499,8 @@ module.exports = [
       { title: "« J'éprouve une compassion profonde pour Thélyson Orélien »", url: "/curated/2026-09-24-mbougar-sarr-compassione-profonda-nouvelobs/", _source: "curated" },
       { title: "Plagiat, IA : le prix Goncourt exclut le roman de Thélyson Orélien", url: "/curated/2026-09-25-goncourt-esclusione-orelien-actualitte/", _source: "curated" },
       { title: "Iran, China, Canada? A Defense of Trump’s Grand Strategy", url: "/curated/2026-07-23-douthat-colby-alleanza-valutata-a-prezzi-di-mercato-nyt/", _source: "curated" },
-      { title: "AI Is Causing Signal Collapse Everywhere All at Once", url: "/curated/2026-11-05-kastner-collasso-dei-segnali-substack/", _source: "curated" }
+      { title: "AI Is Causing Signal Collapse Everywhere All at Once", url: "/curated/2026-11-05-kastner-collasso-dei-segnali-substack/", _source: "curated" },
+      { title: "Horror Novel ‘Shy Girl’ Canceled Over Suspected A.I. Use", url: "/curated/2026-03-19-alter-shy-girl-ritirato-ai-nyt/", _source: "curated" }
     ]
   },
   {
@@ -4549,7 +4556,8 @@ module.exports = [
     note: "L'Occidente come manufatto politico datato, non come dato geografico. Georgios Varouxakis (*The West: The History of an Idea*, Princeton 2025) ne fissa la nascita negli anni Quaranta dell'Ottocento a Parigi, nella *République occidentale* di Auguste Comte: una parola inventata per risolvere un problema di perimetro, tenere dentro la Gran Bretagna e i coloni europei delle Americhe e tagliare via l'Europa orientale, che «Europa» e «cristianità» non riuscivano a separare. I positivisti inglesi la traducono e la affilano contro la Russia — Richard Congreve, 1866: «L'eliminazione della Russia dal sistema è la prima grande rettifica» — e la guerra di Crimea ne è la scomunica. Nel sito il concetto serve a due cose. La prima è ricordare che il termine è sempre stato anche una graduatoria e non solo una geografia: nel 1853 Francis Lieber cerca un aggettivo per «l'intera porzione caucasica occidentale dell'umanità» e propone *Cis-Caucasian*, con il taglio che passa dentro l'Europa ed esclude slavi e «bianchi retrogradi» del sud e dell'est. La seconda è la categoria che Thomas Meaney ne ricava, ed è la parte esportabile: l'Occidente ha battuto i termini concorrenti perché elide la contraddizione — storicamente e geograficamente circoscritto e insieme eterno e universale, perimetro quando conviene difendersi e orizzonte quando conviene espandersi. Nella stessa forma funzionano il *tianxia* cinese e il civilizzazionismo russo, ed è per questo che il concetto va tenuto comparativo e non identitario.",
     articles: [
       { title: "Ranks of Humanity", url: "/curated/2026-09-24-meaney-varouxakis-idea-occidente-lrb/", _source: "curated" },
-      { title: "Marco Rubio invente l'Occident de Trump", url: "/curated/2026-10-08-gressani-miranda-rubio-occidente-trump-grandcontinent/", _source: "curated" }
+      { title: "Marco Rubio invente l'Occident de Trump", url: "/curated/2026-10-08-gressani-miranda-rubio-occidente-trump-grandcontinent/", _source: "curated" },
+      { title: "Rubio Finds in History a Blueprint for a New U.S. Imperialism", url: "/curated/2026-12-26-wong-rubio-storia-imperialismo-nyt/", _source: "curated" }
     ]
   },
   {
@@ -4815,7 +4823,8 @@ module.exports = [
       { title: "‘Just Ridiculous’: A Famed Philosopher Takes on AI Consciousness", url: "/curated/2026-11-18-levy-nagel-coscienza-ai-wired/", _source: "curated" },
       { title: "Why AI and Consciousness May Never Meet", url: "/curated/2026-11-12-weinberger-coscienza-corpo-mitpress/", _source: "curated" },
       { title: "When I vanished", url: "/curated/2026-12-04-wright-metzinger-stati-alterati-aeon/", _source: "curated" },
-      { title: "The vindication of Ernst Mach?", url: "/curated/2026-12-11-mullen-mach-planck-realta-aeon/", _source: "curated" }
+      { title: "The vindication of Ernst Mach?", url: "/curated/2026-12-11-mullen-mach-planck-realta-aeon/", _source: "curated" },
+      { title: "Seeing and somethingness", url: "/curated/2022-10-03-humphrey-visione-cieca-coscienza-aeon/", _source: "curated" }
     ]
   },
   {
@@ -7682,7 +7691,8 @@ module.exports = [
       { title: "L’intelligence artificielle nous oblige-t-elle à repenser notre animalité ?", url: "/curated/2026-10-31-descola-ia-animalita-grandcontinent/", _source: "curated" },
       { title: "Why AI and Consciousness May Never Meet", url: "/curated/2026-11-12-weinberger-coscienza-corpo-mitpress/", _source: "curated" },
       { title: "‘Just Ridiculous’: A Famed Philosopher Takes on AI Consciousness", url: "/curated/2026-11-18-levy-nagel-coscienza-ai-wired/", _source: "curated" },
-      { title: "What the science and fiction of Neanderthals says about us", url: "/curated/2026-12-21-sahlins-neanderthal-scienza-finzione-aeon/", _source: "curated" }
+      { title: "What the science and fiction of Neanderthals says about us", url: "/curated/2026-12-21-sahlins-neanderthal-scienza-finzione-aeon/", _source: "curated" },
+      { title: "Seeing and somethingness", url: "/curated/2022-10-03-humphrey-visione-cieca-coscienza-aeon/", _source: "curated" }
     ]
   },
 
@@ -7750,6 +7760,74 @@ module.exports = [
     ],
     articles: [
       { title: "What is a non-foolish risk?", url: "/curated/2026-12-24-pritchard-rischio-fragilita-aeon/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "dignità del rischio",
+    type: "teoria",
+    geo: { modo: "nessuna", paesi: [] },
+    sameAs: ["https://www.wikidata.org/wiki/Q39086070"],
+    note: "Il principio è stato formulato da Robert Perske nel 1972, negli Stati Uniti, nell'ambito dei servizi per le persone con disabilità intellettiva. Proteggere qualcuno da ogni rischio lo priva anche delle esperienze che rendono piena una vita, e l'eccesso di protezione è a sua volta un danno. Da lì il principio è passato all'assistenza agli anziani e alla cura della demenza. Nei Paesi Bassi la studiosa Hilde Verbeek lo usa per descrivere un modello di cura che privilegia l'autonomia. Il corpus lo legge accanto alla voce sul rischio modale: quella distingue la probabilità di un evento dalla sua vicinanza, questa chiede chi abbia titolo a decidere quale rischio una persona fragile possa correre. **La domanda che la voce tiene aperta è se la sicurezza offerta da un'istituzione protegga la persona o la responsabilità di chi la assiste.**",
+    revisione: { data: "2026-12-28", pezzi: 1, writings: 0, catene: 0 },
+    related: [
+      { name: "rischio modale", why: "Una voce misura quanto un evento è vicino ad accadere, l'altra chiede chi abbia titolo a decidere quale rischio una persona fragile possa correre." }
+    ],
+    articles: [
+      { title: "Have Americans Been Thinking About Dementia Care All Wrong?", url: "/curated/2026-12-27-mari-demenza-dignita-rischio-nyt/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "gatekeeping",
+    type: "teoria",
+    geo: { modo: "nessuna", paesi: [] },
+    sameAs: ["https://www.wikidata.org/wiki/Q609087"],
+    note: "Il termine viene da Kurt Lewin, che negli Stati Uniti fra il 1943 e il 1947 lo usò per descrivere chi decide quali cibi arrivano sulla tavola di una famiglia. Nel 1950 David Manning White lo portò nel giornalismo, studiando il redattore di un quotidiano del Midwest che sceglieva quali notizie d'agenzia pubblicare. Il corpus lo legge come una forma di potere nei media, cioè la facoltà di decidere che cosa entra in circolazione, da tenere distinta dal potere dei media, cioè dagli effetti che i media esercitano sul pubblico. Il filtro si sposta quando chi lo esercita non riesce più a certificare ciò che lascia passare. Nell'editoria libraria una parte passa ai lettori, insieme a un pezzo di responsabilità. Un'altra parte passa alle piattaforme, come il feed che fa scoprire titoli che gli editori non vedevano o il motore di ricerca che ridistribuisce la visibilità fra testate e autori. Dove il filtro resta, la soglia sopravvive come paywall. **La domanda che la voce tiene aperta è se la rigidità dei vecchi guardiani protegga la qualità di ciò che circola o il loro diritto a deciderlo.**",
+    revisione: { data: "2026-12-28", pezzi: 6, writings: 0, catene: 0 },
+    related: [
+      { name: "editoria", why: "Il gatekeeping è il potere che l'editoria esercita su ciò che circola, e che perde quando non riesce più a certificarlo." },
+      { name: "potere dei media", why: "Due poteri da tenere distinti: chi decide che cosa circola, e che cosa ciò che circola fa a chi lo riceve." }
+    ],
+    articles: [
+      { title: "Horror Novel ‘Shy Girl’ Canceled Over Suspected A.I. Use", url: "/curated/2026-03-19-alter-shy-girl-ritirato-ai-nyt/", _source: "curated" },
+      { title: "The Steamy, Magical and Now Very Lucrative Romantasy Business", url: "/curated/2026-08-12-miller-muller-romantasy-bloomberg/", _source: "curated" },
+      { title: "The Curious Power of Punctuation", url: "/curated/2026-09-28-menand-punteggiatura-autore-newyorker/", _source: "curated" },
+      { title: "Most major UK news publishers saw Google search visibility fall in 2026", url: "/curated/2026-11-10-tobitt-visibilita-google-editori-uk-pressgazette/", _source: "curated" },
+      { title: "Are AI agents about to take over the internet? What newsrooms can do now", url: "/curated/2026-11-25-adami-agenti-ai-redazioni-reuters/", _source: "curated" },
+      { title: "Vampires Are So Yesterday. Today’s Lust Object May Be a Doorknob.", url: "/curated/2026-12-02-wu-romance-oggetti-senzienti-nyt/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "potere dei media",
+    type: "teoria",
+    geo: { modo: "nessuna", paesi: [] },
+    note: "L'idea che i media agiscano direttamente sul pubblico prese forma negli Stati Uniti fra le due guerre. Gli studi sulla propaganda del primo conflitto mondiale, a partire da Harold Lasswell nel 1927, e il panico attribuito alla trasmissione radiofonica della *Guerra dei mondi* nel 1938 suggerivano un pubblico di individui isolati, raggiunti uno per uno dal messaggio. È la teoria ipodermica, detta anche del proiettile magico: il messaggio viene iniettato e produce l'effetto voluto. L'etichetta è in gran parte una ricostruzione successiva, coniata da chi voleva superarla. Il primo superamento empirico arriva da Paul Lazarsfeld, Bernard Berelson e Hazel Gaudet. Nel 1940 seguirono la campagna presidenziale nella contea di Erie, in Ohio, e nel 1944 ne pubblicarono i risultati in *The People's Choice*. Le intenzioni di voto cambiavano poco per effetto dei media e molto per effetto delle conversazioni con persone di fiducia. Ne nacque il modello del flusso a due stadi, formalizzato da Elihu Katz e Lazarsfeld in *Personal Influence* nel 1955: i messaggi arrivano ai leader d'opinione, che li filtrano e li ritrasmettono a chi li ascolta. Nel 1980, in Francia, Michel de Certeau spostò lo sguardo sul consumo stesso. Nell'*Invenzione del quotidiano* il lettore e lo spettatore fanno qualcosa di ciò che ricevono. Alle strategie di chi produce e distribuisce rispondono con tattiche proprie, e la lettura diventa una forma di bracconaggio nel territorio altrui. Il corpus incontra il concetto soprattutto quando qualcuno lo usa senza nominarlo. Ogni tesi secondo cui gli smartphone rendono gli adolescenti depressi o distratti presuppone un pubblico che riceve il messaggio e ne subisce l'effetto, cioè la vecchia siringa. Lo stesso vale per ogni tesi secondo cui i videogiochi producono effetti devastanti o, all'opposto, straordinari. Le letture raccolte qui misurano spesso un effetto più piccolo di quello annunciato, oppure un effetto che dipende dalla dieta mediatica più che dal singolo formato. Più spesso ancora trovano un'influenza che amplifica disposizioni già presenti nel pubblico. Il ridimensionamento ha però un limite: un effetto modesto sulla media può restare grande su pochi. Il concetto va tenuto distinto dal potere nei media, che riguarda chi decide che cosa entra in circolazione. **La domanda che la voce tiene aperta è perché la tesi dell'effetto diretto torni a ogni nuovo medium, anche quando i dati raccolti sul medium precedente l'hanno già ridimensionata.**",
+    revisione: { data: "2026-12-28", pezzi: 17, writings: 0, catene: 0 },
+    related: [
+      { name: "monocausalità", why: "La tesi dell'effetto diretto è quasi sempre monocausale: un medium, un effetto, un pubblico che lo subisce." },
+      { name: "ecologia dei media", why: "L'ecologia guarda all'ambiente che un medium crea, gli effetti guardano a ciò che un messaggio fa a chi lo riceve." },
+      { name: "disinformazione", why: "Il dibattito sulla disinformazione ripropone la domanda sugli effetti: quanto conta un contenuto falso per chi lo incontra." }
+    ],
+    articles: [
+      { title: "The Believer", url: "/curated/2023-09-11-chotiner-douthat-persuasione-newyorker/", _source: "curated" },
+      { title: "The 'Manosphere' Isn't a Movement. It's a Multibillion-Dollar Grievance Industry", url: "/curated/2026-08-07-klee-manosphere-grift-economy-wired/", _source: "curated" },
+      { title: "My team fed chatbots election lies. Here's what happened.", url: "/curated/2026-08-25-norden-chatbot-election-lies-wapo/", _source: "curated" },
+      { title: "The Original Sin of AI", url: "/curated/2026-09-11-turkle-original-sin-ai-atlantic/", _source: "curated" },
+      { title: "Zuckerberg says the science isn't settled. But the harms of short-form video on the brain are starting to show", url: "/curated/2026-09-18-enders-short-form-video-cognizione-guardian/", _source: "curated" },
+      { title: "The bombarding of childhood", url: "/curated/2026-09-18-kucirkova-hectic-media-bambini-aeon/", _source: "curated" },
+      { title: "Social media exposure and anxiety and depression in young people: A systematic review and meta-analysis of longitudinal and experimental studies", url: "/curated/2026-10-04-peachey-social-ansia-depressione-meta-analisi/", _source: "curated" },
+      { title: "EU probes pro-Kremlin disinformation around French riots", url: "/curated/2026-10-21-dubois-jones-disinformazione-rivolte-francia-ft/", _source: "curated" },
+      { title: "The Kids May Not Be All Right, but They're Getting Better", url: "/curated/2026-11-05-wallace-wells-salute-mentale-adolescenti-nyt/", _source: "curated" },
+      { title: "Grand Theft Auto VI Will Steal Your Heart", url: "/curated/2026-11-18-cole-gta-recensione-nyt/", _source: "curated" },
+      { title: "How much misinformation do people actually see?", url: "/curated/2026-11-24-altay-hitz-prevalenza-disinformazione/", _source: "curated" },
+      { title: "Confident kids, cautious elders: What we get wrong (and right) about who really understands social media algorithms", url: "/curated/2026-11-24-chung-algoritmi-giovani-anziani-niemanlab/", _source: "curated" },
+      { title: "The Year When Parents Stood Up to Big Tech", url: "/curated/2026-12-02-newport-genitori-big-tech-newyorker/", _source: "curated" },
+      { title: "The screen-time theory of teenage mental health needs a rethink", url: "/curated/2026-12-07-economist-teoria-schermi-salute-mentale-adolescenti/", _source: "curated" },
+      { title: "“Grand Theft Auto VI” Is All About Love", url: "/curated/2026-12-08-nguyen-gta-amore-atlantic/", _source: "curated" },
+      { title: "The first big social media ban isn't working", url: "/curated/2026-12-10-newton-divieto-social-australia-platformer/", _source: "curated" },
+      { title: "When Can We Say We Overreacted About Smartphones?", url: "/curated/2026-12-23-wallace-wells-smartphone-reazione-eccessiva-nyt/", _source: "curated" }
     ]
   }
 

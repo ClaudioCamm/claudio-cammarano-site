@@ -216,7 +216,9 @@
     "consulenza aziendale": "Q130286",
     "altre menti": "Q677734",
     "conoscenza tacita": "Q743861",
-    "distruzione creatrice": "Q1570382"
+    "distruzione creatrice": "Q1570382",
+    "dignità del rischio": "Q39086070",
+    "gatekeeping": "Q609087"
   },
   "nessun_qid": {
     "cosmotecnica": "Solo il libro di Yuk Hui ha un elemento: il concetto eredita la geografia dal teorico.",
@@ -278,7 +280,8 @@
     "reader-interest classification": "Nessun elemento: i risultati vicini sono reader-response criticism (Q1479773), che è teoria della ricezione letteraria.",
     "neo-sansimonismo": "Nessun elemento Wikidata; Q632032 è il sansimonismo storico, non il termine di Charbonnier (2025).",
     "frontiera frastagliata": "Nessun candidato per «jagged technological frontier» (cerca.sh, 23/12/2026). Espressione di Dell'Acqua, Mollick et al. (2023).",
-    "rischio modale": "Nessun candidato per «modal account of risk» (cerca.sh, 26/12/2026). Concezione di Duncan Pritchard."
+    "rischio modale": "Nessun candidato per «modal account of risk» (cerca.sh, 26/12/2026). Concezione di Duncan Pritchard.",
+    "potere dei media": "Q980771 riguarda gli effetti su bambini e adolescenti, Q1641315 la sola teoria ipodermica: nessuno dei due copre la voce."
   },
   "da_verificare": {},
   "geo": {

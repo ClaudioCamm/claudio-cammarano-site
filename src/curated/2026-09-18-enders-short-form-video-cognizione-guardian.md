@@ -20,5 +20,5 @@ description: |
 
   Sullo sfondo, un'osservazione di lungo periodo che non consola e non allarma: la specie umana produce con singolare talento il proprio veleno, e in un arco di una o due generazioni anche l'antidoto. Il problema è che quell'arco, alla scala e alla velocità attuali, è troppo lungo.
 tags: [curated, media, cognizione, tecnologia]
-concepts: ["iperattenzione", "paradigma tecnocratico", "dieta mediatica"]
+concepts: ["iperattenzione", "paradigma tecnocratico", "dieta mediatica", "potere dei media"]
 ---

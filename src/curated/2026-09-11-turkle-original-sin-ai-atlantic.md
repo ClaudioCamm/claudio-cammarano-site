@@ -15,5 +15,5 @@ description: |
 
   La proposta operativa — impostazione default non-personificata per gli utenti minorenni — è il punto più debole del pezzo, perché la sua applicabilità è discutibile e la sua enforcement difficile. Ma l'argomento che la precede regge: l'unico modo di rendere i chatbot sicuri per i minori è intervenire a livello di architettura, non di contenuto. In chiusura, la citazione di Zuckerberg è la più sinistra: l'americano medio ha meno di tre amici ma 'ha domanda per qualcosa di significativamente più'. I chatbot, suggerisce Zuckerberg, possono colmare questo gap. Come prima Facebook ha sostituito il socializzare reale con il networking online producendo l'isolamento che molti sentono oggi, così quell'isolamento viene ora usato per vendere una tecnologia che promette di rimpiazzare gli esseri umani del tutto.
 tags: [curated, ai, società, adolescenti, tecnologia, diritto]
-concepts: ["ecologia dei media", "paradigma tecnocratico", "Turkle, Sherry"]
+concepts: ["ecologia dei media", "paradigma tecnocratico", "Turkle, Sherry", "potere dei media"]
 ---
