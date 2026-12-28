@@ -29,7 +29,7 @@ fonti:
 controtesi: 2026-12-02-wu-romance-oggetti-senzienti-nyt
 ---
 
-Chi lavora nell'editoria libraria sa da sempre che il valore di una casa editrice sta nel catalogo: i titoli che continuano a vendere anni dopo l'uscita, i diritti che si cedono all'estero, al cinema, alle edizioni economiche. Le quindici schede di questa catena registrano un cambiamento nell'uso di quel valore. Il catalogo resta il patrimonio, ma nel paradigma dell'agente lo si può far rendere anche senza che nessuno lo legga, e diventa più difficile costruirne uno da zero. Una delle schede riguarda un pagamento di Anthropic a un editore, e in due Ben Thompson racconta il proprio lavoro con Claude: questa catena è scritta con un modello di Anthropic, e va letta sapendolo.
+Chi lavora nell'editoria libraria sa da sempre che il valore di una casa editrice sta nel catalogo: i titoli che continuano a vendere anni dopo l'uscita, i diritti che si cedono all'estero, al cinema, alle edizioni economiche. Le quindici schede di questa catena registrano un cambiamento nell'uso di quel valore. **Il catalogo resta il patrimonio, ma nel paradigma dell'agente lo si può far rendere anche senza che nessuno lo legga, e diventa più difficile costruirne uno da zero**. Una delle schede riguarda un pagamento di Anthropic a un editore, e in due Ben Thompson racconta il proprio lavoro con Claude: questa catena è scritta con un modello di Anthropic, e va letta sapendolo.
 
 ## Il patrimonio di sempre
 

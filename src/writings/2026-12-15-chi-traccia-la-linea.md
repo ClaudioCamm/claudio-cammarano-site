@@ -35,7 +35,7 @@ controtesi: 2026-02-05-giulieri-gs1-web-vocabulary
 
 ## Due modi di classificare
 
-Katharine Mullen, su *Aeon*, ricostruisce la disputa che all'inizio del Novecento oppose Ernst Mach a Max Planck.{% rif "2026-12-11-mullen-mach-planck-realta-aeon" %} Per Mach la fisica descrive soltanto ciò che l'osservatore misura, e gli atomi sono un modello per riassumere l'esperienza; per Planck deve descrivere processi reali, indipendenti da noi, validi anche per gli abitanti di altri pianeti. Secondo Mullen la meccanica quantistica ha riaperto il caso, e la conclusione che ne trae, che la fisica descriva soltanto l'informazione dell'osservatore, è sua e non è condivisa da tutti i fisici. La disputa serve qui come modello delle due famiglie: la classificazione ontologica, che pretende di dire che cosa la cosa è, e quella che dichiara di dipendere da chi conosce.
+Katharine Mullen, su *Aeon*, ricostruisce la disputa che all'inizio del Novecento oppose Ernst Mach a Max Planck.{% rif "2026-12-11-mullen-mach-planck-realta-aeon" %} Per Mach la fisica descrive soltanto ciò che l'osservatore misura, e gli atomi sono un modello per riassumere l'esperienza; per Planck deve descrivere processi reali, indipendenti da noi, validi anche per gli abitanti di altri pianeti. Secondo Mullen la meccanica quantistica ha riaperto il caso, e la conclusione che ne trae, che la fisica descriva soltanto l'informazione dell'osservatore, è sua e non è condivisa da tutti i fisici. La disputa serve qui come modello delle due famiglie: **la classificazione ontologica, che pretende di dire che cosa la cosa è, e quella che dichiara di dipendere da chi conosce**.
 
 {% scheda "2026-12-11-mullen-mach-planck-realta-aeon" %}
 

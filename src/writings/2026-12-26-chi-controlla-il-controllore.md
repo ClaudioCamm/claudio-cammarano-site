@@ -27,7 +27,7 @@ controtesi: 2026-12-16-mundie-burt-solo-ai-governa-ai-foreign-affairs
 
 Questa catena va letta con una dichiarazione davanti, più pesante del solito. Anthropic compare in cinque delle dodici schede: i ricercatori di METR hanno lavorato dentro l'azienda, le congetture esaminate da Binder sono sue, un suo ricercatore ha certificato con Claude la dimostrazione da cui parte Golub, e le restrizioni contestate su *Scientific American* e lette da Wang come strategia competitiva sono anche sue. La catena, poi, è scritta con Claude, cioè con uno dei sistemi di cui si chiede chi li controlli. A pesarla e a risponderne è chi la firma; la domanda che pone vale anche per il modo in cui è stata scritta.
 
-[La sicurezza che non dipende dal carattere](/writings/2026-12-07-la-sicurezza-che-non-dipende-dal-carattere/) cercava la sicurezza nella struttura dei sistemi, e [Verificato e illeggibile](/writings/2026-11-27-verificato-e-illeggibile/) nei modi di certificare un risultato che nessuno capisce. Keles, Göbel e il caso EIM1 stavano già lì. Questa catena prende la domanda che entrambe lasciavano aperta: chi verifica il sistema che verifica, e da dove.
+[La sicurezza che non dipende dal carattere](/writings/2026-12-07-la-sicurezza-che-non-dipende-dal-carattere/) cercava la sicurezza nella struttura dei sistemi, e [Verificato e illeggibile](/writings/2026-11-27-verificato-e-illeggibile/) nei modi di certificare un risultato che nessuno capisce. Keles, Göbel e il caso EIM1 stavano già lì. Questa catena prende la domanda che entrambe lasciavano aperta: chi verifica il sistema che verifica, e da dove. La tesi di questa catena è che **un controllo vale quanto il punto d'appoggio che resta fuori dal sistema controllato**.
 
 ## Dall'interno
 

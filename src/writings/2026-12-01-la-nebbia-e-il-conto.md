@@ -28,7 +28,7 @@ fonti:
 controtesi: 2026-06-15-times-nord-stream-diver
 ---
 
-Clausewitz scriveva che in guerra gran parte delle cose su cui si fonda l'azione resta avvolta in una nebbia. Le quattordici schede di questa catena guardano a una nebbia che esce dal campo di battaglia e arriva a chi legge: non si sa quanti siano i morti, chi abbia colpito che cosa, se una categoria morale regga ancora. Non è un effetto collaterale, perché qualcuno ne trae vantaggio. E c'è chi lavora per diradarla, con risultati che dipendono meno dal coraggio dei singoli che dalle condizioni in cui lavorano.
+Clausewitz scriveva che in guerra gran parte delle cose su cui si fonda l'azione resta avvolta in una nebbia. Le quattordici schede di questa catena guardano a una nebbia che esce dal campo di battaglia e arriva a chi legge: non si sa quanti siano i morti, chi abbia colpito che cosa, se una categoria morale regga ancora. **Non è un effetto collaterale, perché qualcuno ne trae vantaggio**. E c'è chi lavora per diradarla, con risultati che dipendono meno dal coraggio dei singoli che dalle condizioni in cui lavorano.
 
 ## La nebbia come condizione
 

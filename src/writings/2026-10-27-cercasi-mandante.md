@@ -31,7 +31,7 @@ Il 19 ottobre 2026 gruppi di ragazzi saccheggiano i negozi del centro di Milano.
 
 ## Le spiegazioni dei governi
 
-Laura Laportella, su *Geopolitica delle Narrazioni*, mette in fila le risposte: l'immigrazione e l'Islam per Trump, una «mano straniera» per Edi Rama, la guerra ibrida per Crosetto.{% rif "2026-10-21-laportella-cercasi-mandante-substack" %} Nelle piazze, intanto, si chiedevano altre cose: le condizioni delle scuole in Francia, la casa in Spagna e Portogallo, gli affitti per gli studenti, il gasolio e il prezzo dell'olio in Italia. La sua tesi è che attribuire le proteste a un mandante esterno sposti la responsabilità da chi governa, e che la domanda su chi c'è dietro finisca per cancellare quella sul perché si protesta.
+Laura Laportella, su *Geopolitica delle Narrazioni*, mette in fila le risposte: l'immigrazione e l'Islam per Trump, una «mano straniera» per Edi Rama, la guerra ibrida per Crosetto.{% rif "2026-10-21-laportella-cercasi-mandante-substack" %} Nelle piazze, intanto, si chiedevano altre cose: le condizioni delle scuole in Francia, la casa in Spagna e Portogallo, gli affitti per gli studenti, il gasolio e il prezzo dell'olio in Italia. La sua tesi è che **attribuire le proteste a un mandante esterno sposti la responsabilità da chi governa, e che la domanda su chi c'è dietro finisca per cancellare quella sul perché si protesta**.
 
 {% scheda "2026-10-21-laportella-cercasi-mandante-substack" %}
 

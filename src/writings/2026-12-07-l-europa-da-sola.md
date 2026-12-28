@@ -32,7 +32,7 @@ fonti:
 controtesi: 2026-11-26-rahman-europa-elezioni-foreignaffairs
 ---
 
-Per ottant'anni l'Europa ha potuto rimandare alcune scelte perché qualcun altro le faceva per lei. Le diciotto schede di questa catena registrano il momento in cui quel qualcuno si ritira, e mostrano un continente costretto a decidere da chi dipendere, mentre gli elettori di alcuni dei suoi paesi più grandi si preparano a scegliere governi che non vogliono decidere insieme.
+Per ottant'anni l'Europa ha potuto rimandare alcune scelte perché qualcun altro le faceva per lei. Le diciotto schede di questa catena registrano il momento in cui quel qualcuno si ritira, e mostrano **un continente costretto a decidere da chi dipendere**, mentre gli elettori di alcuni dei suoi paesi più grandi si preparano a scegliere governi che non vogliono decidere insieme.
 
 ## L'alleato che si ritira
 

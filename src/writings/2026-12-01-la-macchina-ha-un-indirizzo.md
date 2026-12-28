@@ -29,7 +29,7 @@ fonti:
 controtesi: 2026-11-12-rose-data-center-falun-guardian
 ---
 
-Un modello linguistico si usa da un'applicazione e sembra non stare da nessuna parte. Le quindici schede di questa catena lo riportano a terra: a una fabbrica di chip, a una rete elettrica, a un prestito, a un referendum locale, a un comune filippino che ha saputo dai giornali che cosa gli sarebbe stato costruito accanto. Ogni scarsità dell'AI ha un indirizzo, e chi controlla gli indirizzi fa politica. Due schede riguardano i conti e la quotazione di Anthropic, e questa catena è scritta con un modello di Anthropic.
+Un modello linguistico si usa da un'applicazione e sembra non stare da nessuna parte. Le quindici schede di questa catena lo riportano a terra: a una fabbrica di chip, a una rete elettrica, a un prestito, a un referendum locale, a un comune filippino che ha saputo dai giornali che cosa gli sarebbe stato costruito accanto. **Ogni scarsità dell'AI ha un indirizzo, e chi controlla gli indirizzi fa politica**. Due schede riguardano i conti e la quotazione di Anthropic, e questa catena è scritta con un modello di Anthropic.
 
 ## I componenti
 

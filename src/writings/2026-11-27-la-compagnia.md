@@ -28,7 +28,7 @@ fonti:
 controtesi: 2026-11-24-thompson-eccezione-individuale-stratechery
 ---
 
-Nel mese di novembre due fatti hanno occupato le pagine economiche quasi negli stessi giorni: la caduta e il ritorno di Jensen Huang alla guida di Nvidia, e la quotazione di Anthropic. Le quattordici schede che seguono li leggono insieme, e li leggono attraverso un precedente che William Dalrymple propone da anni, la Compagnia britannica delle Indie Orientali. Metà della catena riguarda Anthropic, e la catena è scritta con un modello di Anthropic: chi legge ne tenga conto, anche dove il giudizio sembra favorevole o severo.
+Nel mese di novembre due fatti hanno occupato le pagine economiche quasi negli stessi giorni: la caduta e il ritorno di Jensen Huang alla guida di Nvidia, e la quotazione di Anthropic. Le quattordici schede che seguono li leggono insieme, e li leggono attraverso un precedente che William Dalrymple propone da anni, la Compagnia britannica delle Indie Orientali. Metà della catena riguarda Anthropic, e la catena è scritta con un modello di Anthropic: chi legge ne tenga conto, anche dove il giudizio sembra favorevole o severo. La tesi di questa catena è che **un'impresa che diventa indispensabile prende in prestito dallo Stato ciò che le serve, la protezione, il salvataggio, una politica estera, senza prenderne la responsabilità verso il pubblico**.
 
 ## Lo Stato travestito da mercante
 

@@ -26,7 +26,7 @@ fonti:
 controtesi: 2023-09-11-chotiner-douthat-persuasione-newyorker
 ---
 
-Il discorso pubblico sull'informazione ruota da dieci anni intorno al falso: le notizie inventate, i bot, i deepfake. Le dodici schede di questa catena mostrano che il falso, misurato con cura, è raro, e che l'inganno passa sempre più spesso per materiale vero: una clip autentica tagliata, un segnale che non distingue, una risposta che asseconda, una previsione esatta di un'opinione che nessuno ha. Una delle schede riguarda il modo in cui le aziende di AI misurano la compiacenza dei propri modelli, e cita Anthropic: questa catena è scritta con un modello di Anthropic.
+Il discorso pubblico sull'informazione ruota da dieci anni intorno al falso: le notizie inventate, i bot, i deepfake. Le dodici schede di questa catena mostrano che **il falso, misurato con cura, è raro, e che l'inganno passa sempre più spesso per materiale vero**: una clip autentica tagliata, un segnale che non distingue, una risposta che asseconda, una previsione esatta di un'opinione che nessuno ha. Una delle schede riguarda il modo in cui le aziende di AI misurano la compiacenza dei propri modelli, e cita Anthropic: questa catena è scritta con un modello di Anthropic.
 
 ## Il falso è raro
 

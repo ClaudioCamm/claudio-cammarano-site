@@ -50,7 +50,7 @@ Il pericolo che indica è il più preciso della catena: una biblioteca immensa d
 
 ## Come si certifica
 
-Clara Moskowitz, su *Scientific American*, ricostruisce come la comunità abbia certificato la prova di Riemann il giorno dopo.{% rif "2026-11-20-moskowitz-riemann-verificata-sciam" %} Il primo controllo, ricordato da Kevin Buzzard, è chiedersi se l'enunciato scritto nel codice corrisponda davvero al teorema. Il secondo è che il codice compili anche sulle macchine di altri, con i soli tre assiomi standard. Il terzo, il *comparator run*, controlla che il codice non ridefinisca i simboli dell'enunciato e che compili con più kernel indipendenti, per escludere che sfrutti un errore ancora ignoto di quello ufficiale. La scheda chiude con la frase che questa catena tiene: la certificazione riguarda la correttezza della prova, e non dice nulla su quanto la si capisca.
+Clara Moskowitz, su *Scientific American*, ricostruisce come la comunità abbia certificato la prova di Riemann il giorno dopo.{% rif "2026-11-20-moskowitz-riemann-verificata-sciam" %} Il primo controllo, ricordato da Kevin Buzzard, è chiedersi se l'enunciato scritto nel codice corrisponda davvero al teorema. Il secondo è che il codice compili anche sulle macchine di altri, con i soli tre assiomi standard. Il terzo, il *comparator run*, controlla che il codice non ridefinisca i simboli dell'enunciato e che compili con più kernel indipendenti, per escludere che sfrutti un errore ancora ignoto di quello ufficiale. La scheda chiude con la frase che questa catena tiene: **la certificazione riguarda la correttezza della prova, e non dice nulla su quanto la si capisca**.
 
 {% scheda "2026-11-20-moskowitz-riemann-verificata-sciam" %}
 

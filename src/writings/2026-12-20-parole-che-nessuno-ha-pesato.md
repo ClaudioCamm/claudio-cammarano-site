@@ -25,7 +25,7 @@ fonti:
 controtesi: 2026-12-13-ronacher-linguaggio-per-nessuno
 ---
 
-Questa catena è costruita in gran parte con schede già pubblicate in altre catene, e lo dice subito: lo *sloppeur* di Eckert stava in [Il vero che inganna](/writings/2026-12-01-il-vero-che-inganna/), il caso Pangram in [Mostrare il lavoro](/writings/2026-12-07-mostrare-il-lavoro/), Goedecke e Orosz in [La mente che si scarica](/writings/2026-09-28-la-mente-che-si-scarica/). Lì servivano a parlare di inganno, di redazioni, di pensiero delegato. Qui servono a una domanda sola, che le tre catene sfioravano: chi risponde delle parole. E va detto prima di cominciare che questa catena è scritta con un modello linguistico, cioè con lo strumento di cui parla, e che a pesarne le parole e a risponderne è chi la firma.
+Questa catena è costruita in gran parte con schede già pubblicate in altre catene, e lo dice subito: lo *sloppeur* di Eckert stava in [Il vero che inganna](/writings/2026-12-01-il-vero-che-inganna/), il caso Pangram in [Mostrare il lavoro](/writings/2026-12-07-mostrare-il-lavoro/), Goedecke e Orosz in [La mente che si scarica](/writings/2026-09-28-la-mente-che-si-scarica/). Lì servivano a parlare di inganno, di redazioni, di pensiero delegato. Qui servono a una domanda sola, che le tre catene sfioravano: chi risponde delle parole. E va detto prima di cominciare che questa catena è scritta con un modello linguistico, cioè con lo strumento di cui parla, e che a pesarne le parole e a risponderne è chi la firma. La tesi di questa catena è che **un testo vale perché qualcuno l'ha pesato e ne risponde**: la fatica di scriverlo è il segnale che qualcuno ha ritenuto che valesse la pena dirlo, e la firma è l'impegno a risponderne.
 
 ## Chi risponde
 

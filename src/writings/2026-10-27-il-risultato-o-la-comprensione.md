@@ -30,7 +30,7 @@ Hannah Fry ha fatto il dottorato sulle equazioni di Navier-Stokes, e nell'ottobr
 
 {% scheda "2026-10-14-fry-openai-crisi-matematica-newscientist" %}
 
-Fry paragona la crisi dei matematici a quella di Lee Sedol dopo AlphaGo: se una macchina chiude i problemi senza produrre comprensione, la ricerca deve ridire a che cosa servono i problemi aperti. Il suo giudizio su OpenAI, «conquest over stewardship», va letto come quello di una parte, e le dimostrazioni, lo lascia intendere lei stessa, non sono ancora state verificate. La domanda però resta in piedi a prescindere, e questa catena la porta fuori dalla matematica: che cosa resta da fare a chi riceve un risultato che non ha prodotto, e che cosa succede se nessuno lo fa.
+Fry paragona la crisi dei matematici a quella di Lee Sedol dopo AlphaGo: se una macchina chiude i problemi senza produrre comprensione, la ricerca deve ridire a che cosa servono i problemi aperti. Il suo giudizio su OpenAI, «conquest over stewardship», va letto come quello di una parte, e le dimostrazioni, lo lascia intendere lei stessa, non sono ancora state verificate. La domanda però resta in piedi a prescindere, e questa catena la porta fuori dalla matematica: che cosa resta da fare a chi riceve un risultato che non ha prodotto, e che cosa succede se nessuno lo fa. La tesi di questa catena è che **quando una macchina produce il risultato, il bene scarso diventa la comprensione di chi deve giudicarlo**, e che un risultato senza comprensione si verifica male, si confonde con il vero e alla fine torna nei dati da cui la macchina stessa impara.
 
 ## La scala costruita da altri
 

@@ -27,7 +27,7 @@ fonti:
 controtesi: 2026-12-01-kahn-redazioni-ai-native-reuters
 ---
 
-[Chi sta in mezzo](/writings/2026-11-27-chi-sta-in-mezzo/) guardava al passaggio fra il lettore e la fonte dal lato dell'intermediario, il motore che risponde e la piattaforma che decide chi entra. Le tredici schede di questa catena lo guardano dal lato della redazione, e chiedono che cosa possa fare un giornale quando un modello scrive gratis testi che gli somigliano. Le risposte convergono su un verbo: mostrare. Due schede citano Anthropic, i cui agenti lavorano in una delle redazioni descritte e i cui modelli sono stati per settimane irraggiungibili, e questa catena è scritta con un modello di Anthropic.
+[Chi sta in mezzo](/writings/2026-11-27-chi-sta-in-mezzo/) guardava al passaggio fra il lettore e la fonte dal lato dell'intermediario, il motore che risponde e la piattaforma che decide chi entra. Le tredici schede di questa catena lo guardano dal lato della redazione, e chiedono che cosa possa fare un giornale quando un modello scrive gratis testi che gli somigliano. **Le risposte convergono su un verbo: mostrare**. Due schede citano Anthropic, i cui agenti lavorano in una delle redazioni descritte e i cui modelli sono stati per settimane irraggiungibili, e questa catena è scritta con un modello di Anthropic.
 
 ## Il lavoro che si vede
 

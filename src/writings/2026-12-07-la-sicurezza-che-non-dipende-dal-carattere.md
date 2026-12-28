@@ -33,7 +33,7 @@ controtesi: 2026-11-19-ap-guasti-tecnologici-patch
 
 Questa catena va letta con una dichiarazione davanti. Anthropic è al centro di otto delle diciassette schede: un suo modello non pubblico ha trovato un attacco teorico alla crittografia a reticoli, Dario Amodei è citato da Ben Thompson e da Dwarkesh Patel, Matthew Botvinick vi lavora come ricercatore, un suo sistema ha confutato l'ipotesi del tempo esponenziale, l'azienda ha segnalato con OpenAI le debolezze crittografiche alla NSA e ha appena limitato la ricerca sul pretraining dei propri modelli pubblici, mentre il suo amministratore delegato ne raccontava il rischio in televisione. E la catena è scritta con un modello di Anthropic. Chi legge pesi i giudizi sapendolo, in un senso e nell'altro.
 
-La domanda è dove stia la sicurezza da quando i modelli trovano le falle più in fretta di quanto le persone sappiano correggerle. Le schede rispondono distinguendo tre garanzie: il carattere del modello, la struttura del sistema, la prova pubblica.
+La domanda è dove stia la sicurezza da quando i modelli trovano le falle più in fretta di quanto le persone sappiano correggerle. Le schede rispondono distinguendo tre garanzie: il carattere del modello, la struttura del sistema, la prova pubblica. La tesi di questa catena è che **la sicurezza regge quando è strutturale, e cede quando si affida al buon carattere del modello o alla buona fede di chi lo controlla**.
 
 ## La falla trovata dalla macchina
 

@@ -26,7 +26,7 @@ fonti:
 controtesi: 2026-11-05-nguyen-ragazzi-lettura-protagonisti-atlantic
 ---
 
-Il mercato del libro discute da anni di quanto si legga. Le dodici schede di questa catena spostano la domanda su chi decida che cosa arriva al lettore, in un momento in cui l'offerta cresce più in fretta dei lettori e una parte di quella crescita la scrive una macchina. Rispondono con una figura che il mestiere conosce bene e che il discorso pubblico tende a dimenticare: chi seleziona.
+Il mercato del libro discute da anni di quanto si legga. Le dodici schede di questa catena spostano la domanda su chi decida che cosa arriva al lettore, in un momento in cui l'offerta cresce più in fretta dei lettori e una parte di quella crescita la scrive una macchina. **Rispondono con una figura che il mestiere conosce bene e che il discorso pubblico tende a dimenticare: chi seleziona**.
 
 ## Il lettore che c'è
 

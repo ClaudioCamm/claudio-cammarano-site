@@ -26,7 +26,7 @@ fonti:
 controtesi: 2026-01-01-dube-xu-email-marketing-llm-qme
 ---
 
-[Il prezzo di chi compra anche altro](/writings/2026-11-12-il-prezzo-di-chi-compra-anche-altro/) guardava al prezzo di Borsa dell'intelligenza artificiale e a chi lo forma. Questa catena guarda al prezzo d'uso, quello che un'impresa paga per ogni token, e alla domanda che ne discende: se l'AI costa sempre meno, perché non la si usa sempre di più? Le dodici schede rispondono, in modi diversi, che fra il prezzo e l'uso c'è un gradino, e che a salirlo è l'organizzazione. Due schede vengono da Anthropic o ne riportano i conti, e questa catena è scritta con un modello di Anthropic.
+[Il prezzo di chi compra anche altro](/writings/2026-11-12-il-prezzo-di-chi-compra-anche-altro/) guardava al prezzo di Borsa dell'intelligenza artificiale e a chi lo forma. Questa catena guarda al prezzo d'uso, quello che un'impresa paga per ogni token, e alla domanda che ne discende: se l'AI costa sempre meno, perché non la si usa sempre di più? Le dodici schede rispondono, in modi diversi, che **fra il prezzo e l'uso c'è un gradino, e che a salirlo è l'organizzazione**. Due schede vengono da Anthropic o ne riportano i conti, e questa catena è scritta con un modello di Anthropic.
 
 ## Il prezzo e il gradino
 

@@ -36,7 +36,7 @@ fonti:
 controtesi: 2026-11-10-tobitt-visibilita-google-editori-uk-pressgazette
 ---
 
-La prima parte di questa serie, a fine settembre, seguiva il collegamento ipertestuale da Locke alle risposte generate e concludeva che per le testate la via d'uscita fosse istituzionale, fatta di fiducia e di regole più che di traffico. Le schede arrivate da allora spostano lo sguardo dal link a chi sta in mezzo fra il lettore e la fonte: il motore che risponde, la piattaforma che decide chi entra, l'organismo che vende licenze. Sono diciannove, e insieme descrivono un intermediario che sceglie, trattiene e fa pagare. Uno degli autori dichiara un legame con Anthropic, e questa catena è scritta con un modello di Anthropic.
+La prima parte di questa serie, a fine settembre, seguiva il collegamento ipertestuale da Locke alle risposte generate e concludeva che per le testate la via d'uscita fosse istituzionale, fatta di fiducia e di regole più che di traffico. Le schede arrivate da allora spostano lo sguardo dal link a chi sta in mezzo fra il lettore e la fonte: il motore che risponde, la piattaforma che decide chi entra, l'organismo che vende licenze. Sono diciannove, e insieme descrivono **un intermediario che sceglie, trattiene e fa pagare**. Uno degli autori dichiara un legame con Anthropic, e questa catena è scritta con un modello di Anthropic.
 
 ## L'intermediario che sceglie
 

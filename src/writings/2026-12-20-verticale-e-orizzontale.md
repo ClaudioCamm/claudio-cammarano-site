@@ -26,7 +26,7 @@ fonti:
 controtesi: 2026-10-01-rosin-lee-il-token-della-scuola-atlantic
 ---
 
-Il discorso pubblico sulla scuola e l'intelligenza artificiale oscilla fra due slogan: non serve più imparare, perché la macchina sa già tutto, oppure bisogna imparare a usare la macchina. Le dodici schede di questa catena suggeriscono una terza strada. L'apprendimento che regge ha due movimenti, uno verticale, dentro una disciplina, e uno orizzontale, fra discipline e sistemi diversi, e la macchina cambia il peso dell'uno e dell'altro senza abolirli. Una scheda viene da Anthropic, che presenta un proprio prodotto, e questa catena è scritta con un modello di Anthropic.
+Il discorso pubblico sulla scuola e l'intelligenza artificiale oscilla fra due slogan: non serve più imparare, perché la macchina sa già tutto, oppure bisogna imparare a usare la macchina. Le dodici schede di questa catena suggeriscono una terza strada. **L'apprendimento che regge ha due movimenti, uno verticale, dentro una disciplina, e uno orizzontale, fra discipline e sistemi diversi, e la macchina cambia il peso dell'uno e dell'altro senza abolirli**. Una scheda viene da Anthropic, che presenta un proprio prodotto, e questa catena è scritta con un modello di Anthropic.
 
 ## Il movimento verticale
 
