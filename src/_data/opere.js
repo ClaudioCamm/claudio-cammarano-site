@@ -5,7 +5,8 @@
 // niente Curated, feed, catene, carta. Peso 0 nella Geometria.
 //
 // Campi
-// - tipo: "opera" (arti visive, performance) | "musica"
+// - tipo: "opera" (arti visive, performance) | "musica" | "film" | "fumetto"
+//   (film e fumetti come le opere: link obbligatorio, immagine facoltativa)
 // - edizione: riga sotto l'autore («Padiglione…, Venezia, 2026», «Album · 2024»)
 // - data: giorno dell'assegnazione (ENTIA, regola 6: il criterio è datato)
 // - funzione: una delle sei di ENTIA (slug di entia.funzioni)
@@ -447,5 +448,227 @@ module.exports = [
     link: {"url":"https://winterguests.com/productions/antigone","label":"Scheda di winter guests"},
     video: {"url":"https://vimeo.com/1108470045","label":"Teaser ufficiale"},
     immagine: { stampa: { file: "oyen-antigone.jpg", autore: "Mats Bäcker", concessione: "Athens Epidaurus Festival", via: "press kit", data: "2026-12-29", fonte: "https://www.aefestival.gr/en/antigone" }, fuoco: "50% 0%" }
+  },
+  {
+    id: "miyazaki-nausicaa",
+    tipo: "film",
+    titolo: "Nausicaä della Valle del vento",
+    autore: "Hayao Miyazaki",
+    edizione: "Film · Topcraft · 1984",
+    data: "2026-12-29",
+    funzione: "strumento-concettuale",
+    succede: "Mille anni dopo i Sette giorni di fuoco, una giungla tossica piena di insetti giganti avanza sulle terre degli uomini. Un impero vuole bruciarla con un’arma antica; Nausicaä scopre che le sue piante, sottoterra, depurano il suolo.",
+    voci: [
+      { nome: "iperoggetti",
+        modo: "interpretazione",
+        aggiunge: "Gli uomini vedono della giungla solo la superficie e la chiamano veleno; quello che fa davvero, depurare, avviene sottoterra e su scale di secoli. Un iperoggetto è proprio questo: reale, e mai visibile tutto insieme." }
+    ],
+    link: {"url":"https://www.ghibli.jp/works/nausicaa/","label":"Scheda di Studio Ghibli"},
+    immagine: null
+  },
+  {
+    id: "miyazaki-principessa-mononoke",
+    tipo: "film",
+    titolo: "Principessa Mononoke",
+    autore: "Hayao Miyazaki",
+    edizione: "Film · Studio Ghibli · 1997",
+    data: "2026-12-29",
+    funzione: "strumento-concettuale",
+    succede: "Giappone, periodo Muromachi. Irontown abbatte la foresta per fondere il ferro; ex prostitute alimentano le fornaci, malati di lebbra fabbricano fucili. Lady Eboshi, che li ha accolti, vuole la testa dello Spirito della Foresta.",
+    voci: [
+      { nome: "paradigma tecnocratico",
+        modo: "interpretazione",
+        aggiunge: "Il ferro, i fucili e la foresta da abbattere sono il paradigma che misura tutto con l’efficienza. Ma il film non ha un cattivo netto: Eboshi distrugge e insieme protegge." },
+      { nome: "transizione giusta",
+        modo: "uso",
+        aggiunge: "La voce chiede riconoscimento per chi lavora nell’industria da trasformare. A Irontown il lavoro che distrugge la foresta è anche il solo che ha dato dignità a chi ne era escluso.",
+        dubbio: "Si può chiedere a chi ha trovato in fonderia l’unica dignità possibile di fermare la fonderia?" }
+    ],
+    link: {"url":"https://www.ghibli.jp/works/mononoke/","label":"Scheda di Studio Ghibli"},
+    immagine: null
+  },
+  {
+    id: "miyazaki-la-citta-incantata",
+    tipo: "film",
+    titolo: "La città incantata",
+    autore: "Hayao Miyazaki",
+    edizione: "Film · Studio Ghibli · 2001",
+    data: "2026-12-29",
+    funzione: "strumento-concettuale",
+    succede: "Chihiro, dieci anni, attraversa una galleria con i genitori. Loro mangiano e diventano maiali; lei, per salvarli, chiede lavoro nei bagni termali della strega Yubaba, che le prende il nome e la chiama Sen.",
+    voci: [
+      { nome: "bolla speculativa",
+        modo: "interpretazione",
+        aggiunge: "Miyazaki ha legato i genitori trasformati in maiali all’avidità della bolla giapponese degli anni Ottanta. Il film esce nel 2001, dieci anni dopo lo scoppio: la bolla vista da chi ne guarda le rovine." },
+      { nome: "lavoro invisibile",
+        modo: "uso",
+        aggiunge: "I bagni funzionano grazie a chi nessuno vede: lavoranti senza nome, una bambina che per esistere deve chiedere un impiego. Il lavoro invisibile comincia quando ti tolgono il nome." }
+    ],
+    link: {"url":"https://www.ghibli.jp/works/chihiro/","label":"Scheda di Studio Ghibli"},
+    immagine: null
+  },
+  {
+    id: "miyazaki-castello-errante-howl",
+    tipo: "film",
+    titolo: "Il castello errante di Howl",
+    autore: "Hayao Miyazaki",
+    edizione: "Film · Studio Ghibli · 2004",
+    data: "2026-12-29",
+    funzione: "strumento-concettuale",
+    succede: "Sophie, giovane cappellaia, viene trasformata in vecchia da una strega e finisce nel castello che cammina del mago Howl. Il regno è in guerra con quello vicino; Howl rifiuta di combattere per il re.",
+    voci: [
+      { nome: "guerra giusta",
+        modo: "uso",
+        aggiunge: "La tradizione chiede quando una guerra è giusta e come va combattuta. Il film, nato dalla rabbia di Miyazaki per l’invasione dell’Iraq, non fa la domanda: la guerra non ha una causa, e l’unico gesto giusto è rifiutarla." }
+    ],
+    link: {"url":"https://www.ghibli.jp/works/howl/","label":"Scheda di Studio Ghibli"},
+    immagine: null
+  },
+  {
+    id: "miyazaki-si-alza-il-vento",
+    tipo: "film",
+    titolo: "Si alza il vento",
+    autore: "Hayao Miyazaki",
+    edizione: "Film · Studio Ghibli · 2013",
+    data: "2026-12-29",
+    funzione: "strumento-concettuale",
+    succede: "La vita romanzata di Jiro Horikoshi, l’ingegnere della Mitsubishi che progettò il caccia Zero: i sogni di volo con l’italiano Caproni, i progetti che falliscono. Alla fine, nel 1945, rimpiange che i suoi aerei siano finiti in guerra.",
+    voci: [
+      { nome: "dual use",
+        modo: "interpretazione",
+        aggiunge: "Un uomo che vuole solo costruire aerei belli, e uno Stato che li usa per la guerra. Miyazaki, pacifista, dice di amare quegli aerei: il film non risolve il conflitto, lo mette in scena dall’interno di chi progetta.",
+        dubbio: "In Corea il film è stato criticato perché molti Zero furono assemblati con lavoro forzato coreano. La bellezza del progetto può stare fuori dalla storia di come è stato costruito?" }
+    ],
+    link: {"url":"https://www.ghibli.jp/works/kazetachinu/","label":"Scheda di Studio Ghibli"},
+    immagine: null
+  },
+  {
+    id: "miyazaki-il-ragazzo-e-l-airone",
+    tipo: "film",
+    titolo: "Il ragazzo e l’airone",
+    autore: "Hayao Miyazaki",
+    edizione: "Film · Studio Ghibli · 2023",
+    data: "2026-12-29",
+    funzione: "strumento-concettuale",
+    succede: "Mahito, che ha perso la madre in un incendio durante la guerra, segue un airone parlante in una torre. Dentro c’è un mondo che un vecchio prozio tiene in equilibrio con blocchi di pietra; il vecchio gli chiede di succedergli, e Mahito rifiuta.",
+    voci: [
+      { nome: "successione aziendale",
+        modo: "uso",
+        aggiunge: "Un fondatore che regge da solo un mondo costruito a mano, e un erede che non lo vuole. Molte recensioni l’hanno letto come il congedo di Miyazaki: la successione di uno studio creativo raccontata come fiaba." },
+      { nome: "rischio della persona chiave",
+        modo: "fonte",
+        succede: "Il film era stato annunciato come l’ultimo di Miyazaki, che aveva già detto addio nel 2013. Lo Studio Ghibli lo fece uscire senza trailer né immagini, con un solo poster; vinse l’Oscar per l’animazione nel 2024.",
+        aggiunge: "Dieci anni dopo il primo ritiro, il valore dello studio dipende ancora dall’uomo che l’ha fondato. Il film che parla di successione è anche il documento di una successione che non c’è." }
+    ],
+    link: {"url":"https://www.ghibli.jp/works/kimitachi/","label":"Scheda di Studio Ghibli"},
+    immagine: null
+  },
+  {
+    id: "pratt-le-celtiche",
+    tipo: "fumetto",
+    titolo: "Le Celtiche",
+    autore: "Hugo Pratt",
+    edizione: "Fumetto · Corto Maltese · in volume nel 1980",
+    data: "2026-12-29",
+    funzione: "strumento-concettuale",
+    succede: "Irlanda, ottobre 1917. Corto aiuta il Sinn Féin contro gli inglesi e fa saltare il castello di Dublino con Moira «Banshee» O’Danann. Dentro scopre che il martire della causa era il vero traditore; Sean Finnucan vuole che resti un segreto.",
+    voci: [
+      { nome: "guerra asimmetrica",
+        modo: "interpretazione",
+        aggiunge: "Una manciata di rivoluzionari contro un impero, con la nitroglicerina al posto di un esercito. Pratt racconta la guerra del più debole dal di dentro, e senza farne un’epica." },
+      { nome: "propaganda",
+        modo: "uso",
+        aggiunge: "La verità sul traditore resta nascosta perché la causa ha bisogno del suo martire. La voce guarda il canale; qui il canale è il silenzio di chi sa." }
+    ],
+    link: {"url":"https://www.cong-pratt.com/libro/le-celtiche/","label":"Scheda di Cong"},
+    immagine: null
+  },
+  {
+    id: "pratt-le-etiopiche",
+    tipo: "fumetto",
+    titolo: "Le Etiopiche",
+    autore: "Hugo Pratt",
+    edizione: "Fumetto · Corto Maltese · in volume nel 1979",
+    data: "2026-12-29",
+    funzione: "strumento-concettuale",
+    succede: "Yemen, Somalia, Etiopia, 1918. Corto incontra Cush, guerriero dancalo e musulmano devoto che lo rimprovera da infedele. In Somalia si trovano fra un comandante inglese razzista e i dervisci del capo che gli inglesi chiamavano «Mad Mullah».",
+    voci: [
+      { nome: "idea di Occidente",
+        modo: "interpretazione",
+        aggiunge: "La voce dice che «Occidente» è anche una graduatoria. Qui la graduatoria ha un forte, un comandante razzista e un nome di comodo per il nemico; e un amico musulmano che giudica l’europeo, non il contrario." }
+    ],
+    link: {"url":"https://www.cong-pratt.com/en/?p=22718","label":"Scheda di Cong"},
+    immagine: null
+  },
+  {
+    id: "pratt-la-casa-dorata-di-samarcanda",
+    tipo: "fumetto",
+    titolo: "La casa dorata di Samarcanda",
+    autore: "Hugo Pratt",
+    edizione: "Fumetto · Corto Maltese · 1980",
+    data: "2026-12-29",
+    funzione: "strumento-concettuale",
+    succede: "Dalla Turchia all’Asia centrale, 1921–1922: Corto cerca Rasputin prigioniero. Nazionalisti armeni lo scambiano per un altro e lo attaccano per vendicare il genocidio; con lui c’è Sevan, undici anni, orfano. Enver Pascià muore nella sua fortezza.",
+    voci: [
+      { nome: "memoria storica",
+        modo: "interpretazione",
+        aggiunge: "Pochi anni dopo il genocidio armeno, la memoria non è ancora storia: è vendetta, e un bambino orfano che viaggia con Corto. Pratt mostra il punto in cui il passato non è passato." }
+    ],
+    link: {"url":"https://www.cong-pratt.com/en/?p=22822","label":"Scheda di Cong"},
+    immagine: null
+  },
+  {
+    id: "miyazaki-porco-rosso",
+    tipo: "film",
+    titolo: "Porco Rosso",
+    autore: "Hayao Miyazaki",
+    edizione: "Film · Studio Ghibli · 1992",
+    data: "2026-12-29",
+    funzione: "strumento-concettuale",
+    succede: "Adriatico, 1929. Marco Pagot, asso italiano della Grande guerra, è diventato un maiale e vive da cacciatore di taglie contro i pirati dell’aria. In Italia comanda il fascismo, la polizia segreta lo cerca; a Milano è Fio a ricostruirgli l’aereo.",
+    voci: [
+      { nome: "memoria storica",
+        modo: "uso",
+        succede: "Per gli ottant’anni della Liberazione, il 25 aprile 2025, Lucky Red lo proietta in sette sale legate alla Resistenza, da Napoli a Torino. Uno scambio di battute del film è diventato da anni uno slogan: meglio maiale che fascista.",
+        aggiunge: "La memoria dell’antifascismo passa anche da un cartone animato giapponese, che guarda l’Italia del 1929 da fuori, e il 25 aprile entra nelle sale della Resistenza." },
+      { nome: "guerre culturali",
+        modo: "fonte",
+        succede: "Lo slogan del film compare sui cartelli delle manifestazioni e negli editoriali. A destra c’è chi protesta: il Centro Studi Machiavelli accusa la sinistra di aver ridotto Miyazaki, autore di valori universali, a uno slogan di parte.",
+        aggiunge: "Un film diventa terreno di contesa identitaria: chi lo rivendica, chi denuncia l’appropriazione. È il caso in cui la guerra culturale non dà un nome a un disagio materiale ma si combatte su un simbolo." },
+      { nome: "Hobsbawm, Eric",
+        modo: "uso",
+        aggiunge: "Ogni tradizione politica si sceglie gli antenati. L’antifascismo italiano ne ha adottato uno improbabile, un aviatore maiale disegnato a Tokyo, e l’ha reso suo: un’invenzione della tradizione in tempo reale.",
+        dubbio: "La lettura antifascista è nel film o è nostra? Miyazaki racconta un reduce che rifiuta di tornare in servizio: il film diventa un simbolo più netto di quanto sia." }
+    ],
+    link: {"url":"https://www.ghibli.jp/works/porco/","label":"Scheda di Studio Ghibli"},
+    immagine: null
+  },
+  {
+    id: "cartoon-saloon-wolfwalkers",
+    tipo: "film",
+    titolo: "Wolfwalkers – Il popolo dei lupi",
+    autore: "Tomm Moore, Ross Stewart",
+    edizione: "Film · Cartoon Saloon · 2020",
+    data: "2026-12-29",
+    funzione: "strumento-concettuale",
+    succede: "Kilkenny, 1650. La città è disegnata con linee spesse e angoli, come una xilografia del Seicento; la foresta con tratti curvi e schizzati. Robyn, figlia di un cacciatore inglese di lupi, incontra Mebh, che di notte diventa lupo.",
+    voci: [
+      { nome: "grande partage",
+        modo: "interpretazione",
+        aggiunge: "La separazione fra natura e società qui si vede: due modi di disegnare. E non è un racconto ma un atto di governo, del Lord Protector che vuole domare la foresta. Robyn, che passa da uno stile all’altro, la attraversa." },
+      { nome: "femminismo",
+        modo: "interpretazione",
+        succede: "In città Robyn lavora in una cucina; il padre la sgrida per essere andata nel bosco, e le viene ordinato di restare nella dimora del Lord Protector. Nella foresta corre libera, e Moll, che il Protector tiene in gabbia, guida il branco.",
+        aggiunge: "Robyn non attraversa il confine solo per curiosità: il mondo da cui viene la chiude in una cucina. Passare dall’altra parte, per lei, è uscire da una reclusione." },
+      { nome: "cosmotecnica",
+        modo: "uso",
+        succede: "Il Lord Protector è un pio governatore che vuole domare i lupi e, con loro, la natura, e alla fine decide di bruciare la foresta. Dall’altra parte stanno donne che, quando dormono, corrono nel corpo di un lupo e sanno guarire.",
+        aggiunge: "Per Hui la tecnica occidentale nasce dal dominio sulla natura. Qui ha una forma precisa, il puritanesimo che vede nella foresta un disordine da correggere, contro un sentire celtico per cui la natura è parente." },
+      { nome: "Descola, Philippe",
+        modo: "uso",
+        aggiunge: "Fra città e foresta stanno due delle ontologie di Descola: il naturalismo di chi vede nei lupi solo bestie da abbattere, l’animismo di chi può prestare il proprio corpo a un lupo." }
+    ],
+    link: {"url":"https://www.apple.com/tv-pr/originals/wolfwalkers","label":"Scheda di Apple TV+"},
+    immagine: null
   }
 ];
