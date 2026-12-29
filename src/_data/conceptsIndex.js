@@ -5326,7 +5326,8 @@ module.exports = [
       { title: "Generative AI floods and dilutes the market for books", url: "/curated/2026-08-03-chakrabarty-ginsburg-diluizione-mercato-libri-arxiv/", _source: "curated" },
       { title: "The Part About the Machines", url: "/curated/2026-11-17-tipismana-urbano-romanzo-ai-pointmag/", _source: "curated" },
       { title: "The right’s favorite therapist says he didn’t use AI to write columns. Media outlets are taking his word for it.", url: "/curated/2026-12-06-tani-alpert-pangram-semafor/", _source: "curated" },
-      { title: "Tu ne sloperas point", url: "/curated/2026-12-08-eckert-slop-referenzialita-grandcontinent/", _source: "curated" }
+      { title: "Tu ne sloperas point", url: "/curated/2026-12-08-eckert-slop-referenzialita-grandcontinent/", _source: "curated" },
+      { title: "StoryScope: Investigating idiosyncrasies in AI fiction", url: "/curated/2026-04-03-russell-storyscope-narrativa-ai-arxiv/", _source: "curated" }
     ]
   },
   {
@@ -6463,7 +6464,9 @@ module.exports = [
       { title: "Elias in the Lighthouse, Again? Diagnosing Low Diversity in LLM Stories", url: "/curated/2026-05-26-hamilton-mimno-elias-faro-storie-llm-arxiv/", _source: "curated" },
       { title: "Hugo Duminil-Copin, de l'autre côté de la machine", url: "/curated/2026-11-14-duminil-copin-matematica-macchina-grandcontinent/", _source: "curated" },
       { title: "Did Substack Fix the Internet?", url: "/curated/2026-10-26-chayka-substack-mckenzie-newyorker/", _source: "curated" },
-      { title: "What Machines Love", url: "/curated/2026-11-22-kushner-weiner-gusto-macchine-nyt/", _source: "curated" }
+      { title: "What Machines Love", url: "/curated/2026-11-22-kushner-weiner-gusto-macchine-nyt/", _source: "curated" },
+      { title: "StoryScope: Investigating idiosyncrasies in AI fiction", url: "/curated/2026-04-03-russell-storyscope-narrativa-ai-arxiv/", _source: "curated" },
+      { title: "AI Is Making Everything Sound the Same", url: "/curated/2026-12-07-cubitt-silcock-monocoltura-ai-mitpress/", _source: "curated" }
     ]
   },
   {
@@ -7078,7 +7081,8 @@ module.exports = [
     related: [ { name: "fair use", why: "Il quarto fattore del fair use, l'effetto sul mercato, è il terreno su cui la diluizione chiede di essere riconosciuta." } ],
     note: "Danno che un'opera subisce non perché viene copiata, ma perché il mercato si riempie di opere sostituibili prodotte a costo quasi nullo, che ne riducono vendite e attenzione. La teoria entra nel diritto d'autore americano nel 2025, con il rapporto del Copyright Office sull'addestramento dei modelli e con la sentenza Kadrey contro Meta. L'archivio la incontra nel mercato del libro, dove nel 2026 i romanzi di genere autopubblicati su Amazon la rendono visibile nei numeri: i titoli crescono più dei ricavi. **Il danno non richiede che il libro generato sia buono: basta che sia abbondante.**",
     articles: [
-      { title: "Generative AI floods and dilutes the market for books", url: "/curated/2026-08-03-chakrabarty-ginsburg-diluizione-mercato-libri-arxiv/", _source: "curated" }
+      { title: "Generative AI floods and dilutes the market for books", url: "/curated/2026-08-03-chakrabarty-ginsburg-diluizione-mercato-libri-arxiv/", _source: "curated" },
+      { title: "AI Is Making Everything Sound the Same", url: "/curated/2026-12-07-cubitt-silcock-monocoltura-ai-mitpress/", _source: "curated" }
     ]
   },
 
@@ -7828,6 +7832,35 @@ module.exports = [
       { title: "“Grand Theft Auto VI” Is All About Love", url: "/curated/2026-12-08-nguyen-gta-amore-atlantic/", _source: "curated" },
       { title: "The first big social media ban isn't working", url: "/curated/2026-12-10-newton-divieto-social-australia-platformer/", _source: "curated" },
       { title: "When Can We Say We Overreacted About Smartphones?", url: "/curated/2026-12-23-wallace-wells-smartphone-reazione-eccessiva-nyt/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "Malinowski, Bronisław",
+    type: "persona",
+    sameAs: ["https://www.wikidata.org/wiki/Q184992"],
+    geo: { modo: "diretta", paesi: ["Polonia", "Regno Unito"] },
+    note: "Antropologo polacco (1884–1942). Si formò in fisica e matematica a Cracovia e passò all'antropologia alla London School of Economics. Con *Argonauti del Pacifico occidentale*, nel 1922, fece del lavoro sul campo il metodo dell'antropologia sociale britannica. Il corpus lo legge dal lato meno celebrato. Ci sono le credenze sui morti delle Trobriand, che non si lasciavano sistemare, e c'è il diario privato, che ha mostrato quanto l'osservatore entri in ciò che osserva. **La domanda che la voce tiene aperta è quanta incoerenza un sistema di conoscenza debba accettare per restare fedele a ciò che descrive.**",
+    revisione: { data: "2026-12-29", pezzi: 1, writings: 0, catene: 0 },
+    articles: [
+      { title: "The Anthropologist Who Unraveled in Melanesia", url: "/curated/2026-12-17-ialenti-malinowski-baloma-mitpress/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "Nozick, Robert",
+    type: "persona",
+    sameAs: ["https://www.wikidata.org/wiki/Q205927"],
+    geo: { modo: "diretta", paesi: ["Stati Uniti"] },
+    note: "Filosofo statunitense (1938–2002), professore a Harvard. È noto per *Anarchia, stato e utopia* (1974), la difesa libertaria dello Stato minimo, dove propone anche la macchina dell'esperienza e il «mostro di utilità». Il programma di ricerca lo legge soprattutto attraverso *Philosophical Explanations* (1981). Lì Nozick lega la conoscenza al tracciamento della verità: una credenza vera è conoscenza se, nel caso la cosa fosse falsa, non la si crederebbe, e se in circostanze un po' diverse in cui restasse vera la si crederebbe ancora. La condizione controfattuale ha una parentela di struttura con la severità di Deborah Mayo, per cui un'ipotesi supera un test solo se il test l'avrebbe probabilmente bocciata nel caso fosse falsa. La condizione di sicurezza di Duncan Pritchard nasce come alternativa alla stessa idea. Nello stesso libro Nozick preferisce la spiegazione alla dimostrazione: la filosofia deve far capire, e rinuncia a costringere all'assenso con argomenti a cui non si può resistere. Il mostro di utilità torna nel 2020, quando Nick Bostrom lo ribattezza «super beneficiario» pensando alle menti digitali. **La domanda che la voce tiene aperta è se una risposta corretta valga come conoscenza quando chi la dà l'avrebbe data anche in un mondo in cui era sbagliata.**",
+    revisione: { data: "2026-12-29", pezzi: 1, writings: 0, catene: 0 },
+    related: [
+      { name: "test severo", why: "Due condizioni controfattuali: una credenza traccia la verità se non si formerebbe a verità rovesciata, un test è severo se avrebbe smentito l'ipotesi falsa." },
+      { name: "rischio modale", why: "La sicurezza di Pritchard nasce come alternativa alla sensibilità di Nozick e guarda ai mondi vicini in cui la credenza sarebbe falsa." },
+      { name: "lungotermismo", why: "Il mostro di utilità, nato come obiezione all'utilitarismo, torna nel lungotermismo come «super beneficiario» digitale." }
+    ],
+    articles: [
+      { title: "How effective altruism conquered the world", url: "/curated/2026-10-01-economist-movimento-che-ha-costruito-cio-che-temeva/", _source: "curated" }
     ]
   }
 

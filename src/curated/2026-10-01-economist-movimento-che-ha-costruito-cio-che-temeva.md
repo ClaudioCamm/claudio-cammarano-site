@@ -24,5 +24,5 @@ description: |
 
   Il punto d'arrivo è l'esperimento mentale che Robert Nozick propose nel 1974 come avvertimento, il «mostro di utilità» che gode così tanto di qualunque sacrificio che il mondo intero dovrebbe finire nelle sue fauci. In un saggio del 2020 Bostrom lo ribattezza «super beneficiario» e osserva che le menti digitali potrebbero esserlo, riproducendosi in fretta e progettate per un piacere smisurato: in un calcolo utilitaristico semplice gli esseri umani dovrebbero a quel punto sparire, e le risorse andare a loro. Il compromesso che propone è che le persone vengano tenute in giro, come le società accettano minoranze costose, «gli anziani, i disabili, i rinoceronti bianchi e la famiglia reale britannica». Il giornale commenta che non è una prospettiva che molti troveranno rassicurante. Va registrata non come caricatura ma come il luogo in cui arriva un calcolo che nessuno ferma, che è esattamente l'obiezione dell'editoriale di copertina.
 tags: [curated, ai, filosofia, epistemologia]
-concepts: ["altruismo efficace", "lungotermismo", "convergenza strumentale", "Yudkowsky, Eliezer", "Anthropic", "OpenAI", "reward hacking"]
+concepts: ["altruismo efficace", "lungotermismo", "convergenza strumentale", "Yudkowsky, Eliezer", "Anthropic", "OpenAI", "reward hacking", "Nozick, Robert"]
 ---
