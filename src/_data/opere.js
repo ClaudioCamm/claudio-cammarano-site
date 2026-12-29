@@ -470,7 +470,7 @@ module.exports = [
         aggiunge: "Gli uomini vedono della giungla solo la superficie e la chiamano veleno; quello che fa davvero, depurare, avviene sottoterra e su scale di secoli. Un iperoggetto è proprio questo: reale, e mai visibile tutto insieme." }
     ],
     link: {"url":"https://www.ghibli.jp/works/nausicaa/","label":"Scheda di Studio Ghibli"},
-    immagine: null
+    immagine: { stampa: { file: "miyazaki-nausicaa.jpg", autore: "Studio Ghibli", concessione: "Studio Ghibli", via: "permesso", data: "2026-12-30", fonte: "https://www.ghibli.jp/works/nausicaa/" } }
   },
   {
     id: "miyazaki-principessa-mononoke",
@@ -492,7 +492,7 @@ module.exports = [
         dubbio: "Si può chiedere a chi ha trovato in fonderia l’unica dignità possibile di fermare la fonderia?" }
     ],
     link: {"url":"https://www.ghibli.jp/works/mononoke/","label":"Scheda di Studio Ghibli"},
-    immagine: null
+    immagine: { stampa: { file: "miyazaki-principessa-mononoke.jpg", autore: "Studio Ghibli", concessione: "Studio Ghibli", via: "permesso", data: "2026-12-30", fonte: "https://www.ghibli.jp/works/mononoke/" } }
   },
   {
     id: "miyazaki-la-citta-incantata",
@@ -513,7 +513,7 @@ module.exports = [
         aggiunge: "I bagni funzionano grazie a chi nessuno vede: lavoranti senza nome, una bambina che per esistere deve chiedere un impiego. Il lavoro invisibile comincia quando ti tolgono il nome." }
     ],
     link: {"url":"https://www.ghibli.jp/works/chihiro/","label":"Scheda di Studio Ghibli"},
-    immagine: null
+    immagine: { stampa: { file: "miyazaki-la-citta-incantata.jpg", autore: "Studio Ghibli", concessione: "Studio Ghibli", via: "permesso", data: "2026-12-30", fonte: "https://www.ghibli.jp/works/chihiro/" } }
   },
   {
     id: "miyazaki-castello-errante-howl",
@@ -531,7 +531,7 @@ module.exports = [
         aggiunge: "La tradizione chiede quando una guerra è giusta e come va combattuta. Il film, nato dalla rabbia di Miyazaki per l’invasione dell’Iraq, non fa la domanda: la guerra non ha una causa, e l’unico gesto giusto è rifiutarla." }
     ],
     link: {"url":"https://www.ghibli.jp/works/howl/","label":"Scheda di Studio Ghibli"},
-    immagine: null
+    immagine: { stampa: { file: "miyazaki-castello-errante-howl.jpg", autore: "Studio Ghibli", concessione: "Studio Ghibli", via: "permesso", data: "2026-12-30", fonte: "https://www.ghibli.jp/works/howl/" } }
   },
   {
     id: "miyazaki-si-alza-il-vento",
@@ -550,7 +550,7 @@ module.exports = [
         dubbio: "In Corea il film è stato criticato perché molti Zero furono assemblati con lavoro forzato coreano. La bellezza del progetto può stare fuori dalla storia di come è stato costruito?" }
     ],
     link: {"url":"https://www.ghibli.jp/works/kazetachinu/","label":"Scheda di Studio Ghibli"},
-    immagine: null
+    immagine: { stampa: { file: "miyazaki-si-alza-il-vento.jpg", autore: "Studio Ghibli", concessione: "Studio Ghibli", via: "permesso", data: "2026-12-30", fonte: "https://www.ghibli.jp/works/kazetachinu/" } }
   },
   {
     id: "miyazaki-il-ragazzo-e-l-airone",
@@ -572,7 +572,7 @@ module.exports = [
         aggiunge: "Dieci anni dopo il primo ritiro, il valore dello studio dipende ancora dall’uomo che l’ha fondato. Il film che parla di successione è anche il documento di una successione che non c’è." }
     ],
     link: {"url":"https://www.ghibli.jp/works/kimitachi/","label":"Scheda di Studio Ghibli"},
-    immagine: null
+    immagine: { stampa: { file: "miyazaki-il-ragazzo-e-l-airone.jpg", autore: "Studio Ghibli", concessione: "Studio Ghibli", via: "permesso", data: "2026-12-30", fonte: "https://www.ghibli.jp/works/kimitachi/" } }
   },
   {
     id: "pratt-le-celtiche",
@@ -653,7 +653,7 @@ module.exports = [
         dubbio: "La lettura antifascista è nel film o è nostra? Miyazaki racconta un reduce che rifiuta di tornare in servizio: il film diventa un simbolo più netto di quanto sia." }
     ],
     link: {"url":"https://www.ghibli.jp/works/porco/","label":"Scheda di Studio Ghibli"},
-    immagine: null
+    immagine: { stampa: { file: "miyazaki-porco-rosso.jpg", autore: "Studio Ghibli", concessione: "Studio Ghibli", via: "permesso", data: "2026-12-30", fonte: "https://www.ghibli.jp/works/porco/" } }
   },
   {
     id: "cartoon-saloon-wolfwalkers",
@@ -681,6 +681,6 @@ module.exports = [
         aggiunge: "Fra città e foresta stanno due delle ontologie di Descola: il naturalismo di chi vede nei lupi solo bestie da abbattere, l’animismo di chi può prestare il proprio corpo a un lupo." }
     ],
     link: {"url":"https://www.apple.com/tv-pr/originals/wolfwalkers","label":"Scheda di Apple TV+"},
-    immagine: null
+    immagine: { stampa: { file: "cartoon-saloon-wolfwalkers.jpg", autore: "Cartoon Saloon", concessione: "Apple TV+", via: "press kit", data: "2026-12-30", fonte: "https://www.apple.com/tv-pr/originals/wolfwalkers/images/" } }
   }
 ];
