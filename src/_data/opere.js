@@ -201,5 +201,63 @@ module.exports = [
     ],
     link: { url: "https://www.labiennale.org/it/arte/2026/austria", label: "Scheda della Biennale" },
     immagine: { commons: "File:Florentina Holzinger - Seaworld Venice - Biennale di Venezia 2026 BHO-0024.jpg", fuoco: "50% 24%" }
+  },
+  {
+    id: "lichtenstein-bellagio-hotel-mural",
+    tipo: "opera",
+    titolo: "Bellagio Hotel Mural: Still Life with Reclining Nude (Study)",
+    autore: "Roy Lichtenstein",
+    edizione: "Moynihan Train Hall, New York, 2026 (studio del 1997)",
+    data: "2026-12-29",
+    funzione: "strumento-concettuale",
+    succede: "Davanti a una stazione, 500 persone in fila ricevono un punto adesivo numerato e lo attaccano al suo posto. Il primo lo mette il figlio dell’artista. Alla fine lo studio di un murale mai realizzato è grande sei metri per quattro.",
+    voci: [
+      { nome: "morte dell'autore",
+        modo: "uso",
+        aggiunge: "Qui succede il contrario dello slogan. A produrre l’opera sono in cinquecento, ma nessuno ne diventa autore: il disegno resta di Lichtenstein e il primo punto spetta all’erede." },
+      { nome: "marketing",
+        modo: "fonte",
+        aggiunge: "Per il Whitney, quasi il 70% della Gen Z riconosce le opere di Lichtenstein, ma più della metà non sa dirne il nome. Ogni punto valeva un biglietto per *Roy Lichtenstein: Like New*.",
+        dubbio: "È un’opera di Lichtenstein completata dal pubblico, o una campagna di BBDO firmata Lichtenstein?" }
+    ],
+    link: {"url":"https://whitney.org/events/moynihan-26-lichtenstein-community-mural","label":"Scheda del Whitney"},
+    immagine: null
+  },
+  {
+    id: "turrell-blue-sea-sky",
+    tipo: "opera",
+    titolo: "Blue Sea Sky",
+    autore: "James Turrell",
+    edizione: "Superblue Miami, 2026",
+    data: "2026-12-29",
+    funzione: "strumento-concettuale",
+    succede: "Una stanza dalle pareti bianche piena di una luce uniforme che cambia di intensità e colore, dal blu dell’acqua all’arancio del tramonto. Chi entra smette di capire quanto sono lontane le pareti.",
+    voci: [
+      { nome: "embodied mind",
+        modo: "uso",
+        aggiunge: "La profondità non è nello spazio ma nel modo in cui un corpo lo esplora. Basta togliergli ogni punto di riferimento, e la stanza scompare." }
+    ],
+    link: {"url":"https://www.superblue.com/","label":"Superblue"},
+    immagine: null
+  },
+  {
+    id: "bruegel-paesaggio-inverno-trappola",
+    tipo: "opera",
+    titolo: "Paesaggio d’inverno con pattinatori e trappola per uccelli",
+    autore: "Pieter Bruegel il Vecchio",
+    edizione: "Musei reali di belle arti del Belgio, Bruxelles, 1565",
+    data: "2026-12-29",
+    funzione: "strumento-concettuale",
+    succede: "Un fiume gelato attraversa un villaggio e la sua chiesa. Sul ghiaccio si pattina e si gioca. In primo piano, fra i rovi, una porta di legno retta da un bastone aspetta gli uccelli; più in basso c’è un buco aperto nel ghiaccio.",
+    voci: [
+      { nome: "rischio modale",
+        modo: "uso",
+        aggiunge: "Nel quadro non succede niente di male, ma il pericolo sta a un passo, nel buco e nella trappola. È la vicinanza dell’evento, non la sua probabilità: la distinzione di Pritchard, dipinta." },
+      { nome: "dignità del rischio",
+        modo: "uso",
+        aggiunge: "Nessuno resta a riva. Il ghiaccio che può cedere è lo stesso su cui si gioca, e il rischio è il prezzo del pattinare." }
+    ],
+    link: {"url":"https://fine-arts-museum.be/nl/de-collectie/pieter-i-bruegel-winterlandschap-met-schaatsers-en-vogelknip?artist=bruegel-brueghel-pieter-i-1","label":"Scheda del museo"},
+    immagine: {"commons":"File:Bruegel, Pieter (I) - Winterlandschap met schaatsers en vogelknip, 1565.jpg"}
   }
 ];
