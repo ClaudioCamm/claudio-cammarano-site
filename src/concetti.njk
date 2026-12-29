@@ -64,6 +64,8 @@ eleventyComputed:
     <div class="tag-page-intro">{{ concept.note | mdBlock | safe }}</div>
     {% endif %}
     {% if opereVoce.length %}{% include "components/controluce.njk" %}{% endif %}
+    {% set opereAutore = collections.controluce | opereDiAutore(concept.name) %}
+    {% if opereAutore.length %}{% include "components/controluce-autore.njk" %}{% endif %}
   </header>
   {% if opereVoce.length %}
   <script>

@@ -44,6 +44,11 @@
 // - spotify: indirizzo dell'album (Condividi → Copia link). Copertina, etichetta
 //     e anno arrivano da Spotify alla build (src/_data/controluceSpotify.js).
 //
+// - autoreVoci (facoltativo): le voci dell'indice che sono l'autore dell'opera
+//   (es. ["Miyazaki, Hayao", "Studio Ghibli"]). Nella pagina di quella voce compare
+//   l'elenco delle sue opere in Controluce. Solo se la voce esiste già: non si crea
+//   una voce per un autore citato in Controluce.
+//
 // Il colore non si sceglie: discende dal Tema della voce (lib/opere.js).
 // Ordine: a parità di data, in home va l'ultima del file.
 
@@ -455,6 +460,7 @@ module.exports = [
     titolo: "Nausicaä della Valle del vento",
     autore: "Hayao Miyazaki",
     edizione: "Film · Topcraft · 1984",
+    autoreVoci: ["Miyazaki, Hayao"],
     data: "2026-12-29",
     funzione: "strumento-concettuale",
     succede: "Mille anni dopo i Sette giorni di fuoco, una giungla tossica piena di insetti giganti avanza sulle terre degli uomini. Un impero vuole bruciarla con un’arma antica; Nausicaä scopre che le sue piante, sottoterra, depurano il suolo.",
@@ -472,6 +478,7 @@ module.exports = [
     titolo: "Principessa Mononoke",
     autore: "Hayao Miyazaki",
     edizione: "Film · Studio Ghibli · 1997",
+    autoreVoci: ["Miyazaki, Hayao", "Studio Ghibli"],
     data: "2026-12-29",
     funzione: "strumento-concettuale",
     succede: "Giappone, periodo Muromachi. Irontown abbatte la foresta per fondere il ferro; ex prostitute alimentano le fornaci, malati di lebbra fabbricano fucili. Lady Eboshi, che li ha accolti, vuole la testa dello Spirito della Foresta.",
@@ -493,6 +500,7 @@ module.exports = [
     titolo: "La città incantata",
     autore: "Hayao Miyazaki",
     edizione: "Film · Studio Ghibli · 2001",
+    autoreVoci: ["Miyazaki, Hayao", "Studio Ghibli"],
     data: "2026-12-29",
     funzione: "strumento-concettuale",
     succede: "Chihiro, dieci anni, attraversa una galleria con i genitori. Loro mangiano e diventano maiali; lei, per salvarli, chiede lavoro nei bagni termali della strega Yubaba, che le prende il nome e la chiama Sen.",
@@ -513,6 +521,7 @@ module.exports = [
     titolo: "Il castello errante di Howl",
     autore: "Hayao Miyazaki",
     edizione: "Film · Studio Ghibli · 2004",
+    autoreVoci: ["Miyazaki, Hayao", "Studio Ghibli"],
     data: "2026-12-29",
     funzione: "strumento-concettuale",
     succede: "Sophie, giovane cappellaia, viene trasformata in vecchia da una strega e finisce nel castello che cammina del mago Howl. Il regno è in guerra con quello vicino; Howl rifiuta di combattere per il re.",
@@ -530,6 +539,7 @@ module.exports = [
     titolo: "Si alza il vento",
     autore: "Hayao Miyazaki",
     edizione: "Film · Studio Ghibli · 2013",
+    autoreVoci: ["Miyazaki, Hayao", "Studio Ghibli"],
     data: "2026-12-29",
     funzione: "strumento-concettuale",
     succede: "La vita romanzata di Jiro Horikoshi, l’ingegnere della Mitsubishi che progettò il caccia Zero: i sogni di volo con l’italiano Caproni, i progetti che falliscono. Alla fine, nel 1945, rimpiange che i suoi aerei siano finiti in guerra.",
@@ -548,6 +558,7 @@ module.exports = [
     titolo: "Il ragazzo e l’airone",
     autore: "Hayao Miyazaki",
     edizione: "Film · Studio Ghibli · 2023",
+    autoreVoci: ["Miyazaki, Hayao", "Studio Ghibli"],
     data: "2026-12-29",
     funzione: "strumento-concettuale",
     succede: "Mahito, che ha perso la madre in un incendio durante la guerra, segue un airone parlante in una torre. Dentro c’è un mondo che un vecchio prozio tiene in equilibrio con blocchi di pietra; il vecchio gli chiede di succedergli, e Mahito rifiuta.",
@@ -623,6 +634,7 @@ module.exports = [
     titolo: "Porco Rosso",
     autore: "Hayao Miyazaki",
     edizione: "Film · Studio Ghibli · 1992",
+    autoreVoci: ["Miyazaki, Hayao", "Studio Ghibli"],
     data: "2026-12-29",
     funzione: "strumento-concettuale",
     succede: "Adriatico, 1929. Marco Pagot, asso italiano della Grande guerra, è diventato un maiale e vive da cacciatore di taglie contro i pirati dell’aria. In Italia comanda il fascismo, la polizia segreta lo cerca; a Milano è Fio a ricostruirgli l’aereo.",

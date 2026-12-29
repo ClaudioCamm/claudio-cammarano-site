@@ -1,0 +1,11 @@
+{#- Controluce, pagina dell'autore: le sue opere che stanno accanto ad altre voci
+    (campo autoreVoci in opere.js). Solo un elenco: i testi stanno nelle voci. -#}
+<section class="cl-autore" aria-label="Controluce: opere di questo autore">
+  <p class="cl-autore-k">Controluce · le opere</p>
+  <ul>
+    {% for o in opereAutore %}
+    <li><span class="cl-autore-t">{{ o.titolo }}</span> <span class="cl-autore-m">{{ o.tipoLabel or "Opera" }} · {{ o.anno }}</span><br>
+      <span class="cl-autore-v">accanto a {% for v in o.voci %}<a href="/concetti/{{ v.nome | slugify }}/#cl-{{ o.id }}">{{ v.nome }}</a> ({{ v.modoLabel | lower }}){% if not loop.last %} · {% endif %}{% endfor %}</span></li>
+    {% endfor %}
+  </ul>
+</section>
