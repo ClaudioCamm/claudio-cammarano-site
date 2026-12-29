@@ -23,6 +23,10 @@
 //     corsivo con *…*: «chiude la trilogia aperta da *Persona*».
 //     aggiunge che cosa aggiunge a quella voce, sotto i 250 caratteri
 //     dubbio   facoltativo, sotto i 250: una domanda mia
+//     succede  facoltativo, sotto i 250: «Che cosa succede» visto da questa voce,
+//              al posto di quello dell'opera. Serve quando la stessa opera mostra
+//              cose diverse a voci diverse. Se ogni voce ha il suo, quello
+//              dell'opera si può omettere
 // - link: { url, label } — per le opere; per la musica il link è Spotify
 // - video: { url, label } — facoltativo: solo video ufficiali (istituzione, padiglione,
 //   artista), come link, mai incorporati
@@ -192,10 +196,13 @@ module.exports = [
     succede: "Un padiglione che è insieme parco acquatico, depuratore e chiesa. Nel cortile una performer vive in una vasca alimentata dall’urina dei visitatori, per tutta la Biennale; dentro, ogni giorno, corpi, acqua, campane.",
     voci: [
       { nome: "iperoggetti", modo: "interpretazione",
+        succede: "Nel cortile una performer vive in una vasca alimentata dall’urina dei visitatori, depurata dal padiglione. Chi entra non guarda il ciclo dell’acqua da fuori: ci passa dentro, e lo alimenta.",
         aggiunge: "Un iperoggetto non si vede tutto insieme; qui il collasso dei sistemi si attraversa in un padiglione, e il visitatore ne fa parte, perché ciò che produce alimenta l’opera." },
       { nome: "femminismo", modo: "interpretazione",
+        succede: "Un padiglione nazionale trasformato in parco acquatico e in chiesa, abitato ogni giorno da corpi di performer, fra acqua e campane: corpi che stanno al centro dell’opera e non si lasciano soltanto guardare.",
         aggiunge: "La critica l’ha letta come resistenza femminista: un padiglione nazionale occupato da corpi che non si lasciano soltanto guardare." },
       { nome: "lavoro invisibile", modo: "uso",
+        succede: "Per tutta la Biennale, negli orari di apertura, una performer vive nella vasca del cortile e altri corpi tengono in piedi l’opera all’interno, ogni giorno. Il lavoro è la sostanza stessa del padiglione.",
         aggiunge: "Il lavoro invisibile qui è in piena vista: corpi che reggono l’opera ogni giorno. Non per questo smette di essere lavoro.",
         dubbio: "Un’opera sulla nostra complicità con i sistemi che collassano chiede a dei performer di abitarla sette mesi, negli orari di apertura. Quando la denuncia diventa un turno, dove finisce la scelta e comincia il lavoro culturale sfruttato?" }
     ],
@@ -214,9 +221,11 @@ module.exports = [
     voci: [
       { nome: "morte dell'autore",
         modo: "uso",
+        succede: "Lo studio è del 1997, l’ultimo anno di vita di Lichtenstein. Ventinove anni dopo 500 persone attaccano ciascuna un punto numerato al posto assegnato. Il primo lo mette il figlio; una targa elenca tutti i nomi.",
         aggiunge: "Qui succede il contrario dello slogan. A produrre l’opera sono in cinquecento, ma nessuno ne diventa autore: il disegno resta di Lichtenstein e il primo punto spetta all’erede." },
       { nome: "marketing",
         modo: "fonte",
+        succede: "Davanti a Moynihan Train Hall, la stazione più frequentata di New York, chi attacca un punto al murale riceve un biglietto gratuito per la mostra del Whitney. Il progetto è firmato con l’agenzia BBDO.",
         aggiunge: "Per il Whitney, quasi il 70% della Gen Z riconosce le opere di Lichtenstein, ma più della metà non sa dirne il nome. Ogni punto valeva un biglietto per *Roy Lichtenstein: Like New*.",
         dubbio: "È un’opera di Lichtenstein completata dal pubblico, o una campagna di BBDO firmata Lichtenstein?" }
     ],
@@ -252,12 +261,153 @@ module.exports = [
     voci: [
       { nome: "rischio modale",
         modo: "uso",
+        succede: "Un fiume gelato, un villaggio, pattinatori. In primo piano una porta di legno retta da un bastone aspetta gli uccelli; più in basso, un buco aperto nel ghiaccio. Nessun uccello è ancora preso, nessuno è ancora caduto.",
         aggiunge: "Nel quadro non succede niente di male, ma il pericolo sta a un passo, nel buco e nella trappola. È la vicinanza dell’evento, non la sua probabilità: la distinzione di Pritchard, dipinta." },
       { nome: "dignità del rischio",
         modo: "uso",
+        succede: "Sul fiume gelato del villaggio si pattina, si gioca a *kolf* e a una specie di curling. Il buco aperto per prendere l’acqua è lì accanto, e nessuno resta a riva.",
         aggiunge: "Nessuno resta a riva. Il ghiaccio che può cedere è lo stesso su cui si gioca, e il rischio è il prezzo del pattinare." }
     ],
     link: {"url":"https://fine-arts-museum.be/nl/de-collectie/pieter-i-bruegel-winterlandschap-met-schaatsers-en-vogelknip?artist=bruegel-brueghel-pieter-i-1","label":"Scheda del museo"},
     immagine: {"commons":"File:Bruegel, Pieter (I) - Winterlandschap met schaatsers en vogelknip, 1565.jpg"}
+  },
+  {
+    id: "csi-linea-gotica",
+    tipo: "musica",
+    titolo: "Linea Gotica",
+    autore: "C.S.I.",
+    edizione: "Album · 1996",
+    data: "2026-12-29",
+    funzione: "strumento-concettuale",
+    succede: "Un disco più duro del primo, costruito sulle chitarre elettriche. Si apre con *Cupe vampe*, sul rogo della biblioteca di Sarajevo durante l’assedio; *Blu* e la canzone che dà il titolo guardano alla Resistenza.",
+    voci: [
+      { nome: "memoria storica",
+        modo: "interpretazione",
+        aggiunge: "Il titolo è la linea di difesa tedesca in Italia, la guerra è quella in Bosnia. La memoria della Resistenza non commemora: serve a riconoscere il presente." },
+      { nome: "Europa",
+        modo: "interpretazione",
+        aggiunge: "Nel 1996 l’Europa che si credeva pacificata vede tornare la guerra a poche ore da casa. Il disco la registra mentre accade, non a distanza." },
+      { nome: "biblioteca pubblica",
+        modo: "uso",
+        aggiunge: "La voce segue la biblioteca come servizio che cambia. *Cupe vampe* ricorda che può essere anche un bersaglio: bruciarla vuol dire colpire la memoria comune di una città." }
+    ],
+    spotify: "https://open.spotify.com/album/2b0Vk2WtKMTJ9tDSbbypqR"
+  },
+  {
+    id: "csi-tabula-rasa-elettrificata",
+    tipo: "musica",
+    titolo: "Tabula rasa elettrificata",
+    autore: "C.S.I.",
+    edizione: "Album · 1997",
+    data: "2026-12-29",
+    funzione: "strumento-concettuale",
+    succede: "Nato da un viaggio di Ferretti e Zamboni in Mongolia, è un disco lungo e poco immediato. Per una settimana fu il più venduto in Italia, davanti a *Be Here Now* degli Oasis.",
+    voci: [
+      { nome: "industrie creative",
+        modo: "fonte",
+        aggiunge: "Un gruppo che aveva scelto di non legarsi a una major e si era fatto un’etichetta propria porta in testa alla classifica un disco difficile: il centro del mercato, senza adattarsi al mercato." }
+    ],
+    spotify: "https://open.spotify.com/album/0VQoqsqNipNqDijK9Z2X8w"
+  },
+  {
+    id: "csi-ko-de-mondo",
+    tipo: "musica",
+    titolo: "Ko de mondo",
+    autore: "C.S.I.",
+    edizione: "Album · 1994",
+    data: "2026-12-29",
+    funzione: "strumento-concettuale",
+    succede: "Registrato in una quarantina di giorni in un agriturismo del Finistère, la fine della terra in Bretagna. È il primo disco dopo i CCCP: chiude un’esperienza e l’idea di Europa in cui il gruppo era cresciuto.",
+    voci: [
+      { nome: "idea di Occidente",
+        modo: "interpretazione",
+        aggiunge: "Nella voce «Occidente» è anche una graduatoria. Qui la graduatoria si rovescia: un Occidente vecchio ed esangue, guardato da un Est che non è un luogo ma un mito.",
+        dubbio: "Leggo il disco come reazionario. La parabola politica di Ferretti era già scritta qui, o la vediamo perché sappiamo com’è andata?" },
+      { nome: "gharbzadegi",
+        modo: "uso",
+        aggiunge: "L’antioccidentalismo nasce dentro le società occidentalizzate, dice la voce. Qui nasce in Emilia, nel pieno dell’Occidente. E la cultura letta come contagio ha uno sbocco politico prevedibile." }
+    ],
+    spotify: "https://open.spotify.com/album/0Us2YMPWFS6rzXOyUG1Eyy"
+  },
+  {
+    id: "radiohead-ok-computer",
+    tipo: "musica",
+    titolo: "OK Computer",
+    autore: "Radiohead",
+    edizione: "Album · 1997",
+    data: "2026-12-29",
+    funzione: "strumento-concettuale",
+    succede: "A metà del disco, in *Fitter Happier*, non canta nessuno: una voce sintetica, «Fred» di SimpleText per Macintosh, recita un elenco di buoni propositi. Intorno, un disco su consumo, alienazione e ansia per la tecnica.",
+    voci: [
+      { nome: "utopia tecnologica",
+        modo: "interpretazione",
+        aggiunge: "La voce chiede chi stabilisca che cosa sia il paradiso promesso. Qui lo stabilisce una macchina, che elenca la felicità come una lista di efficienze e la recita senza crederci." }
+    ],
+    spotify: "https://open.spotify.com/album/6dVIqQ8qmQ5GBnJ9shOYGE"
+  },
+  {
+    id: "radiohead-in-rainbows",
+    tipo: "musica",
+    titolo: "In Rainbows",
+    autore: "Radiohead",
+    edizione: "Album · 2007",
+    data: "2026-12-29",
+    funzione: "strumento-concettuale",
+    succede: "Dieci brani pubblicati il 10 ottobre 2007 solo in download, a un prezzo deciso da chi scaricava, zero compreso. È il primo disco dopo la fine del contratto con EMI; nei negozi arriva a fine anno.",
+    voci: [
+      { nome: "commoditizzazione",
+        modo: "fonte",
+        aggiunge: "Secondo comScore il 62% non pagò nulla, e i Radiohead contestarono il dato. Poi l’album andò primo nel Regno Unito e negli Stati Uniti: il file era diventato merce, il valore stava altrove." },
+      { nome: "segnale costoso",
+        modo: "uso",
+        aggiunge: "Pagare un disco che si può avere gratis è un segnale che costa, e per questo dice qualcosa. Il prezzo zero non cancella il valore: lo rende leggibile in chi paga." }
+    ],
+    spotify: "https://open.spotify.com/album/5vkqYmiPBYLaalcmjujWxK"
+  },
+  {
+    id: "nin-year-zero",
+    tipo: "musica",
+    titolo: "Year Zero",
+    autore: "Nine Inch Nails",
+    edizione: "Album · 2007",
+    data: "2026-12-29",
+    funzione: "strumento-concettuale",
+    succede: "Prima del disco arrivano gli indizi: lettere evidenziate sulle magliette del tour, siti di un futuro inventato, una chiavetta USB nel bagno di un concerto a Lisbona con un brano inedito. Il disco racconta gli Stati Uniti nel 2022.",
+    voci: [
+      { nome: "propaganda",
+        modo: "interpretazione",
+        aggiunge: "Un regime immaginario che governa l’informazione, raccontato con falsi siti e falsi documenti. La voce sposta l’attenzione dal messaggio al canale: qui il canale è l’opera stessa." },
+      { nome: "gamification",
+        modo: "fonte",
+        aggiunge: "La voce descrive l’esperienza progettata come un gioco. *Year Zero* ne è il caso documentato: per ascoltare il disco prima dell’uscita bisognava cercare, decifrare, giocare." }
+    ],
+    spotify: "https://open.spotify.com/album/0hdOzMPrGJiGjX3epBP8NN"
+  },
+  {
+    id: "nin-the-downward-spiral",
+    tipo: "musica",
+    titolo: "The Downward Spiral",
+    autore: "Nine Inch Nails",
+    edizione: "Album · 1994",
+    data: "2026-12-29",
+    funzione: "strumento-concettuale",
+    succede: "Un concept album raccontato in prima persona: la discesa di un protagonista misantropo verso la disumanizzazione e la perdita di ogni controllo, fino al suicidio.",
+    voci: [
+      { nome: "potere dei media",
+        modo: "fonte",
+        succede: "A metà anni Novanta William Bennett e C. Delores Tucker chiedono a un dirigente della Warner di leggere ad alta voce il testo di *Big Man with a Gun*. Nel 1999 il disco finisce in un’audizione del Senato sulla violenza venduta ai minori.",
+        aggiunge: "Il cattivo come diagnosi, non come modello. La maschera di Reznor mette in scena il potere che i suoi accusatori davano per scontato, l’effetto diretto dei media.",
+        dubbio: "Dopo Columbine si seppe che uno degli autori si identificava con il protagonista. Un effetto piccolo sulla media può restare grande su pochi: l’antidoto vale per tutti?" },
+      { nome: "thymos",
+        modo: "uso",
+        succede: "Il protagonista parla in prima persona: disprezzo per gli altri e per sé, il sesso come possesso, il potere come risposta a un riconoscimento che non arriva.",
+        aggiunge: "Il risentimento di chi non è riconosciuto, trasformato in disprezzo e in potere sull’altro: la grammatica della manosfera, raccontata dall’interno vent’anni prima che avesse un nome." },
+      { nome: "femminismo",
+        modo: "uso",
+        succede: "*Closer* fu preso per un inno al sesso; Reznor lo definì «supernegative and superhateful», un brano di disprezzo di sé. MTV censurò il video.",
+        aggiunge: "Un mondo visto solo dal maschile, e il suo esito. Il disco lo mostra dall’interno, e lo mostra come rovina, non come modello.",
+        dubbio: "Un disco in prima persona di un misantropo si può ascoltare come denuncia o come modello: da che cosa si capisce che è una critica?" }
+    ],
+    spotify: "https://open.spotify.com/album/7a7arAXDE0BiaMgHLhdjGF"
   }
 ];
