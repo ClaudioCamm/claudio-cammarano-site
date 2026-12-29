@@ -2,7 +2,7 @@
     Uno spunto, non una seconda colonna: blocco stretto, testo piccolo.
     Il colore è quello del Tema della voce, uguale per tutte le opere.
     Senza JavaScript (e su mobile) le opere stanno in fila; con JS e più
-    di un'opera, su desktop, si leggono una alla volta con le linguette.
+    di un'opera, su desktop, si leggono una alla volta con le miniature in alto (immagine, copertina o iniziale).
     Musica: copertina e link da Spotify (controluceSpotify); etichetta e anno
     vengono sempre dai dati (edizione), non da Spotify, intera,
     con il marchio Spotify e il link all'album, come chiedono le sue regole. -#}
@@ -12,7 +12,9 @@
   {% if clMulti %}
   <div class="cl-tabs" role="tablist" hidden>
     {% for o in opereVoce %}
-    <button type="button" role="tab" id="cl-tab-{{ o.id }}" aria-controls="cl-{{ o.id }}" aria-selected="{{ 'true' if loop.first else 'false' }}"{% if not loop.first %} tabindex="-1"{% endif %}>{{ o.autore | replace(r/ \(.*\)$/, "") | truncate(22, true, "…") }}</button>
+    {%- set spT = controluceSpotify[o.id] if (o.tipo == "musica" and controluceSpotify) else null -%}
+    {%- set imT = o.immagineVerificata.src if o.immagineVerificata else (spT.cover if (spT and spT.cover) else "") -%}
+    <button type="button" role="tab" id="cl-tab-{{ o.id }}" aria-controls="cl-{{ o.id }}" aria-selected="{{ 'true' if loop.first else 'false' }}"{% if not loop.first %} tabindex="-1"{% endif %} aria-label="{{ o.titolo | replace('*','') }}, {{ o.autore }}" title="{{ o.titolo | replace('*','') }}"{% if imT %} style="background-image:url({{ imT }})"{% endif %}>{% if not imT %}<b aria-hidden="true">{{ (o.titolo | replace("*",""))[0] }}</b>{% endif %}</button>
     {% endfor %}
   </div>
   {% endif %}
@@ -26,14 +28,14 @@
       {% else %}<figcaption>Foto: {{ im.autore }} · <a href="{{ im.licenzaUrl }}" rel="noopener">{{ im.licenza }}</a> · <a href="{{ im.fonte }}" rel="noopener">Wikimedia Commons&nbsp;&#8599;</a></figcaption>{% endif %}
     </figure>
     {% endif %}
-    <p class="cl-k"><span><i class="cl-dot" aria-hidden="true"></i>Controluce{% if o.tipoLabel %} · {{ o.tipoLabel }}{% endif %}{% if clMulti %} · {{ loop.index }}/{{ opereVoce.length }}{% endif %}</span><span title="Come l’opera sta accanto a questa voce: vedi il colophon">{{ o.qui.modoLabel }}</span></p>
+    <p class="cl-k"><span><i class="cl-dot" aria-hidden="true"></i><a class="cl-k-a" href="/controluce/">Controluce</a>{% if o.tipoLabel %} · {{ o.tipoLabel }}{% endif %}{% if clMulti %} · {{ loop.index }}/{{ opereVoce.length }}{% endif %}</span><span title="Come l’opera sta accanto a questa voce: vedi il colophon">{{ o.qui.modoLabel }}</span></p>
     {% if o.tipo == "musica" %}
     <div class="cl-head">
       {% if sp and sp.cover %}<a class="cl-cov" href="{{ sp.url }}" rel="noopener"><img src="{{ sp.cover }}" alt="Copertina di {{ o.titolo }}" width="96" height="96" loading="lazy" decoding="async"></a>{% endif %}
-      <div><h2 class="cl-t">{{ o.titolo }}</h2><p class="cl-a">{{ o.autore }}<br>{{ o.edizione }}</p></div>
+      <div><h2 class="cl-t"><a href="/controluce/{{ o.id }}/">{{ o.titolo }}</a></h2><p class="cl-a">{{ o.autore }}<br>{{ o.edizione }}</p></div>
     </div>
     {% else %}
-    <h2 class="cl-t">{{ o.titolo }}</h2>
+    <h2 class="cl-t"><a href="/controluce/{{ o.id }}/">{{ o.titolo }}</a></h2>
     <p class="cl-a">{{ o.autore }} · {{ o.edizione }}</p>
     {% endif %}
     <hr>
@@ -46,6 +48,12 @@
       {% else %}<a href="{{ o.link.url }}" rel="noopener">{{ o.link.label }}&nbsp;&#8599;</a>{% endif %}
       {% if o.video %}<a href="{{ o.video.url }}" rel="noopener">{{ o.video.label }}&nbsp;&#8599;</a>{% endif %}
     </p>
+    {%- set vic = collections.controluce | controluceVicine(o.id) %}
+    <nav class="cl-giro" aria-label="Altre opere di Controluce">
+      {% if vic.prima %}<a href="{{ vic.prima.url }}" rel="prev">&#8592;&nbsp;<i>{{ vic.prima.titolo }}</i></a>{% else %}<span></span>{% endif %}
+      <a href="/controluce/">Tutte</a>
+      {% if vic.dopo %}<a href="{{ vic.dopo.url }}" rel="next"><i>{{ vic.dopo.titolo }}</i>&nbsp;&#8594;</a>{% else %}<span></span>{% endif %}
+    </nav>
   </article>
   {% endfor %}
 </aside>

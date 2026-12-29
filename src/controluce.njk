@@ -1,0 +1,51 @@
+---
+layout: layouts/base.njk
+title: "Controluce"
+description: "Opere che arricchiscono i concetti: lavori d'arte e dischi messi accanto alle voci dell'indice."
+permalink: "/controluce/"
+---
+{#- Controluce: tutte le opere. Non compare in home né nel menu: ci si arriva
+    dall'Indice, dall'etichetta «Controluce» di ogni riquadro e dal colophon.
+    Ogni scheda ha la stessa finestra 4:3: foto Commons (ritagliata col fuoco),
+    copertina Spotify (intera, quadrata, su fondo più scuro) o, se non c'è
+    immagine, l'iniziale del titolo in grande. Il titolo sta sempre sotto. -#}
+{%- set cl = collections.controluce -%}
+<div class="clp">
+  <header class="tag-page-header">
+    <nav class="breadcrumb" aria-label="Navigazione"><a href="/">Home</a><span class="breadcrumb-sep" aria-hidden="true">·</span><a href="/indice/">Indice</a><span class="breadcrumb-sep" aria-hidden="true">·</span><span class="breadcrumb-current">Controluce</span></nav>
+    <h1 class="tag-page-title">Controluce</h1>
+    <p class="tag-page-count">{{ cl.length }} opere accanto a {{ (cl | controluceVoci).length }} voci</p>
+    <div class="tag-page-intro clp-intro"><p>Opere che arricchiscono i concetti. Ognuna ha il colore del Tema della voce che accompagna; la scheda intera sta nella pagina della voce. <a href="/colophon/#controluce">Come funziona</a>.</p></div>
+  </header>
+  <div class="clp-bar" role="group" aria-label="Filtra per colore del Tema" hidden>
+    {% for t, c in {"Epistemologia & AI":"#B8A6FF","Geopolitica & potere":"#6FC3F7","Editoria & comunicazione":"#5FDDB0","Italia & istituzioni":"#FFD23F","Economia & lavoro":"#FF9A8B"} %}
+    <button type="button" data-t="{{ t }}" aria-pressed="false"><i style="background:{{ c }}"></i>{{ t }}</button>
+    {% endfor %}
+  </div>
+  <div class="clp-grid">
+  {% for o in cl %}
+    {%- set v0 = o.voci[0] -%}
+    {%- set sp = controluceSpotify[o.id] if (o.tipo == "musica" and controluceSpotify) else null -%}
+    {%- set qui = "/controluce/" + o.id + "/" -%}
+    <article class="clp-card" style="--cl:{{ o.colore }}" data-temi="{% for v in o.voci %}{{ v.tema }}|{% endfor %}">
+      <a class="clp-fig{% if sp and sp.cover and not o.immagineVerificata %} clp-fig--cov{% endif %}" href="{{ qui }}" tabindex="-1" aria-hidden="true">
+        {%- if o.immagineVerificata -%}<img src="{{ o.immagineVerificata.src }}" alt="" loading="lazy" decoding="async"{% if o.immagine and o.immagine.fuoco %} style="object-position:{{ o.immagine.fuoco }}"{% endif %}>
+        {%- elif sp and sp.cover -%}<img src="{{ sp.cover }}" alt="" loading="lazy" decoding="async">
+        {%- else -%}<b>{{ (o.titolo | replace("*","") | replace("«","") | replace("“",""))[0] }}</b>{%- endif -%}
+      </a>
+      <div class="clp-body">
+        <h2 class="clp-t"><a href="{{ qui }}">{{ o.titolo }}</a></h2>
+        <p class="clp-a">{{ o.autore }}</p>
+        <p class="clp-v"><span>Accanto a</span>{% for v in o.voci %}<a href="/concetti/{{ v.nome | slugify }}/#cl-{{ o.id }}">{{ v.nome }}</a> <small>({{ v.modoLabel | lower }})</small>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+      </div>
+    </article>
+  {% endfor %}
+  </div>
+</div>
+<script>
+(function(){var bar=document.querySelector('.clp-bar');if(!bar)return;bar.hidden=false;
+var bs=bar.querySelectorAll('button'),cs=document.querySelectorAll('.clp-card'),t=null;
+bs.forEach(function(b){b.addEventListener('click',function(){t=(t===b.dataset.t?null:b.dataset.t);
+cs.forEach(function(c){c.hidden=!!t&&c.dataset.temi.indexOf(t+'|')<0});
+bs.forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.t===t))});});});})();
+</script>

@@ -1,0 +1,59 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: collections.controluce
+  size: 1
+  alias: o
+permalink: "/controluce/{{ o.id }}/"
+eleventyComputed:
+  title: "{{ o.titolo }} · Controluce"
+---
+{{ "" }}
+{%- macro voci(o) -%}
+  <div class="clo-voci">
+  {% for v in o.voci %}
+    <section class="clo-v" style="--cl:{{ v.colore }}">
+      <p class="clo-vk"><span>{{ v.modoLabel }}</span><a class="ix-cl-v" href="/concetti/{{ v.nome | slugify }}/#cl-{{ o.id }}" style="--cl:{{ v.colore }}"><i aria-hidden="true"></i>{{ v.nome | controluceNomeVoce }}</a></p>
+      {% if v.succede %}<p class="cl-p"><b>Che cosa succede</b>{{ v.succede | mdInline | safe }}</p>{% endif %}
+      <p class="cl-p"><b>Che cosa aggiunge</b>{{ v.aggiunge | mdInline | safe }}</p>
+      {% if v.dubbio %}<p class="cl-p cl-dubbio"><b>Il dubbio</b>{{ v.dubbio | mdInline | safe }}</p>{% endif %}
+    </section>
+  {% endfor %}
+  </div>
+{%- endmacro -%}
+{%- set sp = controluceSpotify[o.id] if (o.tipo == "musica" and controluceSpotify) else null -%}
+{%- set vic = collections.controluce | controluceVicine(o.id) -%}
+<div class="clo" style="--cl:{{ o.colore }}">
+  <nav class="breadcrumb" aria-label="Navigazione"><a href="/">Home</a><span class="breadcrumb-sep" aria-hidden="true">·</span><a href="/indice/">Indice</a><span class="breadcrumb-sep" aria-hidden="true">·</span><a href="/controluce/">Controluce</a></nav>
+  <header class="clo-head">
+    <div class="clp-fig clo-fig{% if sp and sp.cover and not o.immagineVerificata %} clp-fig--cov{% endif %}">
+      {%- if o.immagineVerificata -%}<img src="{{ o.immagineVerificata.src }}" alt="{{ o.titolo }}, {{ o.autore }}"{% if o.immagine and o.immagine.fuoco %} style="object-position:{{ o.immagine.fuoco }}"{% endif %}>
+      {%- elif sp and sp.cover -%}<img src="{{ sp.cover }}" alt="Copertina di {{ o.titolo }}">
+      {%- else -%}<b aria-hidden="true">{{ (o.titolo | replace("*",""))[0] }}</b>{%- endif -%}
+    </div>
+    <div class="clo-id">
+      <p class="clo-k"><i class="cl-dot" aria-hidden="true"></i>Controluce{% if o.tipoLabel %} · {{ o.tipoLabel }}{% endif %}</p>
+      <h1 class="clo-t">{{ o.titolo }}</h1>
+      <p class="clo-a">{{ o.autore }}<br><span>{{ o.edizione }}</span></p>
+      {% if o.succede %}<p class="clo-s">{{ o.succede | mdInline | safe }}</p>{% endif %}
+      <p class="clo-l">
+        {% if o.tipo == "musica" %}{% if sp %}<a class="cl-sp" href="{{ sp.url }}" rel="noopener"><img src="/images/controluce/spotify-icon.svg" alt="Spotify" width="21" height="21">Ascolta su Spotify</a>{% endif %}
+        {% else %}<a href="{{ o.link.url }}" rel="noopener">{{ o.link.label }}&nbsp;&#8599;</a>{% endif %}
+        {% if o.video %}<a href="{{ o.video.url }}" rel="noopener">{{ o.video.label }}&nbsp;&#8599;</a>{% endif %}
+      </p>
+      {% if o.voci.length == 1 %}<h2 class="clo-h clo-h--uno">Accanto a</h2>{{ voci(o) }}{% endif %}
+      {% if o.immagineVerificata %}{% set im = o.immagineVerificata %}<p class="clo-cr">Foto: {{ im.autore }} · {% if im.stampa %}{{ "dal press kit di" if im.via == "press kit" else "per concessione di" }} <a href="{{ im.fonte }}" rel="noopener">{{ im.concessione }}&nbsp;&#8599;</a>{% else %}<a href="{{ im.licenzaUrl }}" rel="noopener">{{ im.licenza }}</a> · <a href="{{ im.fonte }}" rel="noopener">Wikimedia Commons&nbsp;&#8599;</a>{% endif %}</p>{% endif %}
+    </div>
+  </header>
+
+  {% if o.voci.length > 1 %}
+  <h2 class="clo-h">Accanto a {{ o.voci.length }} voci</h2>
+  {{ voci(o) }}
+  {% endif %}
+
+  <nav class="cl-giro clo-giro" aria-label="Altre opere di Controluce">
+    {% if vic.prima %}<a href="/controluce/{{ (collections.controluce | controluceVicineId(o.id)).prima }}/" rel="prev">&#8592;&nbsp;<i>{{ vic.prima.titolo }}</i></a>{% else %}<span></span>{% endif %}
+    <a href="/controluce/">Tutte le opere</a>
+    {% if vic.dopo %}<a href="/controluce/{{ (collections.controluce | controluceVicineId(o.id)).dopo }}/" rel="next"><i>{{ vic.dopo.titolo }}</i>&nbsp;&#8594;</a>{% else %}<span></span>{% endif %}
+  </nav>
+</div>

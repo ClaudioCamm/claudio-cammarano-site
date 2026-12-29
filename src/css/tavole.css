@@ -1075,3 +1075,108 @@ html[lang="en"] main p a:not([class]):hover{text-decoration-color:currentColor}
 .cl-autore-t{font-style:italic;font-weight:600}
 .cl-autore-m,.cl-autore-v{font-size:12px;font-stretch:80%}
 .cl-autore-v a{color:inherit;text-decoration:none;border-bottom:1.5px solid currentColor}
+
+/* ── CONTROLUCE: pagina /controluce/, accesso dall'Indice, giro fra le opere ── */
+.cl-k-a{color:inherit;text-decoration:none}
+.cl-k-a:hover{text-decoration:underline}
+.cl-giro{display:flex;justify-content:space-between;gap:10px;margin:10px 0 0;padding-top:8px;border-top:1px solid rgba(22,19,15,.3);font:400 12px/1.3 var(--font-sans);font-stretch:80%}
+.cl-giro a{color:var(--ink);text-decoration:none}
+.cl-giro a:hover{text-decoration:underline}
+.clp-intro{max-width:640px}
+.clp-bar{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 22px;padding:12px 0;border-top:1px solid var(--ink);border-bottom:1px solid rgba(22,19,15,.18);font:500 11px/1 var(--font-sans);letter-spacing:.12em;text-transform:uppercase}
+.clp-bar[hidden]{display:none}
+.clp-bar button{all:unset;cursor:pointer;padding:6px 10px;border:1px solid rgba(22,19,15,.25);border-radius:2px}
+.clp-bar button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.clp-bar button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.clp-bar i{display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid var(--ink);margin-right:6px;vertical-align:-1px}
+.clp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.clp-card{background:var(--cl);color:var(--ink);border-radius:2px;display:flex;flex-direction:column}
+.clp-card[hidden]{display:none}
+.clp-fig{display:block;position:relative;aspect-ratio:4/3;overflow:hidden;background:color-mix(in srgb,var(--cl) 82%,#16130F)}
+.clp-fig img{width:100%;height:100%;object-fit:cover;display:block}
+.clp-fig--cov{display:flex;align-items:center;justify-content:center}
+.clp-fig--cov img{width:auto;height:78%;aspect-ratio:1;object-fit:contain}
+.clp-fig b{position:absolute;left:-.04em;bottom:-.28em;font:italic 400 230px/1 var(--font-display);color:color-mix(in srgb,var(--cl) 55%,#16130F);letter-spacing:-.02em}
+.clp-body{padding:16px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.clp-t{font:italic 400 21px/1.15 var(--font-display);margin:0}
+.clp-t a{color:inherit;text-decoration:none}
+.clp-t a:hover{text-decoration:underline}
+.clp-a{font:400 13px/1.3 var(--font-sans);margin:0}
+.clp-v{margin:auto 0 0;padding-top:10px;border-top:1px solid rgba(22,19,15,.35);font:400 13px/1.45 var(--font-sans)}
+.clp-v span{font-size:10px;letter-spacing:.1em;text-transform:uppercase;opacity:.7;margin-right:5px}
+.clp-v a{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
+.clp-v small{font-size:inherit;opacity:.65}
+.ix-cl{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;padding:10px 0 4px}
+.ix-cl-t{font:400 19px/1.55 var(--font-serif);margin:0;color:var(--ink)}
+.ix-cl-v{display:inline-flex;align-items:center;gap:7px;font:500 14px/1 var(--font-sans);padding:5px 10px 5px 8px;border:1px solid var(--ink);border-radius:2px;color:var(--ink);text-decoration:none;vertical-align:2px;white-space:nowrap}
+.ix-cl-v i{width:10px;height:10px;border-radius:50%;border:1.5px solid var(--ink);background:var(--cl)}
+.ix-cl-v:hover{background:var(--cl)}
+.ix-cl-go{font:600 11px/1 var(--font-sans);letter-spacing:.12em;text-transform:uppercase;margin-top:12px;display:inline-block;color:var(--ink);text-decoration:none}
+.ix-cl-go:hover{text-decoration:underline}
+.ix-cl-tiles{display:flex;gap:6px}
+.ix-cl-tiles span{width:54px;height:54px;border-radius:2px;background:var(--cl) center/cover no-repeat}
+@media (max-width:760px){.ix-cl{grid-template-columns:1fr}.ix-cl-tiles span{width:48px;height:48px}}
+.clp,.ix-cl,.clp-bar{--ink:#16130F}
+/* ── CONTROLUCE: pagina della singola opera ── */
+.clo{--ink:#16130F;color:var(--ink)}
+.clo-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:start;margin:22px 0 34px;padding-top:22px;border-top:var(--tv-rule)}
+.clo-fig{border-radius:2px}
+.clo-fig b{font-size:340px}
+.clo-k{margin:0 0 10px;display:flex;align-items:center;gap:7px;font:700 10.5px/1.2 var(--font-sans);font-stretch:72%;letter-spacing:.16em;text-transform:uppercase}
+.clo-t{font:italic 400 clamp(36px,4.4vw,56px)/1.02 var(--font-display);margin:0 0 12px}
+.clo-a{font:400 15px/1.4 var(--font-sans);margin:0 0 16px}
+.clo-a span{color:#555}
+.clo-s{font:400 17px/1.55 var(--font-serif);margin:0 0 16px}
+.clo-l{display:flex;flex-wrap:wrap;gap:8px 18px;font:400 13px/1.3 var(--font-sans);margin:0}
+.clo-l a{color:var(--ink);text-decoration:none;border-bottom:1.5px solid var(--ink)}
+.clo-l .cl-sp{border:0;display:inline-flex;gap:8px;align-items:center}
+.clo-cr{font:400 11.5px/1.4 var(--font-sans);color:#666;margin:12px 0 0}
+.clo-cr a{color:inherit}
+.clo-h{font:600 11px/1 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;margin:0 0 14px}
+.clo-voci{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.clo-v{background:var(--cl);border-radius:2px;padding:18px 20px}
+.clo-vk{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin:0 0 14px;font:700 10.5px/1.2 var(--font-sans);font-stretch:72%;letter-spacing:.16em;text-transform:uppercase}
+.clo-v .ix-cl-v{background:#fff;letter-spacing:0;text-transform:none;font-stretch:100%}
+.clo-v .cl-p{font:400 15px/1.5 var(--font-serif);margin:0 0 12px}
+.clo-v .cl-p b{display:block;font:700 10.5px/1.2 var(--font-sans);font-stretch:72%;letter-spacing:.16em;text-transform:uppercase;margin-bottom:4px}
+.clo-v .cl-dubbio{border-left:3px solid var(--ink);padding-left:12px;font-style:italic}
+.clo-giro{margin-top:28px;font-size:13px}
+@media (max-width:760px){.clo-head{grid-template-columns:1fr}}
+.clo-h--uno{margin:22px 0 10px}
+.clo-id .clo-voci{grid-template-columns:1fr}
+@media (max-width:760px){.clo-head{gap:18px}.clo-fig b{font-size:260px}.clo-voci{grid-template-columns:1fr}.clo-giro{flex-wrap:wrap}.clo-giro a[rel]{flex:1 1 45%}}
+@media (max-width:760px){
+  .clp-bar{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:18px 0 16px}
+  .clp-bar::-webkit-scrollbar{display:none}
+  .clp-bar button{white-space:nowrap;flex:none}
+  .clp-fig{aspect-ratio:16/9}
+  .clp-fig b{font-size:190px}
+  .clo-fig{aspect-ratio:4/3}
+  .cl-giro{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px}
+  .cl-giro a[rel=next]{text-align:right}
+  .cl-giro>a[href="/controluce/"]{grid-column:1/-1;grid-row:2;text-align:center}
+  .cl-giro>span{display:block}
+}
+/* Linguette come miniature: una per opera, immagine o copertina o iniziale */
+.cl-opera[hidden]{display:none}
+.cl-tabs{gap:6px;margin-bottom:8px}
+.cl-tabs button{flex:none!important;width:46px;height:46px;padding:0;border:0;border-radius:2px;background:color-mix(in srgb,var(--cl) 70%,#16130F) center/cover no-repeat;opacity:.55;position:relative;overflow:hidden;text-align:left}
+.cl-tabs button b{position:absolute;left:3px;bottom:-9px;font:italic 400 44px/1 var(--font-display);color:color-mix(in srgb,var(--cl) 40%,#16130F)}
+.cl-tabs button[aria-selected=true]{opacity:1;outline:2px solid var(--ink);outline-offset:2px}
+.cl-tabs button:hover{opacity:.85}
+.cl--tabbed .cl-opera{border-radius:2px}
+.cl-t a{color:inherit;text-decoration:none}
+.cl-t a:hover{text-decoration:underline}
+/* Controluce fuori dai riquadri colorati: segue i colori del sito (anche scuro) */
+.clo,.clp-bar,.ix-cl{--ink:var(--color-text);color:var(--color-text)}
+.clo-a span{color:inherit;opacity:.7}
+.clo-cr{color:inherit;opacity:.65}
+.clo-v,.clp-card{--ink:#16130F;color:#16130F}
+.clo-v .ix-cl-v{background:#fff;color:#16130F;border-color:#16130F}
+.clp-bar button{border-color:var(--color-border)}
+.clp-bar button[aria-pressed=true]{background:var(--color-text);color:var(--color-bg);border-color:var(--color-text)}
+.clp-bar i{border-color:var(--color-text)}
+.ix-cl-v{border-color:var(--color-text);color:var(--color-text)}
+.ix-cl-v i{border-color:var(--color-text)}
+.ix-cl-v:hover{color:#16130F}
+.clo-k .cl-dot{--ink:var(--color-text)}

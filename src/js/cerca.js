@@ -33,6 +33,7 @@
     [/^\/curated\//, 'Curated', 'curated'],
     [/^\/catene\//, 'Catene', 'catene'],
     [/^\/concetti\//, 'Concetti', 'concetti'],
+    [/^\/controluce\//, 'Controluce', 'controluce'],
     [/^\/serie\//, 'Serie', 'serie'],
     [/^\/learning\//, 'Learning log', 'learning'],
     [/^\/(tag|temi)\//, 'Argomenti e temi', 'tag'],
