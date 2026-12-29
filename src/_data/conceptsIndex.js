@@ -7037,19 +7037,6 @@ module.exports = [
     ]
   },
   {
-    name: "Ramayana",
-    type: "testo",
-    geo: { modo: "diretta", paesi: ["India"] },
-    sameAs: ["https://www.wikidata.org/wiki/Q37293"],
-    related: [
-      { name: "archetipo", why: "Ram è l'archetipo del sovrano giusto; per un pubblico che non lo venera, un archetipo senza ombre diventa difficile da raccontare." }
-    ],
-    note: "Poema epico sanscrito attribuito a Valmiki, composto nell'arco di più secoli prima e dopo l'inizio dell'era volgare, che narra le imprese del dio-re Rama contro il demone Ravana. L'archivio lo incontra come materia di un'industria culturale: nel 2026 il cinema indiano ne fa il film più costoso della propria storia e il primo di una serie pensata per il mercato mondiale. **La tensione che la voce porta è quella fra il racconto sacro, che non tollera libertà, e il racconto commerciale, che ne ha bisogno.**",
-    articles: [
-      { title: "“Ramayana”, India's biggest film, turns a Hindu god into a star", url: "/curated/2026-11-12-economist-ramayana-film-india/", _source: "curated" }
-    ]
-  },
-  {
     name: "soft power",
     type: "teoria",
     geo: { modo: "nessuna", paesi: [] },
@@ -7861,6 +7848,30 @@ module.exports = [
     ],
     articles: [
       { title: "How effective altruism conquered the world", url: "/curated/2026-10-01-economist-movimento-che-ha-costruito-cio-che-temeva/", _source: "curated" }
+    ]
+  },
+
+  {
+    name: "Philosophical Explanations",
+    type: "testo",
+    sameAs: ["https://www.wikidata.org/wiki/Q7186167"],
+    geo: { modo: "diretta", paesi: ["Stati Uniti"] },
+    note: "Libro di Robert Nozick, pubblicato nel 1981 dalla Belknap Press di Harvard. Si apre con una dichiarazione di metodo: la filosofia cerca di spiegare come una cosa sia possibile, e rinuncia agli argomenti che costringono all'assenso. Il capitolo sulla conoscenza la definisce come tracciamento della verità. Una credenza vera è conoscenza se, nel caso la cosa fosse falsa, non la si crederebbe. Deve valere anche il caso opposto: in circostanze un po' diverse in cui la cosa restasse vera, la si crederebbe ancora. Le due tesi tornano in punti diversi dell'archivio. La condizione controfattuale è il precedente da cui Duncan Pritchard prende le distanze con la sua idea di sicurezza, e ha una struttura simile a quella del test severo di Deborah Mayo. La distinzione fra spiegare e dimostrare torna nella matematica fatta con le macchine, dove dimostrazioni verificate formalmente arrivano prima che qualcuno le capisca. **La domanda che la voce tiene aperta è se una dimostrazione che nessuno sa spiegare aggiunga conoscenza o soltanto certezza.**",
+    revisione: { data: "2026-12-29", pezzi: 7, writings: 0, catene: 0 },
+    related: [
+      { name: "Nozick, Robert", why: "Il libro in cui Nozick lega la conoscenza al tracciamento della verità e preferisce la spiegazione alla dimostrazione." },
+      { name: "rischio modale", why: "La sicurezza di Pritchard nasce come risposta alla condizione di sensibilità formulata in questo libro." },
+      { name: "test severo", why: "Due condizioni controfattuali: la credenza che non si formerebbe se fosse falsa, il test che boccerebbe l'ipotesi falsa." },
+      { name: "dimostrazione assistita dal calcolatore", why: "Nozick separa lo spiegare dal dimostrare, e le dimostrazioni delle macchine arrivano verificate prima di essere capite." }
+    ],
+    articles: [
+      { title: "Hannah Fry: How OpenAI has caused an existential crisis in mathematics", url: "/curated/2026-10-14-fry-openai-crisi-matematica-newscientist/", _source: "curated" },
+      { title: "Aaronson-Ambainis Conjecture proved! (By AI, of course)", url: "/curated/2026-11-08-aaronson-congettura-dimostrata-ai-shtetl/", _source: "curated" },
+      { title: "AI has proved that a theory underpinning fundamental physics is trustworthy", url: "/curated/2026-11-11-economist-yang-mills-dimostrazione-ai/", _source: "curated" },
+      { title: "Hugo Duminil-Copin, de l'autre côté de la machine", url: "/curated/2026-11-14-duminil-copin-matematica-macchina-grandcontinent/", _source: "curated" },
+      { title: "Performance is outpacing understanding and safety in AI, says Terence Tao", url: "/curated/2026-11-18-tao-prestazioni-comprensione-ai-economist/", _source: "curated" },
+      { title: "AI may have solved math’s greatest mystery. Can humans understand the answer?", url: "/curated/2026-11-20-savitsky-riemann-claude-science/", _source: "curated" },
+      { title: "What is a non-foolish risk?", url: "/curated/2026-12-24-pritchard-rischio-fragilita-aeon/", _source: "curated" }
     ]
   }
 

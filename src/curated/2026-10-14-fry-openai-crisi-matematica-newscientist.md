@@ -12,5 +12,5 @@ description: |
 
   Da qui la crisi che Fry descrive, simile a quella di Lee Sedol dopo AlphaGo: se una macchina chiude i problemi senza produrre comprensione, la ricerca deve ridire a che cosa servono i problemi aperti. Il suo giudizio su OpenAI è duro, «conquest over stewardship», e va letto come quello di una parte. Le dimostrazioni, lei stessa lo lascia intendere, non sono ancora state verificate.
 tags: [curated, ai, scienza, ricerca]
-concepts: ["OpenAI", "estrattivismo cognitivo", "delega epistemica", "verum ipsum factum"]
+concepts: ["OpenAI", "estrattivismo cognitivo", "delega epistemica", "verum ipsum factum", "Philosophical Explanations"]
 ---
