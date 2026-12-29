@@ -11,7 +11,8 @@
 // - funzione: una delle sei di ENTIA (slug di entia.funzioni)
 // - succede: che cosa fa l'opera, sotto i 250 caratteri. Si parte da ciò che si vede
 //   e si sente (spazio, corpi, suono, luce), non dal riassunto del tema
-// - voci: da 1 a 3, la prima è la principale. Per ciascuna:
+// - voci: almeno una, senza tetto; la prima è la principale. Ogni voce in più deve
+//   avere un «aggiunge» suo, che non ripeta quello delle altre. Per ciascuna:
 //     nome     concetto esistente
 //     modo     "interpretazione" (l'opera parla di ciò di cui parla la voce)
 //              "uso"             (sono io a portarla su una voce che non tematizza)
@@ -33,6 +34,12 @@
 // - immagine: { commons: "File:…" } — la scarica e verifica lo script
 //     scripts/controluce/immagini.mjs, solo con licenza PD, CC0, CC BY, CC BY-SA.
 //     fuoco (facoltativo): il punto da tenere nel ritaglio 16:10, es. "50% 24%"
+//   oppure immagine: { stampa: { file, autore, concessione, via, data, fonte } } — una foto
+//     messa a disposizione della stampa da chi produce l'opera (via: "press kit") o
+//     concessa per iscritto (via: "permesso"): file in src/images/controluce/,
+//     autore della foto, chi la diffonde o concede, giorno in cui è stata presa o
+//     concessa, pagina della fonte. Solo per parlare di quell'opera; si toglie su
+//     richiesta di chi ne ha i diritti
 // - spotify: indirizzo dell'album (Condividi → Copia link). Copertina, etichetta
 //     e anno arrivano da Spotify alla build (src/_data/controluceSpotify.js).
 //
@@ -409,5 +416,36 @@ module.exports = [
         dubbio: "Un disco in prima persona di un misantropo si può ascoltare come denuncia o come modello: da che cosa si capisce che è una critica?" }
     ],
     spotify: "https://open.spotify.com/album/7a7arAXDE0BiaMgHLhdjGF"
+  },
+  {
+    id: "oyen-antigone",
+    tipo: "opera",
+    titolo: "Antigone",
+    autore: "Alan Lucien Øyen, winter guests",
+    edizione: "Teatro Argentina, Roma, 2025; Athens Epidaurus Festival, 2026",
+    data: "2026-12-29",
+    funzione: "strumento-concettuale",
+    succede: "Nove interpreti, alcuni del Tanztheater Wuppertal di Pina Bausch, fra sette pareti di legno che ruotano e diventano le porte di Tebe, un letto, un tetto. Movimento e parola si alternano; telecamere dal vivo proiettano i corpi sulle pareti.",
+    voci: [
+      { nome: "femminicidio",
+        modo: "interpretazione",
+        succede: "Antigone non ha un volto solo: il ruolo passa a tutte le interpreti. Una di loro si presenta più volte con nomi di donne reali e mitiche, e in scena scorrono elenchi di nomi di vittime della violenza.",
+        aggiunge: "La voce difende la categoria perché misura un pattern che i dati mostrano. Lo spettacolo fa il lavoro inverso, e complementare: ai numeri restituisce i nomi, uno per uno.",
+        dubbio: "Una recensione romana obietta che fare di tutte le donne un’unica Antigone le appiattisce in una vittima, mentre nel mito è una ribelle consapevole. Moltiplicarla la rende visibile o la cancella?" },
+      { nome: "hybris",
+        modo: "interpretazione",
+        succede: "Le pareti di legno sono le porte di Tebe, e la domanda dichiarata è che cosa voglia dire agire quando legge e giustizia si separano. Alla fine del secondo atto, sulla schiena di un interprete, col gesso: vergogna, giustizia, incesto, onore.",
+        aggiunge: "Nel testo le hybris sono due: l’inflessibilità di Creonte e la testardaggine di Antigone, chiusa nei soli legami di sangue. A lei la si perdona perché il potere sta tutto dall’altra parte, e gli errori di Creonte li pagano tutti.",
+        dubbio: "Attualizzata, Antigone diventa vittima e non può più avere colpe. Ma senza colpa perde anche l’agency: si può restituirle la responsabilità senza dare ragione a Creonte?" },
+      { nome: "Nussbaum, Martha",
+        modo: "uso",
+        aggiunge: "In *The Fragility of Goodness* (1986) Nussbaum legge Creonte e Antigone come due semplificazioni dei valori in conflitto. È ciò che l’attualizzazione lascia fuori, ed è ciò che fa di *Antigone* una tragedia." },
+      { nome: "contrappesi istituzionali",
+        modo: "uso",
+        aggiunge: "Nella voce un contrappeso esiste se produce un atto pubblico. A Tebe c’è solo l’avvertimento di Tiresia, che Creonte ascolta troppo tardi: gli errori di chi comanda senza contrappesi li pagano tutti." }
+    ],
+    link: {"url":"https://winterguests.com/productions/antigone","label":"Scheda di winter guests"},
+    video: {"url":"https://vimeo.com/1108470045","label":"Teaser ufficiale"},
+    immagine: { stampa: { file: "oyen-antigone.jpg", autore: "Mats Bäcker", concessione: "Athens Epidaurus Festival", via: "press kit", data: "2026-12-29", fonte: "https://www.aefestival.gr/en/antigone" }, fuoco: "50% 0%" }
   }
 ];

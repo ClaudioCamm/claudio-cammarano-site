@@ -22,7 +22,8 @@
     {% if o.immagineVerificata %}{% set im = o.immagineVerificata %}
     <figure class="cl-img">
       <img src="{{ im.src }}" alt="{{ o.titolo }}, {{ o.autore }}" loading="lazy" decoding="async"{% if o.immagine and o.immagine.fuoco %} style="object-position:{{ o.immagine.fuoco }}"{% endif %}{% if im.w %} width="{{ im.w }}" height="{{ im.h }}"{% endif %}>
-      <figcaption>Foto: {{ im.autore }} · <a href="{{ im.licenzaUrl }}" rel="noopener">{{ im.licenza }}</a> · <a href="{{ im.fonte }}" rel="noopener">Wikimedia Commons&nbsp;&#8599;</a></figcaption>
+      {% if im.stampa %}<figcaption>Foto: {{ im.autore }} · {{ "dal press kit di" if im.via == "press kit" else "per concessione di" }} <a href="{{ im.fonte }}" rel="noopener">{{ im.concessione }}&nbsp;&#8599;</a></figcaption>
+      {% else %}<figcaption>Foto: {{ im.autore }} · <a href="{{ im.licenzaUrl }}" rel="noopener">{{ im.licenza }}</a> · <a href="{{ im.fonte }}" rel="noopener">Wikimedia Commons&nbsp;&#8599;</a></figcaption>{% endif %}
     </figure>
     {% endif %}
     <p class="cl-k"><span><i class="cl-dot" aria-hidden="true"></i>Controluce{% if o.tipoLabel %} · {{ o.tipoLabel }}{% endif %}{% if clMulti %} · {{ loop.index }}/{{ opereVoce.length }}{% endif %}</span><span title="Come l’opera sta accanto a questa voce: vedi il colophon">{{ o.qui.modoLabel }}</span></p>
