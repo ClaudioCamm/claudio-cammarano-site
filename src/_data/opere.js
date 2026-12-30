@@ -596,7 +596,7 @@ module.exports = [
         aggiunge: "La verità sul traditore resta nascosta perché la causa ha bisogno del suo martire. La voce guarda il canale; qui il canale è il silenzio di chi sa." }
     ],
     link: {"url":"https://www.cong-pratt.com/libro/le-celtiche/","label":"Scheda di Cong"},
-    immagine: null
+    immagine: { copertina: { file: "pratt-le-celtiche-cop.jpg", edizione: "Casterman, 1980", fonte: { url: "https://www.bedetheque.com/BD-Corto-Maltese-Tome-6-Les-Celtiques-18143.html", label: "Bedetheque" }, scarica: "https://www.bedetheque.com/media/Couvertures/cortomaltesenetb06.jpg" } }
   },
   {
     id: "pratt-le-etiopiche",
@@ -613,7 +613,7 @@ module.exports = [
         aggiunge: "La voce dice che «Occidente» è anche una graduatoria. Qui la graduatoria ha un forte, un comandante razzista e un nome di comodo per il nemico; e un amico musulmano che giudica l’europeo, non il contrario." }
     ],
     link: {"url":"https://www.cong-pratt.com/en/?p=22718","label":"Scheda di Cong"},
-    immagine: null
+    immagine: { copertina: { file: "pratt-le-etiopiche-cop.jpg", edizione: "Casterman, 1978", fonte: { url: "https://www.bedetheque.com/BD-Corto-Maltese-Tome-2-Les-Ethiopiques-18144.html", label: "Bedetheque" }, scarica: "https://www.bedetheque.com/media/Couvertures/CortoNBBroche02.jpg" } }
   },
   {
     id: "pratt-la-casa-dorata-di-samarcanda",
@@ -630,7 +630,7 @@ module.exports = [
         aggiunge: "Pochi anni dopo il genocidio armeno, la memoria non è ancora storia: è vendetta, e un bambino orfano che viaggia con Corto. Pratt mostra il punto in cui il passato non è passato." }
     ],
     link: {"url":"https://www.cong-pratt.com/en/?p=22822","label":"Scheda di Cong"},
-    immagine: null
+    immagine: { copertina: { file: "pratt-la-casa-dorata-di-samarcanda-cop.jpg", edizione: "Casterman, 1986", fonte: { url: "https://www.bedetheque.com/BD-Corto-Maltese-Tome-8-La-maison-doree-de-Samarkand-18152.html", label: "Bedetheque" }, scarica: "https://www.bedetheque.com/media/Couvertures/cortomaltesenetb08.jpg" } }
   },
   {
     id: "miyazaki-porco-rosso",
