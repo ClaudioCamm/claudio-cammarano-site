@@ -2265,7 +2265,8 @@ module.exports = [
       { title: "Internet Governance in 2026: Sovereignty, Security, and the Limits of Multistakeholderism", url: "/curated/2026-01-04-kulesza-internet-governance-2026-circleid/", _source: "curated" },
       { title: "Kids outlearn AI—and we still don't know why", url: "/curated/2026-08-24-cutts-divario-efficienza-dati-mit-techreview/", _source: "curated" },
       { title: "Can the News Exist Without Big Tech? The Atlas Says Yes", url: "/curated/2026-10-08-bell-chaplin-the-atlas-cjr/", _source: "curated" },
-      { title: "Le tenebre non sono il nostro destino. Intervista ad Asma Mhalla", url: "/curated/2026-10-21-molteni-mhalla-pandora/", _source: "curated" }
+      { title: "Le tenebre non sono il nostro destino. Intervista ad Asma Mhalla", url: "/curated/2026-10-21-molteni-mhalla-pandora/", _source: "curated" },
+      { title: "Anthropic under fire for hoovering up metadata on Claude users", url: "/curated/2026-12-28-mann-umber-finch-metadati-anthropic-register/", _source: "curated" }
     ]
   },
   {
@@ -2695,7 +2696,8 @@ module.exports = [
       { title: "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI", url: "/curated/2026-12-13-douthat-amodei-60-minutes-cbs/", _source: "curated" },
       { title: "Anthropic AI Can’t Be Monitored by Humans Alone, Evaluator Says", url: "/curated/2026-12-22-eastland-ghaffary-metr-anthropic-monitoraggio-bloomberg/", _source: "curated" },
       { title: "AI Labs Are Fighting Commoditization (With Politics)", url: "/curated/2026-12-23-wang-laboratori-ai-commoditizzazione-politica/", _source: "curated" },
-      { title: "Why scientists are breaking up with Claude", url: "/curated/2026-12-23-hall-scienziati-restrizioni-claude-sciam/", _source: "curated" }
+      { title: "Why scientists are breaking up with Claude", url: "/curated/2026-12-23-hall-scienziati-restrizioni-claude-sciam/", _source: "curated" },
+      { title: "Anthropic under fire for hoovering up metadata on Claude users", url: "/curated/2026-12-28-mann-umber-finch-metadati-anthropic-register/", _source: "curated" }
     ]
   },
   {
@@ -7383,7 +7385,8 @@ module.exports = [
     related: [ { name: "funzionalismo", why: "La stanza cinese è l'obiezione classica al funzionalismo, perché un sistema può fare tutto ciò che fa chi capisce senza capire nulla." } ],
     note: "Esperimento mentale proposto da John Searle nel 1980, in «Minds, Brains, and Programs». Una persona chiusa in una stanza risponde a messaggi in cinese seguendo un manuale di regole, senza capirne una parola, e chi sta fuori crede di parlare con qualcuno che il cinese lo conosce. Per Searle è ciò che fa un computer: manipola simboli senza sapere che cosa significano. L'archivio lo ritrova nel dibattito sulla coscienza dei modelli linguistici, dove la stanza risponde in qualunque lingua. Nel 2026 David Weinberger ne riprende la conclusione e cerca nel corpo l'origine del significato che Searle lasciava senza spiegazione. **La domanda che la voce tiene aperta è se il significato richieda un corpo o soltanto un uso abbastanza ricco dei simboli.**",
     articles: [
-      { title: "Why AI and Consciousness May Never Meet", url: "/curated/2026-11-12-weinberger-coscienza-corpo-mitpress/", _source: "curated" }
+      { title: "Why AI and Consciousness May Never Meet", url: "/curated/2026-11-12-weinberger-coscienza-corpo-mitpress/", _source: "curated" },
+      { title: "Data centers are the ugliest and most honest buildings on the planet", url: "/curated/2026-12-26-kennicott-data-center-architettura-washingtonpost/", _source: "curated" }
     ]
   },
 
@@ -7786,7 +7789,8 @@ module.exports = [
       { title: "The Curious Power of Punctuation", url: "/curated/2026-09-28-menand-punteggiatura-autore-newyorker/", _source: "curated" },
       { title: "Most major UK news publishers saw Google search visibility fall in 2026", url: "/curated/2026-11-10-tobitt-visibilita-google-editori-uk-pressgazette/", _source: "curated" },
       { title: "Are AI agents about to take over the internet? What newsrooms can do now", url: "/curated/2026-11-25-adami-agenti-ai-redazioni-reuters/", _source: "curated" },
-      { title: "Vampires Are So Yesterday. Today’s Lust Object May Be a Doorknob.", url: "/curated/2026-12-02-wu-romance-oggetti-senzienti-nyt/", _source: "curated" }
+      { title: "Vampires Are So Yesterday. Today’s Lust Object May Be a Doorknob.", url: "/curated/2026-12-02-wu-romance-oggetti-senzienti-nyt/", _source: "curated" },
+      { title: "Google's rigged plan for rivals, publishers and itself", url: "/curated/2026-12-28-sutton-google-licenza-concorrenti-futuremedia/", _source: "curated" }
     ]
   },
 
