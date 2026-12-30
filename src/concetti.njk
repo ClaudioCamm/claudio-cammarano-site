@@ -63,6 +63,8 @@ eleventyComputed:
     {% if concept.note %}
     <div class="tag-page-intro">{{ concept.note | mdBlock | safe }}</div>
     {% endif %}
+    {% set fr = (copertine | frontespizio(concept.name)) if concept.type == "testo" else null %}
+    {% if fr %}{% include "components/frontespizio.njk" %}{% endif %}
     {% if opereVoce.length %}{% include "components/controluce.njk" %}{% endif %}
     {% set opereAutore = collections.controluce | opereDiAutore(concept.name) %}
     {% if opereAutore.length %}{% include "components/controluce-autore.njk" %}{% endif %}

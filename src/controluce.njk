@@ -28,9 +28,10 @@ permalink: "/controluce/"
     {%- set sp = controluceSpotify[o.id] if (o.tipo == "musica" and controluceSpotify) else null -%}
     {%- set qui = "/controluce/" + o.id + "/" -%}
     <article class="clp-card" style="--cl:{{ o.colore }}" data-temi="{% for v in o.voci %}{{ v.tema }}|{% endfor %}">
-      <a class="clp-fig{% if sp and sp.cover and not o.immagineVerificata %} clp-fig--cov{% endif %}" href="{{ qui }}" tabindex="-1" aria-hidden="true">
+      <a class="clp-fig{% if ((sp and sp.cover) or o.copertinaVerificata) and not o.immagineVerificata %} clp-fig--cov{% endif %}" href="{{ qui }}" tabindex="-1" aria-hidden="true">
         {%- if o.immagineVerificata -%}<img src="{{ o.immagineVerificata.src }}" alt="" loading="lazy" decoding="async"{% if o.immagine and o.immagine.fuoco %} style="object-position:{{ o.immagine.fuoco }}"{% endif %}>
         {%- elif sp and sp.cover -%}<img src="{{ sp.cover }}" alt="" loading="lazy" decoding="async">
+        {%- elif o.copertinaVerificata -%}<img src="{{ o.copertinaVerificata.src }}" alt="" loading="lazy" decoding="async">
         {%- else -%}<b>{{ (o.titolo | replace("*","") | replace("«","") | replace("“",""))[0] }}</b>{%- endif -%}
       </a>
       <div class="clp-body">

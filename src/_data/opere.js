@@ -35,6 +35,10 @@
 // - immagine: { commons: "File:…" } — la scarica e verifica lo script
 //     scripts/controluce/immagini.mjs, solo con licenza PD, CC0, CC BY, CC BY-SA.
 //     fuoco (facoltativo): il punto da tenere nel ritaglio 16:10, es. "50% 24%"
+//   oppure immagine: { copertina: { file, edizione, fonte: { url, label }, scarica } } — per
+//     fumetti e libri: la copertina intera e piccola accanto al titolo, come per i dischi.
+//     Il file sta in src/images/controluce/ (scarica: indirizzo da cui lo prende
+//     scripts/copertine/scarica.mjs). Finché il file non c'è, non compare.
 //   oppure immagine: { stampa: { file, autore, concessione, via, data, fonte } } — una foto
 //     messa a disposizione della stampa da chi produce l'opera (via: "press kit") o
 //     concessa per iscritto (via: "permesso"): file in src/images/controluce/,

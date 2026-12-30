@@ -1,0 +1,11 @@
+{#- Frontespizio: la copertina della prima edizione di un testo dell'indice, sotto la nota.
+    Stesso campo di colore di Controluce (il Tema della voce) e stessa etichetta;
+    niente modalità né testi: è un dato bibliografico. -#}
+<figure class="fr" style="--cl:{{ concept.name | controluceColore }}" aria-label="Prima edizione">
+  <img src="/images/copertine/{{ fr.file }}" alt="{{ fr.cosa or "Copertina" }} della prima edizione di {{ concept.name }}" loading="lazy" decoding="async">
+  <figcaption>
+    <span class="fr-k">Prima edizione{% if fr.anno %} · {{ fr.anno }}{% endif %}</span>
+    <span class="fr-ed">{{ fr.edizione }}</span>
+    <span class="fr-src">{{ fr.cosa or "Copertina" }} · <a href="{{ fr.fonte.url }}" rel="noopener">{{ fr.fonte.label }}&nbsp;&#8599;</a></span>
+  </figcaption>
+</figure>

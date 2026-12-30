@@ -13,7 +13,7 @@
   <div class="cl-tabs" role="tablist" hidden>
     {% for o in opereVoce %}
     {%- set spT = controluceSpotify[o.id] if (o.tipo == "musica" and controluceSpotify) else null -%}
-    {%- set imT = o.immagineVerificata.src if o.immagineVerificata else (spT.cover if (spT and spT.cover) else "") -%}
+    {%- set imT = o.immagineVerificata.src if o.immagineVerificata else (spT.cover if (spT and spT.cover) else (o.copertinaVerificata.src if o.copertinaVerificata else "")) -%}
     <button type="button" role="tab" id="cl-tab-{{ o.id }}" aria-controls="cl-{{ o.id }}" aria-selected="{{ 'true' if loop.first else 'false' }}"{% if not loop.first %} tabindex="-1"{% endif %} aria-label="{{ o.titolo | replace('*','') }}, {{ o.autore }}" title="{{ o.titolo | replace('*','') }}"{% if imT %} style="background-image:url({{ imT }})"{% endif %}>{% if not imT %}<b aria-hidden="true">{{ (o.titolo | replace("*",""))[0] }}</b>{% endif %}</button>
     {% endfor %}
   </div>
@@ -29,10 +29,11 @@
     </figure>
     {% endif %}
     <p class="cl-k"><span><i class="cl-dot" aria-hidden="true"></i><a class="cl-k-a" href="/controluce/">Controluce</a>{% if o.tipoLabel %} · {{ o.tipoLabel }}{% endif %}{% if clMulti %} · {{ loop.index }}/{{ opereVoce.length }}{% endif %}</span><span title="Come l’opera sta accanto a questa voce: vedi il colophon">{{ o.qui.modoLabel }}</span></p>
-    {% if o.tipo == "musica" %}
+    {% if o.tipo == "musica" or o.copertinaVerificata %}{% set cv = o.copertinaVerificata %}
     <div class="cl-head">
-      {% if sp and sp.cover %}<a class="cl-cov" href="{{ sp.url }}" rel="noopener"><img src="{{ sp.cover }}" alt="Copertina di {{ o.titolo }}" width="96" height="96" loading="lazy" decoding="async"></a>{% endif %}
-      <div><h2 class="cl-t"><a href="/controluce/{{ o.id }}/">{{ o.titolo }}</a></h2><p class="cl-a">{{ o.autore }}<br>{{ o.edizione }}</p></div>
+      {% if sp and sp.cover %}<a class="cl-cov" href="{{ sp.url }}" rel="noopener"><img src="{{ sp.cover }}" alt="Copertina di {{ o.titolo }}" width="96" height="96" loading="lazy" decoding="async"></a>
+      {% elif cv %}<a class="cl-cov cl-cov--libro" href="{{ cv.fonte.url }}" rel="noopener"><img src="{{ cv.src }}" alt="Copertina di {{ o.titolo }}, {{ cv.edizione }}" width="96" loading="lazy" decoding="async"></a>{% endif %}
+      <div><h2 class="cl-t"><a href="/controluce/{{ o.id }}/">{{ o.titolo }}</a></h2><p class="cl-a">{{ o.autore }}<br>{{ o.edizione }}{% if cv %}<br><span class="cl-covcr">Copertina: {{ cv.edizione }} · <a href="{{ cv.fonte.url }}" rel="noopener">{{ cv.fonte.label }}&nbsp;&#8599;</a></span>{% endif %}</p></div>
     </div>
     {% else %}
     <h2 class="cl-t"><a href="/controluce/{{ o.id }}/">{{ o.titolo }}</a></h2>
