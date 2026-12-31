@@ -3259,7 +3259,8 @@ module.exports = [
       { title: "A hidden summit is taking place without Trump", url: "/curated/2026-12-18-zakaria-vertice-nascosto-washingtonpost/", _source: "curated" },
       { title: "What Howard Lutnick Won’t Say About Sending Chips to China", url: "/curated/2026-12-18-steinberger-lutnick-chip-cina-nyt/", _source: "curated" },
       { title: "Le commerce maritime est en train d'exploser", url: "/curated/2026-12-21-ray-commercio-marittimo-grand-continent/", _source: "curated" },
-      { title: "The New MAD", url: "/curated/2026-12-09-horowitz-kahl-nuova-mad-foreign-affairs/", _source: "curated" }
+      { title: "The New MAD", url: "/curated/2026-12-09-horowitz-kahl-nuova-mad-foreign-affairs/", _source: "curated" },
+      { title: "The Era of Mass Incarceration Is Ending for a Surprising Reason", url: "/curated/2026-12-16-wallace-wells-carcerazione-di-massa-generazioni-nyt/", _source: "curated" }
     ]
   },
   {
@@ -4525,7 +4526,8 @@ module.exports = [
       { title: "We're living through an explainer epidemic", url: "/curated/2026-09-10-pitcher-epidemia-explainer-dazed/", _source: "curated" },
       { title: "Japanese author Rie Kudan wins prestigious Akutagawa Prize for novel partly written by ChatGPT", url: "/curated/2024-01-17-kudan-akutagawa-cinque-per-cento-cnn/", _source: "curated" },
       { title: "Il triste dibattito sullo scrivere con l'IA", url: "/curated/2026-10-02-piacenza-triste-dibattito-scrivere-ia/", _source: "curated" },
-      { title: "We create our own reality", url: "/curated/2026-11-26-foster-eakin-teoria-francese-lrb/", _source: "curated" }
+      { title: "We create our own reality", url: "/curated/2026-11-26-foster-eakin-teoria-francese-lrb/", _source: "curated" },
+      { title: "Harry Potter e il realismo capitalista", url: "/curated/2026-12-30-nocerino-harry-potter-realismo-capitalista-culturewars/", _source: "curated" }
     ]
   },
   {
@@ -4787,7 +4789,8 @@ module.exports = [
       { title: "What Was the American Revolution For?", url: "/curated/2025-11-17-lepore-rivoluzione-americana-250-newyorker/", _source: "curated" },
       { title: "Social media exposure and anxiety and depression in young people: A systematic review and meta-analysis of longitudinal and experimental studies", url: "/curated/2026-10-04-peachey-social-ansia-depressione-meta-analisi/", _source: "curated" },
       { title: "The screen-time theory of teenage mental health needs a rethink", url: "/curated/2026-12-07-economist-teoria-schermi-salute-mentale-adolescenti/", _source: "curated" },
-      { title: "When Can We Say We Overreacted About Smartphones?", url: "/curated/2026-12-23-wallace-wells-smartphone-reazione-eccessiva-nyt/", _source: "curated" }
+      { title: "When Can We Say We Overreacted About Smartphones?", url: "/curated/2026-12-23-wallace-wells-smartphone-reazione-eccessiva-nyt/", _source: "curated" },
+      { title: "The Era of Mass Incarceration Is Ending for a Surprising Reason", url: "/curated/2026-12-16-wallace-wells-carcerazione-di-massa-generazioni-nyt/", _source: "curated" }
     ]
   },
   {
@@ -5801,7 +5804,8 @@ module.exports = [
     note: "Calo stabile della popolazione dovuto a una fecondità sotto il livello di sostituzione, con l'invecchiamento che ne segue. Nell'archivio entra nell'ottobre 2026 con Carl Minzner sulla Cina: popolazione al massimo nel 2021, poi in calo di tre o quattro milioni l'anno; matrimoni giù del 55 per cento fra il 2013 e il 2024. La voce tiene la tesi della sua chiusa: **la crisi demografica non è un destino, è l'accumulo di scelte** — sostenere le famiglie o dettare loro come vivere, accogliere gli immigrati o respingerli, proteggere i giovani o i privilegi acquisiti.",
     articles: [
       { title: "China’s Long Twilight", url: "/curated/2026-10-05-minzner-chinas-long-twilight-foreignaffairs/", _source: "curated" },
-      { title: "Westerners are fleeing their countries in record numbers", url: "/curated/2026-03-22-economist-emigrazione-occidente-record/", _source: "curated" }
+      { title: "Westerners are fleeing their countries in record numbers", url: "/curated/2026-03-22-economist-emigrazione-occidente-record/", _source: "curated" },
+      { title: "The Era of Mass Incarceration Is Ending for a Surprising Reason", url: "/curated/2026-12-16-wallace-wells-carcerazione-di-massa-generazioni-nyt/", _source: "curated" }
     ]
   },
   {
@@ -6622,7 +6626,8 @@ module.exports = [
     articles: [
       { title: "Le crociate delle culture wars non tirano più", url: "/curated/2026-11-05-mazzonis-culture-wars-midterm/", _source: "curated" },
       { title: "As Grand Theft Auto VI breaks records, games journalism reinvents itself to survive", url: "/curated/2026-11-17-leake-giornalismo-videogiochi-gta-reuters/", _source: "curated" },
-      { title: "The meaning of Margaret Mead", url: "/curated/2020-01-21-dresser-significato-margaret-mead-aeon/", _source: "curated" }
+      { title: "The meaning of Margaret Mead", url: "/curated/2020-01-21-dresser-significato-margaret-mead-aeon/", _source: "curated" },
+      { title: "Harry Potter e il realismo capitalista", url: "/curated/2026-12-30-nocerino-harry-potter-realismo-capitalista-culturewars/", _source: "curated" }
     ]
   },
   {
