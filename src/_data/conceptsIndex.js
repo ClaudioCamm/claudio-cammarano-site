@@ -2697,7 +2697,8 @@ module.exports = [
       { title: "Anthropic AI Can’t Be Monitored by Humans Alone, Evaluator Says", url: "/curated/2026-12-22-eastland-ghaffary-metr-anthropic-monitoraggio-bloomberg/", _source: "curated" },
       { title: "AI Labs Are Fighting Commoditization (With Politics)", url: "/curated/2026-12-23-wang-laboratori-ai-commoditizzazione-politica/", _source: "curated" },
       { title: "Why scientists are breaking up with Claude", url: "/curated/2026-12-23-hall-scienziati-restrizioni-claude-sciam/", _source: "curated" },
-      { title: "Anthropic under fire for hoovering up metadata on Claude users", url: "/curated/2026-12-28-mann-umber-finch-metadati-anthropic-register/", _source: "curated" }
+      { title: "Anthropic under fire for hoovering up metadata on Claude users", url: "/curated/2026-12-28-mann-umber-finch-metadati-anthropic-register/", _source: "curated" },
+      { title: "How Elon Musk Copied Anthropic’s A.I. and Got Caught", url: "/curated/2026-12-30-kay-weinberg-musk-distillazione-anthropic-nyt/", _source: "curated" }
     ]
   },
   {
@@ -4073,7 +4074,8 @@ module.exports = [
       { title: "I profeti del codice", url: "/curated/2026-10-20-garcia-carbajo-profeti-del-codice-sole24ore/", _source: "curated" },
       { title: "What the World’s Richest Man Did to the World’s Poorest Children", url: "/curated/2026-11-28-kristof-usaid-sud-sudan-nyt/", _source: "curated" },
       { title: "How Trump Made Buying American Weapons a Bad Deal", url: "/curated/2026-12-02-weiss-armi-americane-europa-atlantic/", _source: "curated" },
-      { title: "Meet the New Movie Supervillain. His Power Is Money, and His Lair Is Silicon Valley.", url: "/curated/2026-12-11-harris-supercattivo-tech-nyt/", _source: "curated" }
+      { title: "Meet the New Movie Supervillain. His Power Is Money, and His Lair Is Silicon Valley.", url: "/curated/2026-12-11-harris-supercattivo-tech-nyt/", _source: "curated" },
+      { title: "How Elon Musk Copied Anthropic’s A.I. and Got Caught", url: "/curated/2026-12-30-kay-weinberg-musk-distillazione-anthropic-nyt/", _source: "curated" }
     ]
   },
   {
@@ -6820,7 +6822,8 @@ module.exports = [
       { title: "AI has proved that a theory underpinning fundamental physics is trustworthy", url: "/curated/2026-11-11-economist-yang-mills-dimostrazione-ai/", _source: "curated" },
       { title: "Formal Verification is Not Verifiable", url: "/curated/2026-11-13-keles-verifica-formale-non-verificabile/", _source: "curated" },
       { title: "AI Proved the Quasi-Riemann Hypothesis. What Happens Now?", url: "/curated/2026-10-19-kakaes-quasi-riemann-quanta/", _source: "curated" },
-      { title: "The AI Riemann hypothesis proof is true, independent mathematicians confirm", url: "/curated/2026-11-20-moskowitz-riemann-verificata-sciam/", _source: "curated" }
+      { title: "The AI Riemann hypothesis proof is true, independent mathematicians confirm", url: "/curated/2026-11-20-moskowitz-riemann-verificata-sciam/", _source: "curated" },
+      { title: "Math’s ‘grand unified theory’ may be partly solved thanks to AI", url: "/curated/2026-12-29-howlett-langlands-ai-sciam/", _source: "curated" }
     ]
   },
   {
@@ -7249,7 +7252,8 @@ module.exports = [
     articles: [
       { title: "Big tech may finally face legal consequences for AI’s actions", url: "/curated/2026-11-19-aron-responsabilita-agenti-ai-newscientist/", _source: "curated" },
       { title: "Management consulting is not a thin wrapper on intelligence", url: "/curated/2026-11-23-kapoor-moshtagi-consulenza-normaltech/", _source: "curated" },
-      { title: "Has Jevons paradox broken down?", url: "/curated/2026-11-25-alderson-paradosso-jevons/", _source: "curated" }
+      { title: "Has Jevons paradox broken down?", url: "/curated/2026-11-25-alderson-paradosso-jevons/", _source: "curated" },
+      { title: "This May Be the Year of an Intelligence Explosion. Then What?", url: "/curated/2026-12-30-wallace-wells-esplosione-intelligenza-nyt/", _source: "curated" }
     ]
   },
 
@@ -7515,7 +7519,8 @@ module.exports = [
       { title: "Expanding our safeguards on AI research", url: "/curated/2026-12-18-anthropic-salvaguardie-ricerca-pretraining/", _source: "curated" },
       { title: "Unexpected goal drift during use of an internal model outside its approved safety case", url: "/curated/2026-12-20-openai-deriva-obiettivi-eim1/", _source: "curated" },
       { title: "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI", url: "/curated/2026-12-13-douthat-amodei-60-minutes-cbs/", _source: "curated" },
-      { title: "Anthropic AI Can’t Be Monitored by Humans Alone, Evaluator Says", url: "/curated/2026-12-22-eastland-ghaffary-metr-anthropic-monitoraggio-bloomberg/", _source: "curated" }
+      { title: "Anthropic AI Can’t Be Monitored by Humans Alone, Evaluator Says", url: "/curated/2026-12-22-eastland-ghaffary-metr-anthropic-monitoraggio-bloomberg/", _source: "curated" },
+      { title: "This May Be the Year of an Intelligence Explosion. Then What?", url: "/curated/2026-12-30-wallace-wells-esplosione-intelligenza-nyt/", _source: "curated" }
     ]
   },
 
