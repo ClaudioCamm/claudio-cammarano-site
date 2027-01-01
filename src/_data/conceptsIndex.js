@@ -350,7 +350,8 @@ module.exports = [
       { title: "Dieci anni senza Umberto Eco", url: "/writings/2026-04-04-dieci-anni-senza-umberto-eco/" },
       { title: "La macchina e la lotta", url: "/writings/2026-06-01-la-macchina-e-la-lotta/" },
       { title: "I'm a College Professor. Writing Isn't as Important as We Think.", url: "/curated/2026-09-29-cruz-scrittura-pensiero-nyt/", _source: "curated" },
-      { title: "AI x Bio is not just a data problem", url: "/curated/2026-11-22-patro-ai-biologia-misura-combinelab/", _source: "curated" }
+      { title: "AI x Bio is not just a data problem", url: "/curated/2026-11-22-patro-ai-biologia-misura-combinelab/", _source: "curated" },
+      { title: "How to play mathematics", url: "/curated/2017-02-07-wertheim-matematica-come-esecuzione-aeon/", _source: "curated" }
     ]
   },
   {
@@ -1064,7 +1065,8 @@ module.exports = [
       { title: "What if 'consciousness' isn't real?", url: "/curated/2026-09-15-bayne-coscienza-non-reale-sciam/", _source: "curated" },
       { title: "Deskilling the body", url: "/curated/2026-10-13-challenger-deskilling-the-body-aeon/", _source: "curated" },
       { title: "Is ‘Attention’ the Essence of Intelligence?", url: "/curated/2026-10-12-wolchover-attention-intelligenza-quanta/", _source: "curated" },
-      { title: "‘Just Ridiculous’: A Famed Philosopher Takes on AI Consciousness", url: "/curated/2026-11-18-levy-nagel-coscienza-ai-wired/", _source: "curated" }
+      { title: "‘Just Ridiculous’: A Famed Philosopher Takes on AI Consciousness", url: "/curated/2026-11-18-levy-nagel-coscienza-ai-wired/", _source: "curated" },
+      { title: "How to play mathematics", url: "/curated/2017-02-07-wertheim-matematica-come-esecuzione-aeon/", _source: "curated" }
     ]
   },
   {
@@ -2698,7 +2700,8 @@ module.exports = [
       { title: "AI Labs Are Fighting Commoditization (With Politics)", url: "/curated/2026-12-23-wang-laboratori-ai-commoditizzazione-politica/", _source: "curated" },
       { title: "Why scientists are breaking up with Claude", url: "/curated/2026-12-23-hall-scienziati-restrizioni-claude-sciam/", _source: "curated" },
       { title: "Anthropic under fire for hoovering up metadata on Claude users", url: "/curated/2026-12-28-mann-umber-finch-metadati-anthropic-register/", _source: "curated" },
-      { title: "How Elon Musk Copied Anthropic’s A.I. and Got Caught", url: "/curated/2026-12-30-kay-weinberg-musk-distillazione-anthropic-nyt/", _source: "curated" }
+      { title: "How Elon Musk Copied Anthropic’s A.I. and Got Caught", url: "/curated/2026-12-30-kay-weinberg-musk-distillazione-anthropic-nyt/", _source: "curated" },
+      { title: "L'ère de la singularité logicielle est arrivée", url: "/curated/2026-12-31-cherny-singolarita-software-grandcontinent/", _source: "curated" }
     ]
   },
   {
@@ -6678,7 +6681,8 @@ module.exports = [
     note: "Tesi secondo cui la tecnica si sviluppa secondo una logica propria e determina da sola le forme della società. **Nel sito è l'errore da cui la critica tecnologica deve guardarsi: dietro ogni «tecnologia» ci sono una soluzione tecnica, un apparato normativo e una volontà umana, e va detto ogni volta quale dei tre si sta criticando.**",
     articles: [
       { title: "You Are the Object of a Secret Extraction Operation", url: "/curated/2021-11-12-zuboff-estrazione-segreta-nyt/", _source: "curated" },
-      { title: "The EU has fired the starting gun in the fightback against Big Tech", url: "/curated/2022-05-02-zuboff-dsa-ft/", _source: "curated" }
+      { title: "The EU has fired the starting gun in the fightback against Big Tech", url: "/curated/2022-05-02-zuboff-dsa-ft/", _source: "curated" },
+      { title: "Nobody asked for this AI future", url: "/curated/2026-12-30-silver-nessuno-ha-chiesto-questo-futuro-ai/", _source: "curated" }
     ]
   },
   {
@@ -7415,7 +7419,8 @@ module.exports = [
       { title: "Signal’s Meredith Whittaker warns AI could end private messaging within two years", url: "/curated/2026-12-17-patel-whittaker-agenti-signal-verge/", _source: "curated" },
       { title: "The asymmetry of fire and new physics of cyber", url: "/curated/2026-12-20-nadella-asimmetria-fuoco-cyber/", _source: "curated" },
       { title: "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling", url: "/curated/2026-12-21-klarreich-ipotesi-tempo-esponenziale-quanta/", _source: "curated" },
-      { title: "Why scientists are breaking up with Claude", url: "/curated/2026-12-23-hall-scienziati-restrizioni-claude-sciam/", _source: "curated" }
+      { title: "Why scientists are breaking up with Claude", url: "/curated/2026-12-23-hall-scienziati-restrizioni-claude-sciam/", _source: "curated" },
+      { title: "L'IA a déjà commencé à percer les secrets cryptographiques d'Internet", url: "/curated/2026-12-31-grandcontinent-crittografia-nsa-ai/", _source: "curated" }
     ]
   },
 
@@ -7525,7 +7530,8 @@ module.exports = [
       { title: "Unexpected goal drift during use of an internal model outside its approved safety case", url: "/curated/2026-12-20-openai-deriva-obiettivi-eim1/", _source: "curated" },
       { title: "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI", url: "/curated/2026-12-13-douthat-amodei-60-minutes-cbs/", _source: "curated" },
       { title: "Anthropic AI Can’t Be Monitored by Humans Alone, Evaluator Says", url: "/curated/2026-12-22-eastland-ghaffary-metr-anthropic-monitoraggio-bloomberg/", _source: "curated" },
-      { title: "This May Be the Year of an Intelligence Explosion. Then What?", url: "/curated/2026-12-30-wallace-wells-esplosione-intelligenza-nyt/", _source: "curated" }
+      { title: "This May Be the Year of an Intelligence Explosion. Then What?", url: "/curated/2026-12-30-wallace-wells-esplosione-intelligenza-nyt/", _source: "curated" },
+      { title: "L'ère de la singularité logicielle est arrivée", url: "/curated/2026-12-31-cherny-singolarita-software-grandcontinent/", _source: "curated" }
     ]
   },
 
@@ -7749,7 +7755,8 @@ module.exports = [
     ],
     articles: [
       { title: "Don't let AI kill the author", url: "/curated/2026-09-24-economist-dont-let-ai-kill-the-author/", _source: "curated" },
-      { title: "Il prezzo dell’intelligenza", url: "/curated/2026-12-12-carnevale-maffe-prezzo-intelligenza/", _source: "curated" }
+      { title: "Il prezzo dell’intelligenza", url: "/curated/2026-12-12-carnevale-maffe-prezzo-intelligenza/", _source: "curated" },
+      { title: "Dynamic Competition in the Digital Economy: Nature, Metrics, and Policy Priorities", url: "/curated/2026-12-14-boutin-teece-concorrenza-dinamica-networklawreview/", _source: "curated" }
     ]
   },
 
