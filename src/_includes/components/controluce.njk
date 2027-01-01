@@ -32,8 +32,8 @@
     {% if o.tipo == "musica" or o.copertinaVerificata %}{% set cv = o.copertinaVerificata %}
     <div class="cl-head">
       {% if sp and sp.cover %}<a class="cl-cov" href="{{ sp.url }}" rel="noopener"><img src="{{ sp.cover }}" alt="Copertina di {{ o.titolo }}" width="96" height="96" loading="lazy" decoding="async"></a>
-      {% elif cv %}<a class="cl-cov cl-cov--libro" href="{{ cv.fonte.url }}" rel="noopener"><img src="{{ cv.src }}" alt="Copertina di {{ o.titolo }}, {{ cv.edizione }}" width="96" loading="lazy" decoding="async"></a>{% endif %}
-      <div><h2 class="cl-t"><a href="/controluce/{{ o.id }}/">{{ o.titolo }}</a></h2><p class="cl-a">{{ o.autore }}<br>{{ o.edizione }}{% if cv %}<br><span class="cl-covcr">Copertina: {{ cv.edizione }} · <a href="{{ cv.fonte.url }}" rel="noopener">{{ cv.fonte.label }}&nbsp;&#8599;</a></span>{% endif %}</p></div>
+      {% elif cv %}<a class="cl-cov cl-cov--libro" href="{{ cv.fonte.url }}" rel="noopener"><img src="{{ cv.src }}" alt="{{ cv.cosa or "Copertina" }} di {{ o.titolo }}, {{ cv.edizione }}" width="96" loading="lazy" decoding="async"></a>{% endif %}
+      <div><h2 class="cl-t"><a href="/controluce/{{ o.id }}/">{{ o.titolo }}</a></h2><p class="cl-a">{{ o.autore }}<br>{{ o.edizione }}{% if cv %}<br><span class="cl-covcr">{{ cv.cosa or "Copertina" }}: {{ cv.edizione }} · <a href="{{ cv.fonte.url }}" rel="noopener">{{ cv.fonte.label }}&nbsp;&#8599;</a></span>{% endif %}</p></div>
     </div>
     {% else %}
     <h2 class="cl-t"><a href="/controluce/{{ o.id }}/">{{ o.titolo }}</a></h2>

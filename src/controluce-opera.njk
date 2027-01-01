@@ -43,7 +43,7 @@ eleventyComputed:
         {% if o.video %}<a href="{{ o.video.url }}" rel="noopener">{{ o.video.label }}&nbsp;&#8599;</a>{% endif %}
       </p>
       {% if o.voci.length == 1 %}<h2 class="clo-h clo-h--uno">Accanto a</h2>{{ voci(o) }}{% endif %}
-      {% if o.copertinaVerificata and not o.immagineVerificata %}{% set cv = o.copertinaVerificata %}<p class="clo-cr">Copertina: {{ cv.edizione }} · <a href="{{ cv.fonte.url }}" rel="noopener">{{ cv.fonte.label }}&nbsp;&#8599;</a></p>{% endif %}
+      {% if o.copertinaVerificata and not o.immagineVerificata %}{% set cv = o.copertinaVerificata %}<p class="clo-cr">{{ cv.cosa or "Copertina" }}: {{ cv.edizione }} · <a href="{{ cv.fonte.url }}" rel="noopener">{{ cv.fonte.label }}&nbsp;&#8599;</a></p>{% endif %}
       {% if o.immagineVerificata %}{% set im = o.immagineVerificata %}<p class="clo-cr">Foto: {{ im.autore }} · {% if im.stampa %}{{ "dal press kit di" if im.via == "press kit" else "per concessione di" }} <a href="{{ im.fonte }}" rel="noopener">{{ im.concessione }}&nbsp;&#8599;</a>{% else %}<a href="{{ im.licenzaUrl }}" rel="noopener">{{ im.licenza }}</a> · <a href="{{ im.fonte }}" rel="noopener">Wikimedia Commons&nbsp;&#8599;</a>{% endif %}</p>{% endif %}
     </div>
   </header>

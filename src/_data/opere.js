@@ -686,5 +686,67 @@ module.exports = [
     ],
     link: {"url":"https://www.apple.com/tv-pr/originals/wolfwalkers","label":"Scheda di Apple TV+"},
     immagine: { stampa: { file: "cartoon-saloon-wolfwalkers.jpg", autore: "Cartoon Saloon", concessione: "Apple TV+", via: "press kit", data: "2026-12-30", fonte: "https://www.apple.com/tv-pr/originals/wolfwalkers/images/" } }
+  },
+  {
+    id: "oshii-ghost-in-the-shell",
+    tipo: "film",
+    titolo: "Ghost in the Shell",
+    autore: "Mamoru Oshii",
+    edizione: "Film · Production I.G · 1995",
+    data: "2027-01-01",
+    funzione: "strumento-concettuale",
+    succede: "2029. La Maggiore Kusanagi, un corpo interamente artificiale con un cervello umano, dà la caccia al Burattinaio, un programma che chiede asilo politico come essere vivente. Alla fine le due coscienze si fondono e lasciano il corpo.",
+    voci: [
+      { nome: "realizzabilità multipla",
+        modo: "interpretazione",
+        aggiunge: "La voce dice che uno stesso stato mentale può stare su supporti diversi. Il film la porta fino in fondo: una mente in un corpo di fabbrica, una nata nella rete, e una terza che nasce dalla loro fusione." },
+      { nome: "altre menti",
+        modo: "interpretazione",
+        aggiunge: "Kusanagi non sa se la sua coscienza sia sua o una memoria impiantata. È il problema delle altre menti rivolto verso se stessi: come so di essere io a pensare?" }
+    ],
+    link: {"url":"https://www.production-ig.com/contents/works_sp/16_/index.html","label":"Scheda di Production I.G"},
+    immagine: { copertina: { file: "oshii-ghost-in-the-shell-loc.jpg", cosa: "Locandina", edizione: "uscita in sala, 1995", fonte: { url: "https://en.wikipedia.org/wiki/File:Ghostintheshellposter.jpg", label: "Wikipedia" }, scarica: "https://en.wikipedia.org/wiki/Special:FilePath/Ghostintheshellposter.jpg" } }
+  },
+  {
+    id: "oshii-innocence",
+    tipo: "film",
+    titolo: "Ghost in the Shell 2: Innocence",
+    autore: "Mamoru Oshii",
+    edizione: "Film · Production I.G · 2004",
+    data: "2027-01-01",
+    funzione: "strumento-concettuale",
+    succede: "2032. Batou indaga su bambole-robot che uccidono i loro proprietari. Dentro ci sono coscienze copiate di bambine rapite. Il film si apre con Villiers de l’Isle-Adam e cita Cartesio e La Mettrie.",
+    voci: [
+      { nome: "Descartes, René",
+        modo: "interpretazione",
+        aggiunge: "Cartesio separa la mente dal corpo, La Mettrie riduce l’uomo a macchina. Le bambole del film tengono insieme le due tesi nel modo peggiore: un corpo di fabbrica con dentro un’anima rubata." }
+    ],
+    link: {"url":"https://www.production-ig.com/contents/works_sp/01_/index.html","label":"Scheda di Production I.G"},
+    immagine: { copertina: { file: "oshii-innocence-loc.jpg", cosa: "Locandina", edizione: "uscita in sala, 2004", fonte: { url: "https://en.wikipedia.org/wiki/File:Ghost_in_the_Shell_2_Innocence.jpg", label: "Wikipedia" }, scarica: "https://en.wikipedia.org/wiki/Special:FilePath/Ghost_in_the_Shell_2_Innocence.jpg" } }
+  },
+  {
+    id: "okiura-jin-roh",
+    tipo: "film",
+    titolo: "Jin-Roh – Uomini e lupi",
+    autore: "Hiroyuki Okiura; sceneggiatura di Mamoru Oshii",
+    edizione: "Film · Production I.G · 1999",
+    data: "2027-01-01",
+    funzione: "strumento-concettuale",
+    succede: "Un Giappone degli anni Cinquanta in cui la Germania ha vinto la guerra. Fuse, della brigata corazzata della polizia, vede una ragazza farsi saltare con la bomba che portava. Poi conosce Kei, che dice di essere sua sorella.",
+    voci: [
+      { nome: "ragione strumentale",
+        modo: "uso",
+        aggiunge: "Alla fine Fuse uccide Kei perché glielo ordinano. La voce descrive la ragione che calcola i mezzi senza poter discutere i fini: qui il mezzo è un uomo, e il fine la sopravvivenza di un corpo di polizia." },
+      { nome: "controllo riflessivo",
+        modo: "uso",
+        succede: "Kei è una corriere dei terroristi costretta a lavorare per la Pubblica Sicurezza, che vuole servirsene per sciogliere la brigata di Fuse. Ciò che accade fra loro due è già stato deciso da altri.",
+        aggiunge: "La voce descrive chi induce l’avversario a scegliere «da solo». Qui lo fanno due apparati dello stesso Stato, l’uno contro l’altro, e in mezzo stanno due persone convinte di scegliere." },
+      { nome: "archetipo",
+        modo: "uso",
+        succede: "Il film è attraversato dalla fiaba di Cappuccetto Rosso; alla fine un ufficiale la richiama per spiegare ciò che è successo.",
+        aggiunge: "La voce legge i miliardari come archetipi, a un passo dagli dèi. Qui l’archetipo è il lupo: l’uomo che indossa l’armatura diventa la bestia della fiaba, e nessuno gli chiede di toglierla." }
+    ],
+    link: {"url":"https://www.production-ig.com/contents/works_sp/15_/index.html","label":"Scheda di Production I.G"},
+    immagine: { copertina: { file: "okiura-jin-roh-loc.jpg", cosa: "Locandina", edizione: "uscita in sala, 1999", fonte: { url: "https://en.wikipedia.org/wiki/File:Jin-Roh-The-Wolf-Brigade.jpg", label: "Wikipedia" }, scarica: "https://en.wikipedia.org/wiki/Special:FilePath/Jin-Roh-The-Wolf-Brigade.jpg" } }
   }
 ];
