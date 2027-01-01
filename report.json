@@ -1,0 +1,916 @@
+{
+ "data": "2027-01-01",
+ "durata_s": 1212,
+ "conteggi": {
+  "link_unici": 2476,
+  "esterni": 800,
+  "esterni_controllati": 800,
+  "corretti": 12,
+  "rotti_esterni": 1,
+  "proposte_redirect": 2,
+  "interni_rotti": 0,
+  "non_applicati": 0,
+  "non_verificabili": 350
+ },
+ "corretti": [
+  {
+   "old": "https://fairsharing.org/9397",
+   "new": "https://fairsharing.org/9397/",
+   "why": "redirect permanente",
+   "files": [
+    "src/_data/entia.js"
+   ],
+   "generato_anche_in": []
+  },
+  {
+   "old": "https://isko.org/cyclo/ilc",
+   "new": "https://www.isko.org/cyclo/ilc",
+   "why": "redirect permanente",
+   "files": [
+    "src/writings/2026-12-07-classificare-per-luso-come-fatta-entia.md"
+   ],
+   "generato_anche_in": []
+  },
+  {
+   "old": "https://kk.org/thetechnium",
+   "new": "https://kk.org/thetechnium/",
+   "why": "redirect permanente",
+   "files": [
+    "src/_data/conceptsIndex.js"
+   ],
+   "generato_anche_in": []
+  },
+  {
+   "old": "https://operator.la/",
+   "new": "https://www.operator.la/",
+   "why": "redirect permanente",
+   "files": [
+    "src/_data/opere.js"
+   ],
+   "generato_anche_in": []
+  },
+  {
+   "old": "https://platformer.news",
+   "new": "https://www.platformer.news/",
+   "why": "redirect permanente",
+   "files": [
+    "src/_data/conceptsIndex.js"
+   ],
+   "generato_anche_in": []
+  },
+  {
+   "old": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/",
+   "new": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026",
+   "why": "redirect permanente",
+   "files": [
+    "src/_data/conceptsIndex.js"
+   ],
+   "generato_anche_in": []
+  },
+  {
+   "old": "https://www.apple.com/tv-pr/originals/wolfwalkers",
+   "new": "https://www.apple.com/tv-pr/originals/wolfwalkers/",
+   "why": "redirect permanente",
+   "files": [
+    "src/_data/opere.js"
+   ],
+   "generato_anche_in": []
+  },
+  {
+   "old": "https://www.cong-pratt.com/en/?p=22718",
+   "new": "https://www.cong-pratt.com/en/libro/the-ethiopian/",
+   "why": "redirect permanente",
+   "files": [
+    "src/_data/opere.js"
+   ],
+   "generato_anche_in": []
+  },
+  {
+   "old": "https://www.cong-pratt.com/en/?p=22822",
+   "new": "https://www.cong-pratt.com/en/libro/the-golden-house-of-samarkand/",
+   "why": "redirect permanente",
+   "files": [
+    "src/_data/opere.js"
+   ],
+   "generato_anche_in": []
+  },
+  {
+   "old": "https://www.scuolaholden.it",
+   "new": "https://scuolaholden.it/",
+   "why": "redirect permanente",
+   "files": [
+    "src/about.njk",
+    "src/en/about.njk"
+   ],
+   "generato_anche_in": []
+  },
+  {
+   "old": "https://www.unibo.it",
+   "new": "https://www.unibo.it/it",
+   "why": "redirect permanente",
+   "files": [
+    "src/_includes/components/person-jsonld.njk",
+    "src/about.njk",
+    "src/en/about.njk",
+    "src/profilo.njk"
+   ],
+   "generato_anche_in": []
+  },
+  {
+   "old": "https://www.weforum.org/publications/shaping-the-future-of-learning-education-readiness-for-the-age-of-ai/",
+   "new": "https://www.weforum.org/publications/shaping-the-future-of-learning-education-readiness-for-the-age-of-ai",
+   "why": "redirect permanente",
+   "files": [
+    "src/curated/2026-06-01-wef-education-readiness-ai.md"
+   ],
+   "generato_anche_in": []
+  }
+ ],
+ "non_applicati": [],
+ "rotti_esterni": [
+  {
+   "url": "https://mastercose.unipr.it",
+   "pages": [
+    "/about/",
+    "/en/about/"
+   ],
+   "text": "Classic publishers and new publishing forms. Publisher business models from Aldus Manutius to the age of AI.",
+   "why": "certificato non valido",
+   "sorgenti": [
+    "src/about.njk",
+    "src/en/about.njk"
+   ],
+   "generato": false,
+   "wayback": {
+    "url": "https://web.archive.org/web/20260814065555/https://www.mastercose.unipr.it/",
+    "data": "2026-08-14"
+   }
+  }
+ ],
+ "proposte_redirect": [
+  {
+   "url": "https://www.deagostini.it",
+   "pages": [
+    "/about/",
+    "/en/about/",
+    "/profilo/"
+   ],
+   "text": "",
+   "nuovo": "https://www.deagostini.com/it",
+   "why": "redirect permanente verso un altro dominio",
+   "sorgenti": [
+    "src/_includes/components/person-jsonld.njk",
+    "src/about.njk",
+    "src/en/about.njk",
+    "src/profilo.njk"
+   ]
+  },
+  {
+   "url": "https://www.gedispa.it",
+   "pages": [
+    "/about/",
+    "/en/about/",
+    "/profilo/"
+   ],
+   "text": "",
+   "nuovo": "https://www.gedi.it/it",
+   "why": "redirect permanente verso un altro dominio",
+   "sorgenti": [
+    "src/about.njk",
+    "src/en/about.njk",
+    "src/profilo.njk"
+   ]
+  }
+ ],
+ "interni_rotti": [],
+ "non_verificabili": {
+  "www.nytimes.com": {
+   "n": 73,
+   "stati": {
+    "403": 73
+   },
+   "esempi": [
+    "https://www.nytimes.com/2019/09/04/opinion/east-india-company.html",
+    "https://www.nytimes.com/2021/01/29/opinion/sunday/facebook-surveillance-society-technology.html"
+   ]
+  },
+  "www.economist.com": {
+   "n": 59,
+   "stati": {
+    "403": 59
+   },
+   "esempi": [
+    "https://www.economist.com/asia/2026/11/29/the-romanisation-of-hindi",
+    "https://www.economist.com/briefing/2026/06/11/forget-the-world-cup-culture-is-becoming-more-fragmented"
+   ]
+  },
+  "openlibrary.org": {
+   "n": 58,
+   "stati": {
+    "timeout": 58
+   },
+   "esempi": [
+    "https://openlibrary.org/books/OL15104291M/The_strategy_of_conflict.",
+    "https://openlibrary.org/books/OL1548875M/What_is_life"
+   ]
+  },
+  "www.theatlantic.com": {
+   "n": 14,
+   "stati": {
+    "403": 14
+   },
+   "esempi": [
+    "https://www.theatlantic.com/books/2026/09/francis-fukuyama-in-the-realm-of-the-last-man-memoir-book-review/688548/",
+    "https://www.theatlantic.com/books/2026/11/sarah-j-maas-acotar-second-screen-reading/689474/"
+   ]
+  },
+  "www.niemanlab.org": {
+   "n": 13,
+   "stati": {
+    "403": 13
+   },
+   "esempi": [
+    "https://www.niemanlab.org/2026/09/new-york-times-training-editor-take-these-four-steps-before-you-roll-out-new-things/",
+    "https://www.niemanlab.org/2026/09/the-atlantic-is-getting-more-subscribers-from-google-traffic-even-as-referrals-fall/"
+   ]
+  },
+  "doi.org": {
+   "n": 10,
+   "stati": {
+    "403": 9,
+    "503": 1
+   },
+   "esempi": [
+    "https://doi.org/10.1073/pnas.2215907120",
+    "https://doi.org/10.1093/analys/58.1.7"
+   ]
+  },
+  "claudiocammarano.substack.com": {
+   "n": 9,
+   "stati": {
+    "403": 9
+   },
+   "esempi": [
+    "https://claudiocammarano.substack.com",
+    "https://claudiocammarano.substack.com/p/endless-games-domestic-constraints"
+   ]
+  },
+  "www.bloomberg.com": {
+   "n": 9,
+   "stati": {
+    "403": 9
+   },
+   "esempi": [
+    "https://www.bloomberg.com/news/articles/2026-10-09/trump-brexit-and-tariffs-haven-t-stopped-globalization",
+    "https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns"
+   ]
+  },
+  "www.theguardian.com": {
+   "n": 6,
+   "stati": {
+    "403": 6
+   },
+   "esempi": [
+    "https://www.theguardian.com/books/2026/sep/12/naomi-klein-extreme-wealth-has-a-deranging-effect-it-turns-you-into-a-supremacist",
+    "https://www.theguardian.com/commentisfree/2026/sep/14/zuckerberg-short-form-video-cognitive-harm"
+   ]
+  },
+  "www.ft.com": {
+   "n": 5,
+   "stati": {
+    "403": 5
+   },
+   "esempi": [
+    "https://www.ft.com/content/05b34173-652d-46b3-ae29-91f6720a696d",
+    "https://www.ft.com/content/1fddd2cd-1294-4e9c-a17d-5ea06b399355?syn-25a6b1a6=1"
+   ]
+  },
+  "www.newscientist.com": {
+   "n": 5,
+   "stati": {
+    "406": 5
+   },
+   "esempi": [
+    "https://www.newscientist.com/article/2593249-hannah-fry-how-openai-has-caused-an-existential-crisis-in-mathematics/",
+    "https://www.newscientist.com/article/2594221-your-brains-unexpected-ability-to-regenerate-and-how-to-harness-it/"
+   ]
+  },
+  "medium.com": {
+   "n": 4,
+   "stati": {
+    "403": 4
+   },
+   "esempi": [
+    "https://medium.com/@ClaudioCamm",
+    "https://medium.com/the-abstract/dopo-la-globalizzazione-2158854586c2"
+   ]
+  },
+  "open.substack.com": {
+   "n": 4,
+   "stati": {
+    "403": 4
+   },
+   "esempi": [
+    "https://open.substack.com/pub/fabiosabatini/p/il-gioco-sporco-degli-autocrati",
+    "https://open.substack.com/pub/fabiosabatini/p/orban-ha-perso-e-non-e-lunica-buona"
+   ]
+  },
+  "www.wsj.com": {
+   "n": 4,
+   "stati": {
+    "401": 4
+   },
+   "esempi": [
+    "https://www.wsj.com/arts-culture/books/generative-ai-book-publishing-be79a287",
+    "https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a"
+   ]
+  },
+  "alexmhsmith.substack.com": {
+   "n": 3,
+   "stati": {
+    "403": 3
+   },
+   "esempi": [
+    "https://alexmhsmith.substack.com/p/data-drunk",
+    "https://alexmhsmith.substack.com/p/the-death-of-strategy-and-what-comes"
+   ]
+  },
+  "tarchetti.substack.com": {
+   "n": 3,
+   "stati": {
+    "403": 3
+   },
+   "esempi": [
+    "https://tarchetti.substack.com/p/il-successo-di-gta-vi-e-un-successo",
+    "https://tarchetti.substack.com/p/non-usiamo-i-media-ci-cresciamo-dentro"
+   ]
+  },
+  "www.bedetheque.com": {
+   "n": 3,
+   "stati": {
+    "403": 3
+   },
+   "esempi": [
+    "https://www.bedetheque.com/BD-Corto-Maltese-Tome-2-Les-Ethiopiques-18144.html",
+    "https://www.bedetheque.com/BD-Corto-Maltese-Tome-6-Les-Celtiques-18143.html"
+   ]
+  },
+  "aapor.org": {
+   "n": 2,
+   "stati": {
+    "403": 2
+   },
+   "esempi": [
+    "https://aapor.org/wp-content/uploads/2022/11/AAPOR-Task-Force-on-2020-Pre-Election-Polling_Report-FNL.pdf",
+    "https://aapor.org/wp-content/uploads/2023/01/AAPOR-2016-Election-Polling-Report.pdf"
+   ]
+  },
+  "anomaliaumana.substack.com": {
+   "n": 2,
+   "stati": {
+    "403": 2
+   },
+   "esempi": [
+    "https://anomaliaumana.substack.com/p/ho-fatto-un-esperimento-lai-sa-raccontare",
+    "https://anomaliaumana.substack.com/p/se-uso-lai-sono-meno-professionista"
+   ]
+  },
+  "economist.com": {
+   "n": 2,
+   "stati": {
+    "403": 2
+   },
+   "esempi": [
+    "https://economist.com/europe/2026/04/09/why-a-big-country-like-italy-acts-as-if-it-were-small",
+    "https://economist.com/finance-and-economics/2026/04/09/one-neat-trick-to-end-extreme-poverty"
+   ]
+  },
+  "papers.ssrn.com": {
+   "n": 2,
+   "stati": {
+    "403": 2
+   },
+   "esempi": [
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6830981",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7456700"
+   ]
+  },
+  "stratechery.com": {
+   "n": 2,
+   "stati": {
+    "429": 2
+   },
+   "esempi": [
+    "https://stratechery.com/2026/game-decompilation-is-this-legal-a-well-trodden-path/",
+    "https://stratechery.com/2026/jensen-huangs-affair-the-culper-report-huangs-righteousness/"
+   ]
+  },
+  "www.fastcompany.com": {
+   "n": 2,
+   "stati": {
+    "403": 2
+   },
+   "esempi": [
+    "https://www.fastcompany.com/90303274/why-facebook-and-google-wont-change",
+    "https://www.fastcompany.com/91638747/ukraine-designed-its-own-national-typeface-so-it-doesnt-have-to-use-russian-fonts"
+   ]
+  },
+  "www.lemonde.fr": {
+   "n": 2,
+   "stati": {
+    "402": 2
+   },
+   "esempi": [
+    "https://www.lemonde.fr/en/environment/article/2026/09/28/where-to-live-how-climate-change-is-forcing-us-to-rethink-our-relationship-with-our-surroundings_6758019_114.html",
+    "https://www.lemonde.fr/en/international/article/2026/11/15/the-kyiv-independent-confronts-journalism-in-times-of-war_6781249_4.html"
+   ]
+  },
+  "adamtooze.substack.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://adamtooze.substack.com/p/chartbook-462-china-shocked-beyond"
+   ]
+  },
+  "alessiacamera.substack.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://alessiacamera.substack.com/p/cosa-sblocca-lipo-di-bending-spoons"
+   ]
+  },
+  "apnews.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://apnews.com/article/tech-outage-ai-security-patch-0c0f0cf4983a0f81ba88c4c4d2b8383f"
+   ]
+  },
+  "attentionmarkets.substack.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://attentionmarkets.substack.com/p/your-readers-are-doing-product-work"
+   ]
+  },
+  "backdoormedia.substack.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://backdoormedia.substack.com/p/intelligenza-artificiale-e-rischio"
+   ]
+  },
+  "bartoc.org": {
+   "n": 1,
+   "stati": {
+    "timeout": 1
+   },
+   "esempi": [
+    "https://bartoc.org/en/node/21175"
+   ]
+  },
+  "berlinoeuropa.substack.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://berlinoeuropa.substack.com/p/golem-ai-anthropic-leggenda-ebraica-praga"
+   ]
+  },
+  "bpspsychub.onlinelibrary.wiley.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/bjc.70100"
+   ]
+  },
+  "carloalbertocarnevalemaffe.substack.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://carloalbertocarnevalemaffe.substack.com/p/il-prezzo-dellintelligenza"
+   ]
+  },
+  "chinabooksreview.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://chinabooksreview.com/2026/12/10/xu-jilin/"
+   ]
+  },
+  "conbio.onlinelibrary.wiley.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://conbio.onlinelibrary.wiley.com/doi/10.1111/cobi.13861"
+   ]
+  },
+  "dlab.sauder.ubc.ca": {
+   "n": 1,
+   "stati": {
+    "timeout": 1
+   },
+   "esempi": [
+    "https://dlab.sauder.ubc.ca/sjdm/journal/20/200907b/jdm200907b.html"
+   ]
+  },
+  "eigenthoughts.substack.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://eigenthoughts.substack.com/p/capabilities-replacement-and-power"
+   ]
+  },
+  "fotofocus.org": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://fotofocus.org/exhibition/trevor-paglen"
+   ]
+  },
+  "giovannibocciaartieri.substack.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://giovannibocciaartieri.substack.com/p/magnifica-humanitas-le-nuove-terre"
+   ]
+  },
+  "guerredirete.substack.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://guerredirete.substack.com/p/che-cosa-sono-le-ambasciate-dei-dati"
+   ]
+  },
+  "hdsr.mitpress.mit.edu": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://hdsr.mitpress.mit.edu/pub/50vl2b07"
+   ]
+  },
+  "ilpartito.substack.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://ilpartito.substack.com/p/ia-bulloni-e-umanesimo"
+   ]
+  },
+  "it.euronews.com": {
+   "n": 1,
+   "stati": {
+    "406": 1
+   },
+   "esempi": [
+    "https://it.euronews.com/2026/10/12/attacchi-ucraini-ai-data-center-yandex-crolla-lattivita-dei-bot-russi"
+   ]
+  },
+  "journals.sagepub.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://journals.sagepub.com/doi/10.2307/41166329"
+   ]
+  },
+  "kevinkelly.substack.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://kevinkelly.substack.com/p/speculations-on-the-future-of-the"
+   ]
+  },
+  "lauralaportella.substack.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://lauralaportella.substack.com/p/cercasi-mandante"
+   ]
+  },
+  "laweconcenter.org": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://laweconcenter.org/resources/open-weights-closed-ranks-the-ai-manifesto-war/"
+   ]
+  },
+  "leliosimi.substack.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://leliosimi.substack.com/p/mediastorm-115-come-stanno-gli-editori"
+   ]
+  },
+  "linkideeperlatv.substack.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://linkideeperlatv.substack.com/p/i-podcast-lunghi-nellera-della-mezza"
+   ]
+  },
+  "nelsonmau.substack.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://nelsonmau.substack.com/p/come-cambiata-linformazione-in-italia"
+   ]
+  },
+  "orcid.org": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://orcid.org/0009-0006-3690-7466"
+   ]
+  },
+  "rickysutton.substack.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://rickysutton.substack.com/p/googles-rigged-plan-for-rivals-publishers"
+   ]
+  },
+  "scmp.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://scmp.com/news/china/politics/article/3357395/could-ai-algorithms-hold-chinas-solution-global-narrative-tibet"
+   ]
+  },
+  "scottaaronson.blog": {
+   "n": 1,
+   "stati": {
+    "429": 1
+   },
+   "esempi": [
+    "https://scottaaronson.blog/?p=10295"
+   ]
+  },
+  "sharptext.net": {
+   "n": 1,
+   "stati": {
+    "429": 1
+   },
+   "esempi": [
+    "https://sharptext.net/2026/the-end-of-the-world-as-we-know-it/"
+   ]
+  },
+  "thelastsoftwareengineer.substack.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://thelastsoftwareengineer.substack.com/p/ai-is-causing-signal-collapse-everywhere"
+   ]
+  },
+  "thepointmag.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://thepointmag.com/examined-life/the-part-about-the-machines/"
+   ]
+  },
+  "valentinagiacobbe.substack.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://valentinagiacobbe.substack.com/p/il-nuovo-banchetto-dei-tre-regni"
+   ]
+  },
+  "www.ams.org": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://www.ams.org/notices/201409/rnoti-p1024.pdf"
+   ]
+  },
+  "www.bruegel.org": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://www.bruegel.org/policy-brief/right-balance-how-fix-european-union-artificial-intelligence-regulation"
+   ]
+  },
+  "www.chathamhouse.org": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://www.chathamhouse.org/2026/04/how-surge-defence-and-dual-use-technology-investment-could-reconfigure-global-ai-race"
+   ]
+  },
+  "www.chronicle.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://www.chronicle.com/article/why-are-humanists-so-bad-at-defending-the-humanities"
+   ]
+  },
+  "www.cjr.org": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://www.cjr.org/kicker/can-the-news-exist-without-big-tech-atlas-says-yes-antelava-allison-coda-story-continent-pdf-samizdat.php"
+   ]
+  },
+  "www.consilium.europa.eu": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+   ]
+  },
+  "www.euronews.com": {
+   "n": 1,
+   "stati": {
+    "406": 1
+   },
+   "esempi": [
+    "https://www.euronews.com/2026/12/07/harry-potter-publisher-gets-initial-86m-payout-from-anthropic-in-record-copyright-settleme"
+   ]
+  },
+  "www.forbes.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://www.forbes.com/sites/anishasircar/2026/06/16/anthropic-disabled-fable-5-and-mythos-5-after-a-us-export-control-order-heres-what-happened/"
+   ]
+  },
+  "www.gsqi.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://www.gsqi.com/marketing-blog/google-algorithmically-deindexed/"
+   ]
+  },
+  "www.ifri.org": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://www.ifri.org/sites/default/files/migrated_files/documents/atoms/files/ifri_nocetti_internet_fragmentation_february_2024.pdf"
+   ]
+  },
+  "www.linkedin.com": {
+   "n": 1,
+   "stati": {
+    "999": 1
+   },
+   "esempi": [
+    "https://www.linkedin.com/in/claudiocammarano/"
+   ]
+  },
+  "www.mckinsey.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai"
+   ]
+  },
+  "www.nuffieldfjo.org.uk": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://www.nuffieldfjo.org.uk/resource/delegated-by-default-privately-owned-technology-in-the-family-justice-system-opportunities-and-challenges-for-access-to-justice"
+   ]
+  },
+  "www.politico.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://www.politico.com/news/magazine/2020/03/06/1619-project-new-york-times-mistake-122248"
+   ]
+  },
+  "www.science.org": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://www.science.org/content/article/ai-may-have-solved-math-s-greatest-mystery-can-humans-understand-answer"
+   ]
+  },
+  "www.sciencedirect.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://www.sciencedirect.com/science/article/pii/S0048733397000231"
+   ]
+  },
+  "www.tandfonline.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://www.tandfonline.com/doi/full/10.1080/00031305.2016.1154108"
+   ]
+  },
+  "www.ucl.ac.uk": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://www.ucl.ac.uk/news/2026/nov/ai-systems-are-easy-pressure-giving-false-climate-information"
+   ]
+  },
+  "www.vita.it": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://www.vita.it/storie-e-persone/nellera-dellintelligenza-artificiale-si-salvera-chi-nutrira-il-suo-capitale-semantico/"
+   ]
+  },
+  "www.yr.com": {
+   "n": 1,
+   "stati": {
+    "403": 1
+   },
+   "esempi": [
+    "https://www.yr.com"
+   ]
+  }
+ },
+ "residui": 3
+}
