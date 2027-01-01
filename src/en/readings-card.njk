@@ -53,4 +53,6 @@ eleventyComputed:
 <p class="ce-key">Each {{ gl("claim") }} shows its {{ gl("entia") }} {{ gl("function") }}; open <b>+</b> for its {{ gl("stance") }}, {{ gl("d1") }} and {{ gl("cito") }}.</p>
 {% for c in C.claimList %}<div class="dc"><a href="{{ c.url }}"><b>{{ c.n }}</b><span>{{ c.lead }}<small>{{ c.concepts }} · {{ c.voice }}</small></span></a>{% include "components/claim-entia.njk" %}</div>{% else %}<p class="none">No claims drawn yet.</p>{% endfor %}
 </section>
+{%- set itV = w.slug | ponteEn -%}
+{% if itV.length %}<p class="cl-links cl-it" style="margin-top:2.5em">Also in the Italian index <small>(in Italian)</small>: {% for v in itV %}<a href="/concetti/{{ v.it | slugify }}/" lang="it">{{ v.it | controluceNomeVoce }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
 <p class="lic">Paraphrase CC BY-NC 4.0, Claudio Cammarano. Quoted passages belong to their author and are kept short; the text itself is not distributed. Notes from the Zotero library, updated weekly.</p>

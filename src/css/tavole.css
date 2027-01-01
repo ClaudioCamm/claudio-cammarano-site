@@ -1198,3 +1198,14 @@ html[lang="en"] main p a:not([class]):hover{text-decoration-color:currentColor}
 .cl-covcr{font-size:11px;opacity:.9}
 .cl-covcr a{color:var(--ink)}
 @media (max-width:760px){.ix-cl-t{font-size:15px}}
+
+/* ── LETTURE PERTINENTI su Curated e voci (components/rail-pertinenze.njk) ── */
+.rp-g{font:700 10.5px/1.2 var(--font-sans);letter-spacing:.14em;text-transform:uppercase;margin:18px 0 6px;color:var(--color-text);opacity:.7}
+.rp-g:first-of-type{margin-top:6px}
+.rp-b--saggi{background:var(--color-primary,#1C0E80);color:#fff}
+.rp-b--ricerca{background:#16130F;color:#fff}
+.rp-b--vicini{background:transparent;color:var(--color-text);border:1px solid currentColor}
+.rp-n{font:400 13px/1.45 var(--font-serif);margin:4px 0 0;opacity:.85}
+.rp-n em{font-style:italic}
+.rp-banda{border-top:1px solid var(--color-border);padding-top:var(--spacing-sm);margin:var(--spacing-lg) 0}
+.rp-banda .rp-items{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:0 24px}

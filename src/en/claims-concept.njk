@@ -57,3 +57,5 @@ eleventyComputed:
 {% set rcs = readings.cardsByConcept[k.key] %}{% if rcs and rcs.length %}<p class="cp-k" style="margin-top:28px">Reading cards on this concept</p>
 <ul class="rd-onc">{% for r in rcs %}<li><a href="{{ r.url }}"><b>{{ r.short }} {{ r.year }}</b> {{ r.display }}</a></li>{% endfor %}</ul>{% endif %}
 <p class="cp-more"><a href="/en/claims/#concepts">All {{ claimPages.counts.concepts }} concepts &#8594;</a><a href="/en/claims/all/">All the claims, one by one &#8594;</a></p>
+{%- set itV = k.key | ponteEn -%}
+{% if itV.length %}<p class="cl-links cl-it" style="margin-top:2.5em">Also in the Italian index <small>(in Italian)</small>: {% for v in itV %}<a href="/concetti/{{ v.it | slugify }}/" lang="it">{{ v.it | controluceNomeVoce }}</a> <small>({{ "same notion" if v.rel == "corrisponde" else "close notion" }})</small>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}

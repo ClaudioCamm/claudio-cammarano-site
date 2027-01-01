@@ -107,6 +107,14 @@ eleventyComputed:
 
   {# ── Legami dichiarati ── #}
   {% set legami = concept.name | assertedLinks(collections.mergedConceptsIndex) %}
+  {# Letture pertinenti: regole in lib/pertinenze.js e nel colophon #}
+  {%- set per = concept.name | pertinenzeConcetto(collections.mergedConceptsIndex, legami, collections.writings, collections.curated) -%}
+  {%- set gA = [] -%}{% for x in per.cominciare %}{% set gA = (gA.push({url: x.p.url, title: x.p.data.title, badge: ("Saggio" if x.p.url.startsWith("/writings/") else "Curated"), meta: (x.p.data.source if x.p.data.source else (x.p.date | formatDate)), note: x.why}), gA) %}{% endfor %}
+  {%- set gV = [] -%}{% for x in per.vicini %}{% set gV = (gV.push({url: x.p.url, title: x.p.data.title, badge: ("Saggio" if x.p.url.startsWith("/writings/") else "Curated"), meta: (x.p.data.source if x.p.data.source else (x.p.date | formatDate)), note: ("porta " + (x.cs | join(" e ")))}), gV) %}{% endfor %}
+  {%- set gR = [] -%}{% for r in per.ricerca %}{% if r.lettura %}{% set gR = (gR.push({url: r.url, title: ("<i>" + r.en + "</i>"), badge: r.badge, meta: r.rel, note: ("Scheda di lettura" if r.scheda else "In biblioteca")}), gR) %}{% else %}{% set gR = (gR.push({url: r.url, title: r.en, badge: r.badge, meta: r.rel, note: ("<em>" + r.q + "</em> · " + r.n + " claim")}), gR) %}{% endif %}{% endfor %}
+  {%- set rpGruppi = [{label: "Per cominciare", kind: "saggi", items: gA}, {label: "Dai concetti vicini", kind: "vicini", items: gV}, {label: "Nella ricerca", kind: "ricerca", items: gR}] -%}
+  {%- set rpBanda = (opereVoce.length or opereAutore.length) -%}
+  {% if rpBanda and (gA.length or gV.length or gR.length) %}{% include "components/rail-pertinenze.njk" %}{% endif %}
   {% if legami.length %}
   <section class="concetto-legami" aria-label="Legami">
     <p class="concetto-related-label">Legami</p>
@@ -171,6 +179,7 @@ eleventyComputed:
   {% endif %}
 
 </div>
+{% if not rpBanda and (gA.length or gV.length or gR.length) %}{% include "components/rail-pertinenze.njk" %}{% endif %}
 
 <script src="/js/heb.js" defer></script>
 <script>

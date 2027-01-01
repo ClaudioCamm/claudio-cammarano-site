@@ -63,6 +63,16 @@ layout: layouts/base.njk
   </div>
 </article>
 
+{# Letture pertinenti: regole in lib/pertinenze.js e nel colophon #}
+{%- set _cit = collections.writings | soloCatene | citatoIn(page.inputPath) -%}
+{%- set _ex = [rinvio] -%}{% for c in _cit %}{% set _ex = (_ex.push(c.url), _ex) %}{% endfor %}
+{%- set per = page.url | pertinenzeCurated(collections.mergedConceptsIndex, collections.writings, collections.curated, _ex) -%}
+{%- set gS = [] -%}{% for x in per.saggi %}{% set gS = (gS.push({url: x.p.url, title: x.p.data.title, badge: ("Catena" if x.p.data.fonti else "Saggio"), meta: (x.p.date | formatDate), note: (x.s + (" concetti" if x.s > 1 else " concetto") + " in comune")}), gS) %}{% endfor %}
+{%- set gC = [] -%}{% for x in per.curated %}{% set gC = (gC.push({url: x.p.url, title: x.p.data.title, badge: "Curated", meta: x.p.data.source, note: (x.s + " concetti in comune")}), gC) %}{% endfor %}
+{%- set gR = [] -%}{% for r in per.ricerca %}{% if r.lettura %}{% set gR = (gR.push({url: r.url, title: ("<i>" + r.en + "</i>"), badge: r.badge, meta: r.rel, note: (("Scheda di lettura" if r.scheda else "In biblioteca") + " · per «" + r.voce + "»")}), gR) %}{% else %}{% set gR = (gR.push({url: r.url, title: r.en, badge: r.badge, meta: (r.rel + " a «" + r.voce + "»"), note: ("<em>" + r.q + "</em> · " + r.n + " claim")}), gR) %}{% endif %}{% endfor %}
+{%- set rpGruppi = [{label: "Saggi e catene", kind: "saggi", items: gS}, {label: "Altri curated", kind: "curated", items: gC}, {label: "Dalla ricerca", kind: "ricerca", items: gR}] -%}
+{% if gS.length or gC.length or gR.length %}{% include "components/rail-pertinenze.njk" %}{% endif %}
+
 {% if concepts and concepts.length %}
 <div class="article-concepts">
   <p class="article-concepts-label">Concetti</p>

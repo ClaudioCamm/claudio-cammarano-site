@@ -1,0 +1,14 @@
+{#- Letture pertinenti su Curated e voci (lib/pertinenze.js, regole nel colophon).
+    rpGruppi = [{label, kind, items:[{url,title,badge,meta,note}]}]; rpBanda = fascia in fondo invece che colonna. -#}
+<aside class="{% if rpBanda %}rp-banda{% else %}curated-rail{% endif %} rp" data-pagefind-ignore aria-label="Letture pertinenti">
+  <div class="curated-rail-head"><p class="curated-rail-label">Letture pertinenti</p></div>
+  {% for g in rpGruppi %}{% if g.items.length %}
+  <p class="rp-g">{{ g.label }}</p><div class="rp-items">
+  {% for it in g.items %}
+  <article class="article-card article-card--curated article-card--curated-compact rp-it">
+    <div class="article-meta"><span class="curated-badge rp-b rp-b--{{ g.kind }}">{{ it.badge }}</span>{% if it.meta %}<span class="curated-source-label"> · {{ it.meta }}</span>{% endif %}</div>
+    <h3 class="curated-compact-title"><a href="{{ it.url }}">{{ it.title | safe }}</a></h3>
+    {% if it.note %}<p class="rp-n">{{ it.note | safe }}</p>{% endif %}
+  </article>
+  {% endfor %}</div>{% endif %}{% endfor %}
+</aside>
