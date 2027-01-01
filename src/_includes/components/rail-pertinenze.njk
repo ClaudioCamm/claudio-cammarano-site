@@ -1,7 +1,7 @@
 {#- Letture pertinenti su Curated e voci (lib/pertinenze.js, regole nel colophon).
     rpGruppi = [{label, kind, items:[{url,title,badge,meta,note}]}]; rpBanda = fascia in fondo invece che colonna. -#}
 <aside class="{% if rpBanda %}rp-banda{% else %}curated-rail{% endif %} rp" data-pagefind-ignore aria-label="Letture pertinenti">
-  <div class="curated-rail-head"><p class="curated-rail-label">Letture pertinenti</p></div>
+  <div class="curated-rail-head"><p class="curated-rail-label">Letture pertinenti</p>{% if not rpBanda %}<button class="curated-rail-close" id="curated-rail-close" aria-label="Chiudi la colonna delle letture pertinenti" title="Più aria">×</button>{% endif %}</div>
   {% for g in rpGruppi %}{% if g.items.length %}
   <p class="rp-g">{{ g.label }}</p><div class="rp-items">
   {% for it in g.items %}
@@ -12,3 +12,17 @@
   </article>
   {% endfor %}</div>{% endif %}{% endfor %}
 </aside>
+{% if not rpBanda %}
+<button class="curated-rail-reopen" id="curated-rail-reopen" data-pagefind-ignore aria-label="Riapri le letture pertinenti">Letture pertinenti</button>
+<script>
+(function(){
+  {#- stessa preferenza dei writings: chiusa lì, chiusa anche qui -#}
+  try { if (localStorage.getItem('curatedRailClosed') === '1') document.documentElement.classList.add('rail-closed'); } catch (e) {}
+  var c = document.getElementById('curated-rail-close'), r = document.getElementById('curated-rail-reopen');
+  if (!c || !r) return;
+  function set(x){ document.documentElement.classList.toggle('rail-closed', x); try { localStorage.setItem('curatedRailClosed', x ? '1' : '0'); } catch (e) {} }
+  c.addEventListener('click', function(){ set(true); });
+  r.addEventListener('click', function(){ set(false); });
+})();
+</script>
+{% endif %}

@@ -15,6 +15,7 @@ eleventyComputed:
   title: "{{ concept.name | displayName(concept.type) | safe }}{% set voce = 'scheda' if concept.type in ['persona', 'testo', 'istituzione', 'luogo', 'paese'] else 'definizione' %}{% if concept.note and concept.articles.length %} — {{ voce }} e articoli{% elif concept.note %} — {{ voce }}{% elif concept.articles.length %} — articoli collegati{% endif %}"
   description: "{% if concept.note %}{{ concept.note | stripMd | truncate(155) | safe }}{% elif concept.articles.length %}{{ concept.articles.length }} articoli di claudiocammarano.com collegati a {{ concept.name | displayName(concept.type) | safe }}.{% else %}Voce dell’indice concettuale di claudiocammarano.com: {{ concept.name | displayName(concept.type) | safe }}.{% endif %}"
 ---
+<script>try{if(localStorage.getItem('curatedRailClosed')==='1')document.documentElement.classList.add('rail-closed')}catch(e){}</script>
 
 <script type="application/ld+json">
 {{ concept | conceptJsonLd(page.url) | safe }}
