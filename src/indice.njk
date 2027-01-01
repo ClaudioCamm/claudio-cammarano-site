@@ -85,7 +85,8 @@ permalink: "/indice/"
       </div>
       <div class="ix-cl-tiles" aria-hidden="true">
         {% for o in collections.controluce %}{% if loop.index <= 5 %}{%- set sp = controluceSpotify[o.id] if (o.tipo == "musica" and controluceSpotify) else null -%}
-        <span style="--cl:{{ o.colore }}{% if o.immagineVerificata %};background-image:url({{ o.immagineVerificata.src }}){% elif sp and sp.cover %};background-image:url({{ sp.cover }}){% endif %}"></span>
+        {%- set imT = o.immagineVerificata.src if o.immagineVerificata else (sp.cover if (sp and sp.cover) else (o.copertinaVerificata.src if o.copertinaVerificata else "")) -%}
+        <span class="{% if o.copertinaVerificata and not o.immagineVerificata %}is-cop{% endif %}" style="--cl:{{ o.colore }}{% if imT %};background-image:url({{ imT }}){% endif %}">{% if not imT %}<b>{{ (o.titolo | replace("*","") | replace("«","") | replace("“",""))[0] }}</b>{% endif %}</span>
         {% endif %}{% endfor %}
       </div>
     </div>

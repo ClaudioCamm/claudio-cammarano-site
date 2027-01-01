@@ -1114,7 +1114,9 @@ html[lang="en"] main p a:not([class]):hover{text-decoration-color:currentColor}
 .ix-cl-go{font:600 11px/1 var(--font-sans);letter-spacing:.12em;text-transform:uppercase;margin-top:12px;display:inline-block;color:var(--ink);text-decoration:none}
 .ix-cl-go:hover{text-decoration:underline}
 .ix-cl-tiles{display:flex;gap:6px}
-.ix-cl-tiles span{width:54px;height:54px;border-radius:2px;background:var(--cl) center/cover no-repeat}
+.ix-cl-tiles span{position:relative;overflow:hidden;width:54px;height:54px;border-radius:2px;background:var(--cl) center/cover no-repeat}
+.ix-cl-tiles span.is-cop{background-position:center 22%;background-size:140% auto}
+.ix-cl-tiles span b{position:absolute;left:3px;bottom:-.22em;font:italic 400 52px/1 var(--font-display);color:color-mix(in srgb,var(--cl) 55%,#16130F)}
 @media (max-width:760px){.ix-cl{grid-template-columns:1fr}.ix-cl-tiles span{width:48px;height:48px}}
 .clp,.ix-cl,.clp-bar{--ink:#16130F}
 /* ── CONTROLUCE: pagina della singola opera ── */
