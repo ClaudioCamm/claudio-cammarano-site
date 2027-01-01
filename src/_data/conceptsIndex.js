@@ -2975,7 +2975,7 @@ module.exports = [
     type: "testo",
     geo: { modo: "diretta", paesi: ["Stati Uniti"] },
     note: "Blog di Kevin Kelly (kk.org/thetechnium), attivo dal 2003. Il titolo è anche il nome del concetto centrale di Kelly: la tecnosfera come sistema vivente con proprie tendenze evolutive. Nel sito è la fonte del saggio del 2006 sulle speculazioni sul metodo scientifico, ripubblicato nel 2026 con un'introduzione aggiornata.",
-    citation: "KELLY, Kevin, <a href=\"https://kk.org/thetechnium\"><em>The Technium</em></a>, blog personale, 2003–.",
+    citation: "KELLY, Kevin, <a href=\"https://kk.org/thetechnium/\"><em>The Technium</em></a>, blog personale, 2003–.",
     articles: [
       { title: "Possiamo fidarci di una macchina?", url: "/writings/2026-09-28-possiamo-fidarci-di-una-macchina/" },
       { title: "Non è nemmeno sbagliato", url: "/writings/2026-09-29-non-e-nemmeno-sbagliato/" },
@@ -3005,7 +3005,7 @@ module.exports = [
     sameAs: ["https://www.wikidata.org/wiki/Q140153813"],
     note: "Ricerca annuale del Reuters Institute for the Study of Journalism dell'Università di Oxford, la più ampia indagine comparativa al mondo sul consumo di notizie, condotta in oltre quaranta paesi; la sezione italiana è curata da Alessio Cornia (Dublin City University). Nell'archivio è la fonte primaria dell'analisi longitudinale di Andrea Nelson Mauro sull'informazione in Italia fra il 2021 e il 2026, pubblicata con dati e codice, e da lì derivano due voci: la sfiducia sistemica, che il rapporto 2026 distingue dalla sfiducia verso le singole testate, e la fuga dalle notizie, misurata al 36%. Il corpus recente vi affianca il quadro europeo, con i servizi pubblici che passano dalla prima serata a una posizione difficile da trovare, e quello delle risposte generate, che rendono superfluo il link. **Il rapporto dà all'archivio la serie storica con cui distinguere un calo di fiducia verso singole testate da una sfiducia nel sistema.**",
     revisione: { data: "2026-11-13", pezzi: 4, writings: 0, catene: 2 },
-    citation: "REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM, <a href=\"https://reutersinstitute.politics.ox.ac.uk/digital-news-report/\"><em>Digital News Report</em></a>, Oxford, Università di Oxford, 2012–.",
+    citation: "REUTERS INSTITUTE FOR THE STUDY OF JOURNALISM, <a href=\"https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026\"><em>Digital News Report</em></a>, Oxford, Università di Oxford, 2012–.",
     articles: [
       { title: "Dopo il link", url: "/writings/2026-09-28-dopo-il-link/" },
       { title: "La fiducia prima dell'attacco", url: "/writings/2026-10-13-la-fiducia-prima-dell-attacco/" },
@@ -3021,7 +3021,7 @@ module.exports = [
     geo: { modo: "diretta", paesi: ["Stati Uniti"] },
     sameAs: ["https://www.wikidata.org/wiki/Q136926265", "https://en.wikipedia.org/wiki/Platformer_(newsletter)"],
     note: "Newsletter di giornalismo tecnologico fondata nel 2021 da Casey Newton e Zoe Schiffer (platformer.news). Copre l'industria tech con un focus su governance, moderazione dei contenuti, cultura interna delle grandi aziende e impatto sociale delle piattaforme. Tra le poche testate ad aver costruito un modello economico autonomo sul giornalismo tech specializzato.",
-    citation: "NEWTON, Casey; SCHIFFER, Zoe, <a href=\"https://platformer.news\"><em>Platformer</em></a>, newsletter, 2021–.",
+    citation: "NEWTON, Casey; SCHIFFER, Zoe, <a href=\"https://www.platformer.news/\"><em>Platformer</em></a>, newsletter, 2021–.",
     articles: [
       { title: "La firma e il segnale", url: "/writings/2026-09-28-la-firma-e-il-segnale/" },
       { title: "Claude Code for writers", url: "/curated/2026-01-15-newton-claude-code-writers-platformer/", _source: "curated" }

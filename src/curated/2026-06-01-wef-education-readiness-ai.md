@@ -1,6 +1,6 @@
 ---
 title: "Shaping the Future of Learning: Education Readiness for the Age of AI"
-external_url: https://www.weforum.org/publications/shaping-the-future-of-learning-education-readiness-for-the-age-of-ai/
+external_url: https://www.weforum.org/publications/shaping-the-future-of-learning-education-readiness-for-the-age-of-ai
 source: "World Economic Forum"
 date: 2026-06-01
 ai_prose: WR

@@ -235,7 +235,7 @@ FOUCAULT, Michel, [*Les mots et les choses. Une archéologie des sciences humain
 
 GNOLI, Claudio, [*Integrative Levels Classification*](https://www.iskoi.org/ilc/), sito del progetto, ISKO Italia, dal 2004.
 
-GNOLI, Claudio, [«Integrative Levels Classification (ILC)»](https://isko.org/cyclo/ilc), in *ISKO Encyclopedia of Knowledge Organization*, a cura di Birger Hjørland e Claudio Gnoli, versione 1.4, 2024.
+GNOLI, Claudio, [«Integrative Levels Classification (ILC)»](https://www.isko.org/cyclo/ilc), in *ISKO Encyclopedia of Knowledge Organization*, a cura di Birger Hjørland e Claudio Gnoli, versione 1.4, 2024.
 
 MARTÍNEZ-ÁVILA, Daniel, [«BISAC: Book Industry Standards and Communications»](https://doi.org/10.5771/0943-7444-2016-8-655), *Knowledge Organization*, vol. 43, n. 8, 2016, pp. 655-662; anche come [«BISAC Subject Headings List»](https://www.isko.org/cyclo/bisac) in *ISKO Encyclopedia of Knowledge Organization*, a cura di Birger Hjørland e Claudio Gnoli.
 

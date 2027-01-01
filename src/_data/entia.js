@@ -302,7 +302,7 @@ const registri = {
   },
   fairsharing: {
     id: "9397",
-    url: "https://fairsharing.org/9397",
+    url: "https://fairsharing.org/9397/",
     dal: "2026-10-19",
     stato: "In Development"
   }

@@ -121,7 +121,7 @@ module.exports = [
         aggiunge: "Il mito del dato promette che misurare basti a capire; qui il corpo tradotto in dati diventa meno leggibile, non di più.",
         dubbio: "Se un corpo ridotto a dati resta illeggibile, perché continuiamo ad affidare ai dati il giudizio sulle persone?" }
     ],
-    link: { url: "https://operator.la/", label: "Il progetto, dal sito di Operator" },
+    link: { url: "https://www.operator.la/", label: "Il progetto, dal sito di Operator" },
     immagine: null
   },
   {
@@ -612,7 +612,7 @@ module.exports = [
         modo: "interpretazione",
         aggiunge: "La voce dice che «Occidente» è anche una graduatoria. Qui la graduatoria ha un forte, un comandante razzista e un nome di comodo per il nemico; e un amico musulmano che giudica l’europeo, non il contrario." }
     ],
-    link: {"url":"https://www.cong-pratt.com/en/?p=22718","label":"Scheda di Cong"},
+    link: {"url":"https://www.cong-pratt.com/en/libro/the-ethiopian/","label":"Scheda di Cong"},
     immagine: { copertina: { file: "pratt-le-etiopiche-cop.jpg", edizione: "Casterman, 1978", fonte: { url: "https://www.bedetheque.com/BD-Corto-Maltese-Tome-2-Les-Ethiopiques-18144.html", label: "Bedetheque" }, scarica: "https://www.bedetheque.com/media/Couvertures/CortoNBBroche02.jpg" } }
   },
   {
@@ -629,7 +629,7 @@ module.exports = [
         modo: "interpretazione",
         aggiunge: "Pochi anni dopo il genocidio armeno, la memoria non è ancora storia: è vendetta, e un bambino orfano che viaggia con Corto. Pratt mostra il punto in cui il passato non è passato." }
     ],
-    link: {"url":"https://www.cong-pratt.com/en/?p=22822","label":"Scheda di Cong"},
+    link: {"url":"https://www.cong-pratt.com/en/libro/the-golden-house-of-samarkand/","label":"Scheda di Cong"},
     immagine: { copertina: { file: "pratt-la-casa-dorata-di-samarcanda-cop.jpg", edizione: "Casterman, 1986", fonte: { url: "https://www.bedetheque.com/BD-Corto-Maltese-Tome-8-La-maison-doree-de-Samarkand-18152.html", label: "Bedetheque" }, scarica: "https://www.bedetheque.com/media/Couvertures/cortomaltesenetb08.jpg" } }
   },
   {
@@ -684,7 +684,7 @@ module.exports = [
         modo: "uso",
         aggiunge: "Fra città e foresta stanno due delle ontologie di Descola: il naturalismo di chi vede nei lupi solo bestie da abbattere, l’animismo di chi può prestare il proprio corpo a un lupo." }
     ],
-    link: {"url":"https://www.apple.com/tv-pr/originals/wolfwalkers","label":"Scheda di Apple TV+"},
+    link: {"url":"https://www.apple.com/tv-pr/originals/wolfwalkers/","label":"Scheda di Apple TV+"},
     immagine: { stampa: { file: "cartoon-saloon-wolfwalkers.jpg", autore: "Cartoon Saloon", concessione: "Apple TV+", via: "press kit", data: "2026-12-30", fonte: "https://www.apple.com/tv-pr/originals/wolfwalkers/images/" } }
   },
   {
