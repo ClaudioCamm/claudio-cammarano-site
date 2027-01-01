@@ -2,10 +2,10 @@
   "nota": "Base dell'ultima revisione validata delle descrizioni di argomenti e temi; la usa scripts/check-schede.js. Le note dei concetti hanno la base nel campo revisione di conceptsIndex.js.",
   "argomenti": {
     "AI": {
-      "data": "2026-12-07",
-      "pezzi": 250,
+      "data": "2027-01-01",
+      "pezzi": 336,
       "writings": 8,
-      "catene": 27
+      "catene": 33
     },
     "Geopolitica": {
       "data": "2026-12-18",
@@ -44,10 +44,10 @@
       "catene": 17
     },
     "Filosofia": {
-      "data": "2026-11-13",
-      "pezzi": 57,
+      "data": "2027-01-01",
+      "pezzi": 79,
       "writings": 3,
-      "catene": 6
+      "catene": 7
     },
     "Editoria": {
       "data": "2026-12-18",
@@ -86,20 +86,20 @@
       "catene": 3
     },
     "Scrittura": {
-      "data": "2026-11-13",
-      "pezzi": 20,
+      "data": "2027-01-01",
+      "pezzi": 30,
       "writings": 3,
-      "catene": 2
+      "catene": 3
     },
     "Storia": {
-      "data": "2026-11-13",
-      "pezzi": 21,
+      "data": "2027-01-01",
+      "pezzi": 32,
       "writings": 0,
-      "catene": 1
+      "catene": 2
     },
     "Sicurezza": {
-      "data": "2026-12-18",
-      "pezzi": 30,
+      "data": "2027-01-01",
+      "pezzi": 42,
       "writings": 0,
       "catene": 0
     },
@@ -110,22 +110,22 @@
       "catene": 0
     },
     "Lavoro": {
-      "data": "2026-11-13",
-      "pezzi": 16,
+      "data": "2027-01-01",
+      "pezzi": 25,
       "writings": 0,
-      "catene": 1
+      "catene": 2
     },
     "Ricerca": {
-      "data": "2026-11-13",
-      "pezzi": 16,
+      "data": "2027-01-01",
+      "pezzi": 26,
       "writings": 0,
       "catene": 0
     },
     "Istituzioni": {
-      "data": "2026-11-13",
-      "pezzi": 14,
+      "data": "2027-01-01",
+      "pezzi": 24,
       "writings": 1,
-      "catene": 1
+      "catene": 2
     },
     "Comunicazione": {
       "data": "2026-11-13",
@@ -164,10 +164,10 @@
       "catene": 0
     },
     "Cognizione": {
-      "data": "2026-11-13",
-      "pezzi": 12,
+      "data": "2027-01-01",
+      "pezzi": 24,
       "writings": 0,
-      "catene": 1
+      "catene": 2
     },
     "Italia": {
       "data": "2026-11-13",
@@ -238,7 +238,7 @@
   },
   "temi": {
     "Epistemologia & AI": {
-      "data": "2026-12-18"
+      "data": "2027-01-01"
     },
     "Geopolitica & potere": {
       "data": "2026-11-13"
