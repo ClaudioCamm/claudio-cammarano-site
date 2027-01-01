@@ -83,10 +83,10 @@ permalink: "/indice/"
         <p class="ix-cl-t">Opere che arricchiscono i concetti. L’ultima: <i>{{ clU.titolo }}</i>, accanto a <a class="ix-cl-v" href="/concetti/{{ clU.voci[0].nome | slugify }}/#cl-{{ clU.id }}" style="--cl:{{ clU.voci[0].colore }}"><i aria-hidden="true"></i>{{ clU.voci[0].nome | controluceNomeVoce }}</a></p>
         <a class="ix-cl-go" href="/controluce/">Tutte le opere&nbsp;&#8594;</a>
       </div>
-      <div class="ix-cl-tiles" aria-hidden="true">
+      <div class="ix-cl-tiles">
         {% for o in collections.controluce %}{% if loop.index <= 5 %}{%- set sp = controluceSpotify[o.id] if (o.tipo == "musica" and controluceSpotify) else null -%}
         {%- set imT = o.immagineVerificata.src if o.immagineVerificata else (sp.cover if (sp and sp.cover) else (o.copertinaVerificata.src if o.copertinaVerificata else "")) -%}
-        <span class="{% if o.copertinaVerificata and not o.immagineVerificata %}is-cop{% endif %}" style="--cl:{{ o.colore }}{% if imT %};background-image:url({{ imT }}){% endif %}">{% if not imT %}<b>{{ (o.titolo | replace("*","") | replace("«","") | replace("“",""))[0] }}</b>{% endif %}</span>
+        <a href="/controluce/{{ o.id }}/" class="{% if o.copertinaVerificata and not o.immagineVerificata %}is-cop{% endif %}" style="--cl:{{ o.colore }}{% if imT %};background-image:url({{ imT }}){% endif %}" aria-label="{{ o.titolo | replace('*','') }}, {{ o.autore }}" title="{{ o.titolo | replace('*','') }}">{% if not imT %}<b aria-hidden="true">{{ (o.titolo | replace("*","") | replace("«","") | replace("“",""))[0] }}</b>{% endif %}</a>
         {% endif %}{% endfor %}
       </div>
     </div>
